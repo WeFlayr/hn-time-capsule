@@ -9,6 +9,7 @@ This fork reruns his exact prompts through the [Weflayr](https://weflayr.com) ga
 ![Cost of Karpathy's full experiment (930 calls): $58 with GPT-5.1, $14.50 with Weflayr adaptive routing](docs/assets/cost.png)
 
 - **Blog post:** [Karpathy spent $58 on GPT-5.1 to grade Hacker News. I got better results for $14.50.](https://weflayr.com/blog/karpathy-hn-time-capsule/)
+- **Site:** [weflayr.com/hncapsule](https://weflayr.com/hncapsule/), every article with Karpathy's answer and the Weflayr answer side by side, the judges' verdicts and both Hall of Fame rankings.
 - **Dataset:** [Weflayr/hn-time-capsule-routing](https://huggingface.co/datasets/Weflayr/hn-time-capsule-routing) on Hugging Face, with the 4,972 answers of the six runs and the 2,478 judgments, including the cost, tokens and served model of each call. Read two answers side by side and judge for yourself.
 
 ## What stays the same
