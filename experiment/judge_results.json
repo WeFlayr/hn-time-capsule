@@ -1,0 +1,231 @@
+{
+ "gpt-5.1": {
+  "claude-sonnet-5.5|historical_accuracy": {
+   "karpathy": 142,
+   "tie": 75,
+   "arm": 92
+  },
+  "claude-sonnet-5.5|fidelity_to_thread": {
+   "karpathy": 158,
+   "arm": 126,
+   "tie": 25
+  },
+  "claude-sonnet-5.5|grade_justification": {
+   "karpathy": 157,
+   "tie": 32,
+   "arm": 120
+  },
+  "claude-sonnet-5.5|prompt_and_format_compliance": {
+   "tie": 105,
+   "karpathy": 106,
+   "arm": 98
+  },
+  "claude-sonnet-5.5|overall": {
+   "karpathy": 167,
+   "arm": 129,
+   "tie": 13
+  },
+  "gemini-4-hydrogen|historical_accuracy": {
+   "tie": 244,
+   "karpathy": 48,
+   "arm": 18
+  },
+  "gemini-4-hydrogen|fidelity_to_thread": {
+   "tie": 231,
+   "karpathy": 46,
+   "arm": 33
+  },
+  "gemini-4-hydrogen|grade_justification": {
+   "karpathy": 112,
+   "tie": 142,
+   "arm": 56
+  },
+  "gemini-4-hydrogen|prompt_and_format_compliance": {
+   "tie": 188,
+   "karpathy": 68,
+   "arm": 54
+  },
+  "gemini-4-hydrogen|overall": {
+   "karpathy": 132,
+   "tie": 120,
+   "arm": 58
+  },
+  "pairs": 309,
+  "both_better": 30,
+  "both_worse": 88,
+  "win_score": 0.40938511326860844,
+  "ci95": 0.037432272275248604
+ },
+ "routed-sq": {
+  "claude-sonnet-5.5|historical_accuracy": {
+   "arm": 131,
+   "karpathy": 165,
+   "tie": 13
+  },
+  "claude-sonnet-5.5|fidelity_to_thread": {
+   "arm": 135,
+   "karpathy": 140,
+   "tie": 34
+  },
+  "claude-sonnet-5.5|grade_justification": {
+   "arm": 117,
+   "karpathy": 153,
+   "tie": 39
+  },
+  "claude-sonnet-5.5|prompt_and_format_compliance": {
+   "arm": 84,
+   "karpathy": 138,
+   "tie": 87
+  },
+  "claude-sonnet-5.5|overall": {
+   "arm": 134,
+   "karpathy": 164,
+   "tie": 11
+  },
+  "gemini-4-hydrogen|historical_accuracy": {
+   "karpathy": 159,
+   "tie": 123,
+   "arm": 28
+  },
+  "gemini-4-hydrogen|fidelity_to_thread": {
+   "tie": 168,
+   "karpathy": 117,
+   "arm": 25
+  },
+  "gemini-4-hydrogen|grade_justification": {
+   "tie": 85,
+   "karpathy": 180,
+   "arm": 45
+  },
+  "gemini-4-hydrogen|prompt_and_format_compliance": {
+   "tie": 213,
+   "karpathy": 41,
+   "arm": 56
+  },
+  "gemini-4-hydrogen|overall": {
+   "karpathy": 205,
+   "tie": 52,
+   "arm": 53
+  },
+  "pairs": 309,
+  "both_better": 36,
+  "both_worse": 127,
+  "win_score": 0.35275080906148865,
+  "ci95": 0.038867205518247135
+ },
+ "routed-sc": {
+  "claude-sonnet-5.5|historical_accuracy": {
+   "karpathy": 46,
+   "arm": 244,
+   "tie": 20
+  },
+  "claude-sonnet-5.5|fidelity_to_thread": {
+   "karpathy": 43,
+   "tie": 21,
+   "arm": 246
+  },
+  "claude-sonnet-5.5|grade_justification": {
+   "karpathy": 54,
+   "arm": 227,
+   "tie": 29
+  },
+  "claude-sonnet-5.5|prompt_and_format_compliance": {
+   "karpathy": 78,
+   "arm": 180,
+   "tie": 52
+  },
+  "claude-sonnet-5.5|overall": {
+   "karpathy": 48,
+   "arm": 259,
+   "tie": 3
+  },
+  "gemini-4-hydrogen|historical_accuracy": {
+   "tie": 165,
+   "arm": 104,
+   "karpathy": 41
+  },
+  "gemini-4-hydrogen|fidelity_to_thread": {
+   "tie": 215,
+   "karpathy": 29,
+   "arm": 66
+  },
+  "gemini-4-hydrogen|grade_justification": {
+   "karpathy": 53,
+   "tie": 117,
+   "arm": 140
+  },
+  "gemini-4-hydrogen|prompt_and_format_compliance": {
+   "tie": 239,
+   "arm": 47,
+   "karpathy": 24
+  },
+  "gemini-4-hydrogen|overall": {
+   "tie": 70,
+   "arm": 184,
+   "karpathy": 56
+  },
+  "pairs": 310,
+  "both_better": 164,
+  "both_worse": 19,
+  "win_score": 0.7733870967741936,
+  "ci95": 0.03284090789861674
+ },
+ "deepseek-v4.1-flash-1017": {
+  "claude-sonnet-5.5|historical_accuracy": {
+   "arm": 201,
+   "tie": 40,
+   "karpathy": 69
+  },
+  "claude-sonnet-5.5|fidelity_to_thread": {
+   "arm": 207,
+   "tie": 29,
+   "karpathy": 74
+  },
+  "claude-sonnet-5.5|grade_justification": {
+   "arm": 174,
+   "karpathy": 84,
+   "tie": 52
+  },
+  "claude-sonnet-5.5|prompt_and_format_compliance": {
+   "arm": 227,
+   "tie": 51,
+   "karpathy": 32
+  },
+  "claude-sonnet-5.5|overall": {
+   "arm": 206,
+   "karpathy": 95,
+   "tie": 9
+  },
+  "gemini-4-hydrogen|historical_accuracy": {
+   "karpathy": 60,
+   "tie": 214,
+   "arm": 36
+  },
+  "gemini-4-hydrogen|fidelity_to_thread": {
+   "tie": 209,
+   "karpathy": 42,
+   "arm": 59
+  },
+  "gemini-4-hydrogen|grade_justification": {
+   "karpathy": 117,
+   "arm": 74,
+   "tie": 119
+  },
+  "gemini-4-hydrogen|prompt_and_format_compliance": {
+   "tie": 244,
+   "arm": 52,
+   "karpathy": 14
+  },
+  "gemini-4-hydrogen|overall": {
+   "karpathy": 145,
+   "arm": 80,
+   "tie": 85
+  },
+  "pairs": 310,
+  "both_better": 66,
+  "both_worse": 53,
+  "win_score": 0.5370967741935484,
+  "ci95": 0.037303589948696966
+ },
+ "cost": 101.12242149999993
+}

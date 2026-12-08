@@ -1,0 +1,373 @@
+{
+ "read_at_utc": "2026-12-08T08:48:58.761685",
+ "calls_by_call_name": {
+  "hn-capsule-deepseek-v4.1-flash-1017": {
+   "calls": 833,
+   "billed": 10.676940552000001,
+   "models": [
+    "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "deepseek-ai/deepseek-v4.1-flash-1017-maas"
+   ]
+  },
+  "hn-capsule-glm-5.3-flash": {
+   "calls": 829,
+   "billed": 2.15672229,
+   "models": [
+    "zai-org/GLM-5.3-Flash"
+   ]
+  },
+  "hn-capsule-gpt-5.1": {
+   "calls": 830,
+   "billed": 48.905583750000005,
+   "models": [
+    "gpt-5.1"
+   ]
+  },
+  "hn-capsule-judge": {
+   "calls": 2590,
+   "billed": 105.66939749999999,
+   "models": [
+    "gemini-4-hydrogen",
+    "global.anthropic.claude-sonnet-5-5"
+   ]
+  },
+  "hn-capsule-muse-ember": {
+   "calls": 830,
+   "billed": 1.868003036,
+   "models": [
+    "muse-ember-1.0"
+   ]
+  },
+  "hn-capsule-routed-sc": {
+   "calls": 1209,
+   "billed": 12.923963206,
+   "models": [
+    "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "deepseek-ai/deepseek-v4.1-flash-1017-maas",
+    "deepseek-v4-1-flash-1017",
+    "deepseek-v4.1-flash-1017",
+    "zai-org/GLM-5.3-Flash"
+   ]
+  },
+  "hn-capsule-routed-sq": {
+   "calls": 830,
+   "billed": 1.638905436,
+   "models": [
+    "muse-ember-1.0"
+   ]
+  },
+  "hn-capsule-smoke": {
+   "calls": 32,
+   "billed": 0.0609933,
+   "models": [
+    "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "deepseek-ai/deepseek-v4.1-flash-1017-maas",
+    "deepseek-v4-1-flash-1017",
+    "deepseek-v4.1-flash-1017",
+    "deepseek/deepseek-v4.1-flash-1017",
+    "glm-5.3-flash",
+    "gpt-5.1",
+    "muse-ember-1.0",
+    "z-ai/glm-5.3-flash",
+    "zai-glm-5-3-flash",
+    "zai-org/GLM-5.3-Flash"
+   ]
+  }
+ },
+ "strategy_results": {
+  "hn-capsule-sq": {
+   "available": true,
+   "as_of": "2026-12-08T08:48:58.596219+00:00",
+   "version": 1,
+   "period": {
+    "starts_at": "2026-12-03T08:43:57.863291+00:00",
+    "ends_at": "2026-12-08T08:48:58.596219+00:00"
+   },
+   "totals": {
+    "calls": 829,
+    "spend": 1.643663336,
+    "cost_per_call": 0.0019827060747889024
+   },
+   "rules": [
+    {
+     "calls": 829,
+     "spend": 1.643663336,
+     "cost_per_call": 0.0019827060747889024,
+     "share": 100.0,
+     "id": 0,
+     "kind": "global",
+     "position": null,
+     "routes": [
+      {
+       "calls": 792,
+       "spend": 1.464946868,
+       "cost_per_call": 0.0018496803888888888,
+       "share": 95.5,
+       "route_id": "muse-ember:medium"
+      },
+      {
+       "calls": 23,
+       "spend": 0.121135912,
+       "cost_per_call": 0.0052667787826086955,
+       "share": 2.8,
+       "route_id": "muse-ember:max"
+      },
+      {
+       "calls": 13,
+       "spend": 0.053706656,
+       "cost_per_call": 0.004131281230769231,
+       "share": 1.6,
+       "route_id": "muse-ember:xhigh"
+      },
+      {
+       "calls": 1,
+       "spend": 0.0038739,
+       "cost_per_call": 0.0038739,
+       "share": 0.1,
+       "route_id": "muse-ember:high"
+      }
+     ]
+    }
+   ],
+   "routes": [
+    {
+     "calls": 792,
+     "spend": 1.464946868,
+     "cost_per_call": 0.0018496803888888888,
+     "share": 95.5,
+     "id": "muse-ember:medium",
+     "model": "muse-ember",
+     "model_maker": "meta",
+     "reasoning_effort": "medium",
+     "rules": [
+      {
+       "calls": 792,
+       "spend": 1.464946868,
+       "cost_per_call": 0.0018496803888888888,
+       "share": 100.0,
+       "rule_id": 0
+      }
+     ]
+    },
+    {
+     "calls": 23,
+     "spend": 0.121135912,
+     "cost_per_call": 0.0052667787826086955,
+     "share": 2.8,
+     "id": "muse-ember:max",
+     "model": "muse-ember",
+     "model_maker": "meta",
+     "reasoning_effort": "max",
+     "rules": [
+      {
+       "calls": 23,
+       "spend": 0.121135912,
+       "cost_per_call": 0.0052667787826086955,
+       "share": 100.0,
+       "rule_id": 0
+      }
+     ]
+    },
+    {
+     "calls": 13,
+     "spend": 0.053706656,
+     "cost_per_call": 0.004131281230769231,
+     "share": 1.6,
+     "id": "muse-ember:xhigh",
+     "model": "muse-ember",
+     "model_maker": "meta",
+     "reasoning_effort": "xhigh",
+     "rules": [
+      {
+       "calls": 13,
+       "spend": 0.053706656,
+       "cost_per_call": 0.004131281230769231,
+       "share": 100.0,
+       "rule_id": 0
+      }
+     ]
+    },
+    {
+     "calls": 1,
+     "spend": 0.0038739,
+     "cost_per_call": 0.0038739,
+     "share": 0.1,
+     "id": "muse-ember:high",
+     "model": "muse-ember",
+     "model_maker": "meta",
+     "reasoning_effort": "high",
+     "rules": [
+      {
+       "calls": 1,
+       "spend": 0.0038739,
+       "cost_per_call": 0.0038739,
+       "share": 100.0,
+       "rule_id": 0
+      }
+     ]
+    }
+   ],
+   "blockers": []
+  },
+  "hn-capsule-sc": {
+   "available": true,
+   "as_of": "2026-12-08T08:48:58.675812+00:00",
+   "version": 1,
+   "period": {
+    "starts_at": "2026-12-03T08:43:59.773718+00:00",
+    "ends_at": "2026-12-08T08:48:58.675812+00:00"
+   },
+   "totals": {
+    "calls": 1011,
+    "spend": 12.939532906,
+    "cost_per_call": 0.012798746692383779
+   },
+   "rules": [
+    {
+     "calls": 1011,
+     "spend": 12.939532906,
+     "cost_per_call": 0.012798746692383779,
+     "share": 100.0,
+     "id": 0,
+     "kind": "global",
+     "position": null,
+     "routes": [
+      {
+       "calls": 580,
+       "spend": 9.233806286,
+       "cost_per_call": 0.015920355665517243,
+       "share": 57.4,
+       "route_id": "deepseek-v4.1-flash-1017:max"
+      },
+      {
+       "calls": 250,
+       "spend": 2.1663242,
+       "cost_per_call": 0.0086652968,
+       "share": 24.7,
+       "route_id": "glm-5.3-flash:xhigh"
+      },
+      {
+       "calls": 175,
+       "spend": 1.48412,
+       "cost_per_call": 0.008480685714285716,
+       "share": 17.3,
+       "route_id": "glm-5.3-flash:max"
+      },
+      {
+       "calls": 4,
+       "spend": 0.052356,
+       "cost_per_call": 0.013089,
+       "share": 0.4,
+       "route_id": "deepseek-v4.1-flash-1017:medium"
+      },
+      {
+       "calls": 2,
+       "spend": 0.00292642,
+       "cost_per_call": 0.00146321,
+       "share": 0.2,
+       "route_id": "glm-5.3-flash:medium"
+      }
+     ]
+    }
+   ],
+   "routes": [
+    {
+     "calls": 580,
+     "spend": 9.233806286,
+     "cost_per_call": 0.015920355665517243,
+     "share": 57.4,
+     "id": "deepseek-v4.1-flash-1017:max",
+     "model": "deepseek-v4.1-flash-1017",
+     "model_maker": "deepseek",
+     "reasoning_effort": "max",
+     "rules": [
+      {
+       "calls": 580,
+       "spend": 9.233806286,
+       "cost_per_call": 0.015920355665517243,
+       "share": 100.0,
+       "rule_id": 0
+      }
+     ]
+    },
+    {
+     "calls": 250,
+     "spend": 2.1663242,
+     "cost_per_call": 0.0086652968,
+     "share": 24.7,
+     "id": "glm-5.3-flash:xhigh",
+     "model": "glm-5.3-flash",
+     "model_maker": "zai",
+     "reasoning_effort": "xhigh",
+     "rules": [
+      {
+       "calls": 250,
+       "spend": 2.1663242,
+       "cost_per_call": 0.0086652968,
+       "share": 100.0,
+       "rule_id": 0
+      }
+     ]
+    },
+    {
+     "calls": 175,
+     "spend": 1.48412,
+     "cost_per_call": 0.008480685714285716,
+     "share": 17.3,
+     "id": "glm-5.3-flash:max",
+     "model": "glm-5.3-flash",
+     "model_maker": "zai",
+     "reasoning_effort": "max",
+     "rules": [
+      {
+       "calls": 175,
+       "spend": 1.48412,
+       "cost_per_call": 0.008480685714285716,
+       "share": 100.0,
+       "rule_id": 0
+      }
+     ]
+    },
+    {
+     "calls": 4,
+     "spend": 0.052356,
+     "cost_per_call": 0.013089,
+     "share": 0.4,
+     "id": "deepseek-v4.1-flash-1017:medium",
+     "model": "deepseek-v4.1-flash-1017",
+     "model_maker": "deepseek",
+     "reasoning_effort": "medium",
+     "rules": [
+      {
+       "calls": 4,
+       "spend": 0.052356,
+       "cost_per_call": 0.013089,
+       "share": 100.0,
+       "rule_id": 0
+      }
+     ]
+    },
+    {
+     "calls": 2,
+     "spend": 0.00292642,
+     "cost_per_call": 0.00146321,
+     "share": 0.2,
+     "id": "glm-5.3-flash:medium",
+     "model": "glm-5.3-flash",
+     "model_maker": "zai",
+     "reasoning_effort": "medium",
+     "rules": [
+      {
+       "calls": 2,
+       "spend": 0.00292642,
+       "cost_per_call": 0.00146321,
+       "share": 100.0,
+       "rule_id": 0
+      }
+     ]
+    }
+   ],
+   "blockers": []
+  }
+ }
+}

@@ -1,0 +1,5138 @@
+{
+ "benchmark_uuid": "29b8d714-2bdc-4f2b-8e61-7d629be80c11",
+ "url": "https://app.weflayr.com/dashboard/optimization/benchmark/?benchmark=29b8d714-2bdc-4f2b-8e61-7d629be80c11",
+ "name": "/ karpathy-dataset / Dec 2 (retry)",
+ "status": "completed",
+ "message": "Completed: its report is ready.",
+ "call_names": [
+  "karpathy-dataset"
+ ],
+ "optimization_objectives": [
+  "same_quality_lowest_cost",
+  "same_cost_best_quality"
+ ],
+ "period": {
+  "date_from": "2025-11-10",
+  "date_to": "2025-12-09"
+ },
+ "requested_at": "2026-12-02T17:03:08.288386+00:00",
+ "started_at": "2026-12-02T17:03:38.209768+00:00",
+ "completed_at": "2026-12-03T01:20:31.358070+00:00",
+ "updated_at": "2026-12-03T01:20:31.358362+00:00",
+ "estimated_cost": 219.237879833,
+ "actual_cost": 47.149686946,
+ "credit_reserved": 0.0,
+ "setup": {
+  "deployments": [
+   {
+    "model": "claude-haiku-5.5",
+    "provider": "anthropic",
+    "region": "GLOBAL"
+   },
+   {
+    "model": "claude-haiku-5.5",
+    "provider": "anthropic",
+    "region": "US"
+   },
+   {
+    "model": "claude-haiku-5.5",
+    "provider": "bedrock",
+    "region": "EU"
+   },
+   {
+    "model": "claude-haiku-5.5",
+    "provider": "bedrock",
+    "region": "GLOBAL"
+   },
+   {
+    "model": "claude-haiku-5.5",
+    "provider": "bedrock",
+    "region": "US"
+   },
+   {
+    "model": "claude-haiku-5.5",
+    "provider": "vertex",
+    "region": "GLOBAL"
+   },
+   {
+    "model": "deepseek-v4.1-flash-1017",
+    "provider": "alibaba",
+    "region": "GLOBAL"
+   },
+   {
+    "model": "deepseek-v4.1-flash-1017",
+    "provider": "vertex",
+    "region": "GLOBAL"
+   },
+   {
+    "model": "deepseek-v4.1-flash-1017",
+    "provider": "mistral",
+    "region": "EU"
+   },
+   {
+    "model": "deepseek-v4.1-flash-1017",
+    "provider": "mistral",
+    "region": "GLOBAL"
+   },
+   {
+    "model": "deepseek-v4.1-flash-1017",
+    "provider": "tensorx",
+    "region": "EU"
+   },
+   {
+    "model": "deepseek-v4.1-flash-1017",
+    "provider": "together",
+    "region": "GLOBAL"
+   },
+   {
+    "model": "glm-5.3-flash",
+    "provider": "mistral",
+    "region": "EU"
+   },
+   {
+    "model": "glm-5.3-flash",
+    "provider": "mistral",
+    "region": "GLOBAL"
+   },
+   {
+    "model": "glm-5.3-flash",
+    "provider": "mistral",
+    "region": "US"
+   },
+   {
+    "model": "glm-5.3-flash",
+    "provider": "tensorx",
+    "region": "EU"
+   },
+   {
+    "model": "glm-5.3-flash",
+    "provider": "together",
+    "region": "GLOBAL"
+   },
+   {
+    "model": "glm-5.3-flash",
+    "provider": "zai",
+    "region": "GLOBAL"
+   },
+   {
+    "model": "glm-5.3-flashx",
+    "provider": "zai",
+    "region": "GLOBAL"
+   },
+   {
+    "model": "gpt-6-luna",
+    "provider": "azure",
+    "region": "EU"
+   },
+   {
+    "model": "gpt-6-luna",
+    "provider": "azure",
+    "region": "GLOBAL"
+   },
+   {
+    "model": "gpt-6-luna",
+    "provider": "azure",
+    "region": "US"
+   },
+   {
+    "model": "gpt-6-luna",
+    "provider": "bedrock",
+    "region": "GLOBAL"
+   },
+   {
+    "model": "gpt-6-luna",
+    "provider": "bedrock",
+    "region": "US"
+   },
+   {
+    "model": "gpt-6-luna",
+    "provider": "openai",
+    "region": "GLOBAL"
+   },
+   {
+    "model": "inkling-2-small",
+    "provider": "together",
+    "region": "GLOBAL"
+   },
+   {
+    "model": "minimax-m3.1-flash",
+    "provider": "tensorx",
+    "region": "EU"
+   },
+   {
+    "model": "minimax-m3.1-flash",
+    "provider": "together",
+    "region": "GLOBAL"
+   },
+   {
+    "model": "mistral-medium-3.5",
+    "provider": "mistral",
+    "region": "EU"
+   },
+   {
+    "model": "mistral-medium-3.5",
+    "provider": "mistral",
+    "region": "GLOBAL"
+   },
+   {
+    "model": "muse-ember",
+    "provider": "meta",
+    "region": "GLOBAL"
+   },
+   {
+    "model": "qwen3.7-flash",
+    "provider": "alibaba",
+    "region": "GLOBAL"
+   },
+   {
+    "model": "qwen3.7-flash",
+    "provider": "alibaba",
+    "region": "US"
+   },
+   {
+    "model": "qwen3.8-flash",
+    "provider": "alibaba",
+    "region": "GLOBAL"
+   }
+  ],
+  "forced_deployments": [],
+  "evaluators_impacting_benchmark": [
+   1
+  ],
+  "evaluators_for_reference": [],
+  "config": {
+   "optimization_objectives": [
+    "same_quality_lowest_cost",
+    "same_cost_best_quality"
+   ],
+   "period": {
+    "date_from": "2025-11-10",
+    "date_to": "2025-12-09"
+   },
+   "examples": 100,
+   "replays": 1,
+   "sampling": "smart",
+   "baseline_deployment": null,
+   "production_model_replay_deployment": {
+    "model": "gpt-5.1",
+    "provider": "azure",
+    "region": "GLOBAL"
+   },
+   "model_prices_prompted_by_user": [],
+   "mask_pii": false,
+   "auto_disallow_too_costly_reasoning_efforts": true,
+   "ignore_max_tokens": null,
+   "replay_openai_models_on_chat_completions": null
+  }
+ },
+ "baseline": null,
+ "recommendations": [
+  {
+   "objective": "same_quality_lowest_cost",
+   "recommended": [
+    {
+     "name": "muse-ember",
+     "provider": "meta"
+    }
+   ]
+  },
+  {
+   "objective": "same_cost_best_quality",
+   "recommended": [
+    {
+     "name": "deepseek-v4.1-flash-1017",
+     "provider": "alibaba"
+    },
+    {
+     "name": "glm-5.3-flash",
+     "provider": "together"
+    }
+   ]
+  }
+ ],
+ "overpriced_reasoning_efforts": [],
+ "estimate": null,
+ "report": {
+  "features": "",
+  "examples": 100,
+  "explore_examples": 30,
+  "explored_models": 11,
+  "calls_per_month": 929.0,
+  "cost": 47.149686946,
+  "evaluators": [
+   {
+    "id": "1",
+    "name": "Overall quality",
+    "kind": "judge",
+    "instruction": "The answer must correctly address the user's current request and give the appropriate next action or answer given the conversation, context & tool results.",
+    "priority": "high"
+   }
+  ],
+  "objectives": [
+   {
+    "optimization_objective": "same_quality_lowest_cost",
+    "recommendation": {
+     "cost_per_run": 0.0026915027366277533,
+     "quality": {
+      "same_pct": 5.0,
+      "worse_pct": 35.0,
+      "same_or_better_pct": 65.0,
+      "better_pct": 60.0
+     },
+     "monthly_cost": 2.500406042327183,
+     "baseline_monthly_cost": 39.580968750000004,
+     "monthly_savings": 37.08056270767282,
+     "savings_pct": 93.7
+    },
+    "validation": {
+     "num_better": 12,
+     "num_same": 1,
+     "num_worse": 7
+    },
+    "models": [
+     {
+      "name": "gpt-5.1",
+      "provider": "openai",
+      "baseline": true,
+      "full_run": true,
+      "reasoning_effort": null,
+      "cost_per_run": 0.04260599434876211,
+      "latency_ms": 21893.106501579285,
+      "output_tokens_per_run": 3231.5,
+      "reasoning_tokens_per_run": 0.0,
+      "input_per_1m": 1.25,
+      "output_per_1m": 10.0,
+      "quality": null,
+      "quality_by_evaluator": {},
+      "mix": null
+     },
+     {
+      "name": "claude-haiku-5.5",
+      "provider": "vertex",
+      "baseline": false,
+      "full_run": true,
+      "reasoning_effort": "xhigh",
+      "cost_per_run": 0.013613467350355986,
+      "latency_ms": 58823.608338832855,
+      "output_tokens_per_run": 3332.0,
+      "reasoning_tokens_per_run": 20952.0,
+      "input_per_1m": 0.09999999999999999,
+      "output_per_1m": 0.5,
+      "quality": {
+       "same_pct": 3.0,
+       "worse_pct": 25.0,
+       "same_or_better_pct": 75.0,
+       "better_pct": 72.0
+      },
+      "quality_by_evaluator": {
+       "1": {
+        "same_pct": 3.0,
+        "worse_pct": 25.0,
+        "same_or_better_pct": 75.0,
+        "better_pct": 72.0
+       }
+      },
+      "mix": null
+     },
+     {
+      "name": "deepseek-v4.1-flash-1017",
+      "provider": "alibaba",
+      "baseline": false,
+      "full_run": true,
+      "reasoning_effort": "max",
+      "cost_per_run": 0.02171339272160704,
+      "latency_ms": 57642.79055762291,
+      "output_tokens_per_run": 1999.0,
+      "reasoning_tokens_per_run": 14798.0,
+      "input_per_1m": 0.3,
+      "output_per_1m": 1.2,
+      "quality": {
+       "same_pct": 8.0,
+       "worse_pct": 11.0,
+       "same_or_better_pct": 89.0,
+       "better_pct": 81.0
+      },
+      "quality_by_evaluator": {
+       "1": {
+        "same_pct": 8.0,
+        "worse_pct": 11.0,
+        "same_or_better_pct": 89.0,
+        "better_pct": 81.0
+       }
+      },
+      "mix": null
+     },
+     {
+      "name": "glm-5.3-flash",
+      "provider": "together",
+      "baseline": false,
+      "full_run": true,
+      "reasoning_effort": "max",
+      "cost_per_run": 0.009124429887640102,
+      "latency_ms": 27210.52529144287,
+      "output_tokens_per_run": 2194.0,
+      "reasoning_tokens_per_run": 13518.0,
+      "input_per_1m": 0.15,
+      "output_per_1m": 0.5,
+      "quality": {
+       "same_pct": 3.0,
+       "worse_pct": 21.0,
+       "same_or_better_pct": 79.0,
+       "better_pct": 76.0
+      },
+      "quality_by_evaluator": {
+       "1": {
+        "same_pct": 3.0,
+        "worse_pct": 21.0,
+        "same_or_better_pct": 79.0,
+        "better_pct": 76.0
+       }
+      },
+      "mix": null
+     },
+     {
+      "name": "glm-5.3-flashx",
+      "provider": "zai",
+      "baseline": false,
+      "full_run": true,
+      "reasoning_effort": null,
+      "cost_per_run": 0.01847543748437384,
+      "latency_ms": 47759.31128966808,
+      "output_tokens_per_run": 2184.0,
+      "reasoning_tokens_per_run": 10966.5,
+      "input_per_1m": 0.37,
+      "output_per_1m": 1.25,
+      "quality": {
+       "same_pct": 1.0,
+       "worse_pct": 19.0,
+       "same_or_better_pct": 81.0,
+       "better_pct": 80.0
+      },
+      "quality_by_evaluator": {
+       "1": {
+        "same_pct": 1.0,
+        "worse_pct": 19.0,
+        "same_or_better_pct": 81.0,
+        "better_pct": 80.0
+       }
+      },
+      "mix": null
+     },
+     {
+      "name": "gpt-6-luna",
+      "provider": "azure",
+      "baseline": false,
+      "full_run": true,
+      "reasoning_effort": "high",
+      "cost_per_run": 0.003195439452064721,
+      "latency_ms": 49636.62380027771,
+      "output_tokens_per_run": 1192.5,
+      "reasoning_tokens_per_run": 3645.0,
+      "input_per_1m": 0.09999999999999999,
+      "output_per_1m": 0.5,
+      "quality": {
+       "same_pct": 10.0,
+       "worse_pct": 35.0,
+       "same_or_better_pct": 65.0,
+       "better_pct": 55.0
+      },
+      "quality_by_evaluator": {
+       "1": {
+        "same_pct": 10.0,
+        "worse_pct": 35.0,
+        "same_or_better_pct": 65.0,
+        "better_pct": 55.0
+       }
+      },
+      "mix": null
+     },
+     {
+      "name": "inkling-2-small",
+      "provider": "together",
+      "baseline": false,
+      "full_run": true,
+      "reasoning_effort": null,
+      "cost_per_run": 0.016748055043813263,
+      "latency_ms": 32563.13857316971,
+      "output_tokens_per_run": 2781.5,
+      "reasoning_tokens_per_run": 12031.5,
+      "input_per_1m": 0.3,
+      "output_per_1m": 1.0,
+      "quality": {
+       "same_pct": 2.0,
+       "worse_pct": 58.0,
+       "same_or_better_pct": 42.0,
+       "better_pct": 40.0
+      },
+      "quality_by_evaluator": {
+       "1": {
+        "same_pct": 2.0,
+        "worse_pct": 58.0,
+        "same_or_better_pct": 42.0,
+        "better_pct": 40.0
+       }
+      },
+      "mix": null
+     },
+     {
+      "name": "minimax-m3.1-flash",
+      "provider": "together",
+      "baseline": false,
+      "full_run": false,
+      "reasoning_effort": "medium",
+      "cost_per_run": 0.002373922395521409,
+      "latency_ms": 11724.139404296875,
+      "output_tokens_per_run": 1.0,
+      "reasoning_tokens_per_run": 2047.0,
+      "input_per_1m": 0.15,
+      "output_per_1m": 0.6,
+      "quality": {
+       "same_pct": 0.0,
+       "worse_pct": 100.0,
+       "same_or_better_pct": 0.0,
+       "better_pct": 0.0
+      },
+      "quality_by_evaluator": {
+       "1": {
+        "same_pct": 0.0,
+        "worse_pct": 100.0,
+        "same_or_better_pct": 0.0,
+        "better_pct": 0.0
+       }
+      },
+      "mix": null
+     },
+     {
+      "name": "mistral-medium-3.5",
+      "provider": "mistral",
+      "baseline": false,
+      "full_run": false,
+      "reasoning_effort": "none",
+      "cost_per_run": 0.023495598077867698,
+      "latency_ms": 10817.391860246658,
+      "output_tokens_per_run": 1287.5,
+      "reasoning_tokens_per_run": 0.0,
+      "input_per_1m": 1.5,
+      "output_per_1m": 7.5,
+      "quality": {
+       "same_pct": 0.0,
+       "worse_pct": 93.3,
+       "same_or_better_pct": 6.7,
+       "better_pct": 6.7
+      },
+      "quality_by_evaluator": {
+       "1": {
+        "same_pct": 0.0,
+        "worse_pct": 93.3,
+        "same_or_better_pct": 6.7,
+        "better_pct": 6.7
+       }
+      },
+      "mix": null
+     },
+     {
+      "name": "muse-ember",
+      "provider": "meta",
+      "baseline": false,
+      "full_run": true,
+      "reasoning_effort": "high",
+      "cost_per_run": 0.0026915027366277533,
+      "latency_ms": 11196.39286917448,
+      "output_tokens_per_run": 1948.0,
+      "reasoning_tokens_per_run": 2057.0,
+      "input_per_1m": 0.09999999999999999,
+      "output_per_1m": 0.5,
+      "quality": {
+       "same_pct": 4.0,
+       "worse_pct": 48.0,
+       "same_or_better_pct": 52.0,
+       "better_pct": 48.0
+      },
+      "quality_by_evaluator": {
+       "1": {
+        "same_pct": 4.0,
+        "worse_pct": 48.0,
+        "same_or_better_pct": 52.0,
+        "better_pct": 48.0
+       }
+      },
+      "mix": {
+       "share": 100.0,
+       "num_calls": 20,
+       "cost_per_run": 0.0026915027366277533,
+       "quality": {
+        "same_pct": 5.0,
+        "worse_pct": 35.0,
+        "same_or_better_pct": 65.0,
+        "better_pct": 60.0
+       },
+       "reasoning_efforts": [
+        "xhigh",
+        "high",
+        "medium",
+        "max"
+       ]
+      }
+     },
+     {
+      "name": "qwen3.7-flash",
+      "provider": "alibaba",
+      "baseline": false,
+      "full_run": false,
+      "reasoning_effort": "medium",
+      "cost_per_run": 0.0009505673740298447,
+      "latency_ms": 29915.313472390175,
+      "output_tokens_per_run": 1876.5,
+      "reasoning_tokens_per_run": 3538.0,
+      "input_per_1m": 0.03,
+      "output_per_1m": 0.13,
+      "quality": {
+       "same_pct": 0.0,
+       "worse_pct": 96.7,
+       "same_or_better_pct": 3.3,
+       "better_pct": 3.3
+      },
+      "quality_by_evaluator": {
+       "1": {
+        "same_pct": 0.0,
+        "worse_pct": 96.7,
+        "same_or_better_pct": 3.3,
+        "better_pct": 3.3
+       }
+      },
+      "mix": null
+     },
+     {
+      "name": "qwen3.8-flash",
+      "provider": "alibaba",
+      "baseline": false,
+      "full_run": false,
+      "reasoning_effort": "medium",
+      "cost_per_run": 0.003028144994219449,
+      "latency_ms": 29005.874631166458,
+      "output_tokens_per_run": 2763.0,
+      "reasoning_tokens_per_run": 980.0,
+      "input_per_1m": 0.15,
+      "output_per_1m": 0.47,
+      "quality": {
+       "same_pct": 3.3,
+       "worse_pct": 86.7,
+       "same_or_better_pct": 13.3,
+       "better_pct": 10.0
+      },
+      "quality_by_evaluator": {
+       "1": {
+        "same_pct": 3.3,
+        "worse_pct": 86.7,
+        "same_or_better_pct": 13.3,
+        "better_pct": 10.0
+       }
+      },
+      "mix": null
+     }
+    ]
+   },
+   {
+    "optimization_objective": "same_cost_best_quality",
+    "recommendation": {
+     "cost_per_run": 0.018566152013115306,
+     "quality": {
+      "same_pct": 15.0,
+      "worse_pct": 20.0,
+      "same_or_better_pct": 80.0,
+      "better_pct": 65.0
+     },
+     "monthly_cost": 17.24795522018412,
+     "baseline_monthly_cost": 39.580968750000004,
+     "monthly_savings": 22.333013529815883,
+     "savings_pct": 56.4
+    },
+    "validation": {
+     "num_better": 13,
+     "num_same": 3,
+     "num_worse": 4
+    },
+    "models": [
+     {
+      "name": "gpt-5.1",
+      "provider": "openai",
+      "baseline": true,
+      "full_run": true,
+      "reasoning_effort": null,
+      "cost_per_run": 0.04260599434876211,
+      "latency_ms": 21893.106501579285,
+      "output_tokens_per_run": 3231.5,
+      "reasoning_tokens_per_run": 0.0,
+      "input_per_1m": 1.25,
+      "output_per_1m": 10.0,
+      "quality": null,
+      "quality_by_evaluator": {},
+      "mix": null
+     },
+     {
+      "name": "claude-haiku-5.5",
+      "provider": "vertex",
+      "baseline": false,
+      "full_run": true,
+      "reasoning_effort": "xhigh",
+      "cost_per_run": 0.013613467350355986,
+      "latency_ms": 58823.608338832855,
+      "output_tokens_per_run": 3332.0,
+      "reasoning_tokens_per_run": 20952.0,
+      "input_per_1m": 0.09999999999999999,
+      "output_per_1m": 0.5,
+      "quality": {
+       "same_pct": 3.0,
+       "worse_pct": 25.0,
+       "same_or_better_pct": 75.0,
+       "better_pct": 72.0
+      },
+      "quality_by_evaluator": {
+       "1": {
+        "same_pct": 3.0,
+        "worse_pct": 25.0,
+        "same_or_better_pct": 75.0,
+        "better_pct": 72.0
+       }
+      },
+      "mix": null
+     },
+     {
+      "name": "deepseek-v4.1-flash-1017",
+      "provider": "alibaba",
+      "baseline": false,
+      "full_run": true,
+      "reasoning_effort": "max",
+      "cost_per_run": 0.02171339272160704,
+      "latency_ms": 57642.79055762291,
+      "output_tokens_per_run": 1999.0,
+      "reasoning_tokens_per_run": 14798.0,
+      "input_per_1m": 0.3,
+      "output_per_1m": 1.2,
+      "quality": {
+       "same_pct": 8.0,
+       "worse_pct": 11.0,
+       "same_or_better_pct": 89.0,
+       "better_pct": 81.0
+      },
+      "quality_by_evaluator": {
+       "1": {
+        "same_pct": 8.0,
+        "worse_pct": 11.0,
+        "same_or_better_pct": 89.0,
+        "better_pct": 81.0
+       }
+      },
+      "mix": {
+       "share": 75.0,
+       "num_calls": 15,
+       "cost_per_run": 0.02171339272160704,
+       "quality": {
+        "same_pct": 13.3,
+        "worse_pct": 20.0,
+        "same_or_better_pct": 80.0,
+        "better_pct": 66.7
+       },
+       "reasoning_efforts": [
+        "max"
+       ]
+      }
+     },
+     {
+      "name": "glm-5.3-flash",
+      "provider": "together",
+      "baseline": false,
+      "full_run": true,
+      "reasoning_effort": "max",
+      "cost_per_run": 0.009124429887640102,
+      "latency_ms": 27210.52529144287,
+      "output_tokens_per_run": 2194.0,
+      "reasoning_tokens_per_run": 13518.0,
+      "input_per_1m": 0.15,
+      "output_per_1m": 0.5,
+      "quality": {
+       "same_pct": 3.0,
+       "worse_pct": 21.0,
+       "same_or_better_pct": 79.0,
+       "better_pct": 76.0
+      },
+      "quality_by_evaluator": {
+       "1": {
+        "same_pct": 3.0,
+        "worse_pct": 21.0,
+        "same_or_better_pct": 79.0,
+        "better_pct": 76.0
+       }
+      },
+      "mix": {
+       "share": 25.0,
+       "num_calls": 5,
+       "cost_per_run": 0.009124429887640102,
+       "quality": {
+        "same_pct": 20.0,
+        "worse_pct": 20.0,
+        "same_or_better_pct": 80.0,
+        "better_pct": 60.0
+       },
+       "reasoning_efforts": [
+        "max"
+       ]
+      }
+     },
+     {
+      "name": "glm-5.3-flashx",
+      "provider": "zai",
+      "baseline": false,
+      "full_run": true,
+      "reasoning_effort": null,
+      "cost_per_run": 0.01847543748437384,
+      "latency_ms": 47759.31128966808,
+      "output_tokens_per_run": 2184.0,
+      "reasoning_tokens_per_run": 10966.5,
+      "input_per_1m": 0.37,
+      "output_per_1m": 1.25,
+      "quality": {
+       "same_pct": 1.0,
+       "worse_pct": 19.0,
+       "same_or_better_pct": 81.0,
+       "better_pct": 80.0
+      },
+      "quality_by_evaluator": {
+       "1": {
+        "same_pct": 1.0,
+        "worse_pct": 19.0,
+        "same_or_better_pct": 81.0,
+        "better_pct": 80.0
+       }
+      },
+      "mix": null
+     },
+     {
+      "name": "gpt-6-luna",
+      "provider": "azure",
+      "baseline": false,
+      "full_run": true,
+      "reasoning_effort": "high",
+      "cost_per_run": 0.003195439452064721,
+      "latency_ms": 49636.62380027771,
+      "output_tokens_per_run": 1192.5,
+      "reasoning_tokens_per_run": 3645.0,
+      "input_per_1m": 0.09999999999999999,
+      "output_per_1m": 0.5,
+      "quality": {
+       "same_pct": 10.0,
+       "worse_pct": 35.0,
+       "same_or_better_pct": 65.0,
+       "better_pct": 55.0
+      },
+      "quality_by_evaluator": {
+       "1": {
+        "same_pct": 10.0,
+        "worse_pct": 35.0,
+        "same_or_better_pct": 65.0,
+        "better_pct": 55.0
+       }
+      },
+      "mix": null
+     },
+     {
+      "name": "inkling-2-small",
+      "provider": "together",
+      "baseline": false,
+      "full_run": true,
+      "reasoning_effort": null,
+      "cost_per_run": 0.016748055043813263,
+      "latency_ms": 32563.13857316971,
+      "output_tokens_per_run": 2781.5,
+      "reasoning_tokens_per_run": 12031.5,
+      "input_per_1m": 0.3,
+      "output_per_1m": 1.0,
+      "quality": {
+       "same_pct": 2.0,
+       "worse_pct": 58.0,
+       "same_or_better_pct": 42.0,
+       "better_pct": 40.0
+      },
+      "quality_by_evaluator": {
+       "1": {
+        "same_pct": 2.0,
+        "worse_pct": 58.0,
+        "same_or_better_pct": 42.0,
+        "better_pct": 40.0
+       }
+      },
+      "mix": null
+     },
+     {
+      "name": "minimax-m3.1-flash",
+      "provider": "together",
+      "baseline": false,
+      "full_run": false,
+      "reasoning_effort": "medium",
+      "cost_per_run": 0.002373922395521409,
+      "latency_ms": 11724.139404296875,
+      "output_tokens_per_run": 1.0,
+      "reasoning_tokens_per_run": 2047.0,
+      "input_per_1m": 0.15,
+      "output_per_1m": 0.6,
+      "quality": {
+       "same_pct": 0.0,
+       "worse_pct": 100.0,
+       "same_or_better_pct": 0.0,
+       "better_pct": 0.0
+      },
+      "quality_by_evaluator": {
+       "1": {
+        "same_pct": 0.0,
+        "worse_pct": 100.0,
+        "same_or_better_pct": 0.0,
+        "better_pct": 0.0
+       }
+      },
+      "mix": null
+     },
+     {
+      "name": "mistral-medium-3.5",
+      "provider": "mistral",
+      "baseline": false,
+      "full_run": false,
+      "reasoning_effort": "none",
+      "cost_per_run": 0.023495598077867698,
+      "latency_ms": 10817.391860246658,
+      "output_tokens_per_run": 1287.5,
+      "reasoning_tokens_per_run": 0.0,
+      "input_per_1m": 1.5,
+      "output_per_1m": 7.5,
+      "quality": {
+       "same_pct": 0.0,
+       "worse_pct": 93.3,
+       "same_or_better_pct": 6.7,
+       "better_pct": 6.7
+      },
+      "quality_by_evaluator": {
+       "1": {
+        "same_pct": 0.0,
+        "worse_pct": 93.3,
+        "same_or_better_pct": 6.7,
+        "better_pct": 6.7
+       }
+      },
+      "mix": null
+     },
+     {
+      "name": "muse-ember",
+      "provider": "meta",
+      "baseline": false,
+      "full_run": true,
+      "reasoning_effort": "high",
+      "cost_per_run": 0.0026915027366277533,
+      "latency_ms": 11196.39286917448,
+      "output_tokens_per_run": 1948.0,
+      "reasoning_tokens_per_run": 2057.0,
+      "input_per_1m": 0.09999999999999999,
+      "output_per_1m": 0.5,
+      "quality": {
+       "same_pct": 4.0,
+       "worse_pct": 48.0,
+       "same_or_better_pct": 52.0,
+       "better_pct": 48.0
+      },
+      "quality_by_evaluator": {
+       "1": {
+        "same_pct": 4.0,
+        "worse_pct": 48.0,
+        "same_or_better_pct": 52.0,
+        "better_pct": 48.0
+       }
+      },
+      "mix": null
+     },
+     {
+      "name": "qwen3.7-flash",
+      "provider": "alibaba",
+      "baseline": false,
+      "full_run": false,
+      "reasoning_effort": "medium",
+      "cost_per_run": 0.0009505673740298447,
+      "latency_ms": 29915.313472390175,
+      "output_tokens_per_run": 1876.5,
+      "reasoning_tokens_per_run": 3538.0,
+      "input_per_1m": 0.03,
+      "output_per_1m": 0.13,
+      "quality": {
+       "same_pct": 0.0,
+       "worse_pct": 96.7,
+       "same_or_better_pct": 3.3,
+       "better_pct": 3.3
+      },
+      "quality_by_evaluator": {
+       "1": {
+        "same_pct": 0.0,
+        "worse_pct": 96.7,
+        "same_or_better_pct": 3.3,
+        "better_pct": 3.3
+       }
+      },
+      "mix": null
+     },
+     {
+      "name": "qwen3.8-flash",
+      "provider": "alibaba",
+      "baseline": false,
+      "full_run": false,
+      "reasoning_effort": "medium",
+      "cost_per_run": 0.003028144994219449,
+      "latency_ms": 29005.874631166458,
+      "output_tokens_per_run": 2763.0,
+      "reasoning_tokens_per_run": 980.0,
+      "input_per_1m": 0.15,
+      "output_per_1m": 0.47,
+      "quality": {
+       "same_pct": 3.3,
+       "worse_pct": 86.7,
+       "same_or_better_pct": 13.3,
+       "better_pct": 10.0
+      },
+      "quality_by_evaluator": {
+       "1": {
+        "same_pct": 3.3,
+        "worse_pct": 86.7,
+        "same_or_better_pct": 13.3,
+        "better_pct": 10.0
+       }
+      },
+      "mix": null
+     }
+    ]
+   }
+  ]
+ },
+ "suggested_routing_strategies": {
+  "routable_models": [
+   {
+    "name": "gpt-5.1",
+    "provider": "openai",
+    "baseline": true,
+    "recommended_for": [],
+    "cost_per_run": 0.04260599434876211,
+    "quality": null,
+    "user_cache_breakpoints": null
+   },
+   {
+    "name": "muse-ember",
+    "provider": "meta",
+    "baseline": false,
+    "recommended_for": [
+     "same_quality_lowest_cost"
+    ],
+    "cost_per_run": 0.0026915027366277533,
+    "quality": {
+     "same_pct": 4.0,
+     "worse_pct": 48.0,
+     "same_or_better_pct": 52.0,
+     "better_pct": 48.0
+    },
+    "user_cache_breakpoints": null
+   },
+   {
+    "name": "glm-5.3-flash",
+    "provider": "together",
+    "baseline": false,
+    "recommended_for": [
+     "same_cost_best_quality"
+    ],
+    "cost_per_run": 0.009124429887640102,
+    "quality": {
+     "same_pct": 3.0,
+     "worse_pct": 21.0,
+     "same_or_better_pct": 79.0,
+     "better_pct": 76.0
+    },
+    "user_cache_breakpoints": null
+   },
+   {
+    "name": "deepseek-v4.1-flash-1017",
+    "provider": "alibaba",
+    "baseline": false,
+    "recommended_for": [
+     "same_cost_best_quality"
+    ],
+    "cost_per_run": 0.02171339272160704,
+    "quality": {
+     "same_pct": 8.0,
+     "worse_pct": 11.0,
+     "same_or_better_pct": 89.0,
+     "better_pct": 81.0
+    },
+    "user_cache_breakpoints": null
+   },
+   {
+    "name": "gpt-6-luna",
+    "provider": "azure",
+    "baseline": false,
+    "recommended_for": [],
+    "cost_per_run": 0.003195439452064721,
+    "quality": {
+     "same_pct": 10.0,
+     "worse_pct": 35.0,
+     "same_or_better_pct": 65.0,
+     "better_pct": 55.0
+    },
+    "user_cache_breakpoints": null
+   },
+   {
+    "name": "claude-haiku-5.5",
+    "provider": "vertex",
+    "baseline": false,
+    "recommended_for": [],
+    "cost_per_run": 0.013613467350355986,
+    "quality": {
+     "same_pct": 3.0,
+     "worse_pct": 25.0,
+     "same_or_better_pct": 75.0,
+     "better_pct": 72.0
+    },
+    "user_cache_breakpoints": null
+   },
+   {
+    "name": "inkling-2-small",
+    "provider": "together",
+    "baseline": false,
+    "recommended_for": [],
+    "cost_per_run": 0.016748055043813263,
+    "quality": {
+     "same_pct": 2.0,
+     "worse_pct": 58.0,
+     "same_or_better_pct": 42.0,
+     "better_pct": 40.0
+    },
+    "user_cache_breakpoints": null
+   },
+   {
+    "name": "glm-5.3-flashx",
+    "provider": "zai",
+    "baseline": false,
+    "recommended_for": [],
+    "cost_per_run": 0.01847543748437384,
+    "quality": {
+     "same_pct": 1.0,
+     "worse_pct": 19.0,
+     "same_or_better_pct": 81.0,
+     "better_pct": 80.0
+    },
+    "user_cache_breakpoints": null
+   }
+  ],
+  "objectives": [
+   {
+    "objective": "same_quality_lowest_cost",
+    "ran": true,
+    "offered_objective": "same_quality_lowest_cost",
+    "models": [
+     {
+      "name": "muse-ember",
+      "provider": "meta",
+      "baseline": false,
+      "in_mix": true,
+      "predicted_share": 100.0,
+      "cost_per_run": 0.0026915027366277533,
+      "quality": {
+       "same_pct": 4.0,
+       "worse_pct": 48.0,
+       "same_or_better_pct": 52.0,
+       "better_pct": 48.0
+      },
+      "routed_reasoning_efforts": [
+       "xhigh",
+       "high",
+       "medium",
+       "max"
+      ]
+     },
+     {
+      "name": "gpt-5.1",
+      "provider": "openai",
+      "baseline": true,
+      "in_mix": false,
+      "predicted_share": null,
+      "cost_per_run": 0.04260599434876211,
+      "quality": null,
+      "routed_reasoning_efforts": []
+     },
+     {
+      "name": "deepseek-v4.1-flash-1017",
+      "provider": "alibaba",
+      "baseline": false,
+      "in_mix": false,
+      "predicted_share": null,
+      "cost_per_run": 0.02171339272160704,
+      "quality": {
+       "same_pct": 8.0,
+       "worse_pct": 11.0,
+       "same_or_better_pct": 89.0,
+       "better_pct": 81.0
+      },
+      "routed_reasoning_efforts": []
+     },
+     {
+      "name": "glm-5.3-flashx",
+      "provider": "zai",
+      "baseline": false,
+      "in_mix": false,
+      "predicted_share": null,
+      "cost_per_run": 0.01847543748437384,
+      "quality": {
+       "same_pct": 1.0,
+       "worse_pct": 19.0,
+       "same_or_better_pct": 81.0,
+       "better_pct": 80.0
+      },
+      "routed_reasoning_efforts": []
+     },
+     {
+      "name": "glm-5.3-flash",
+      "provider": "together",
+      "baseline": false,
+      "in_mix": false,
+      "predicted_share": null,
+      "cost_per_run": 0.009124429887640102,
+      "quality": {
+       "same_pct": 3.0,
+       "worse_pct": 21.0,
+       "same_or_better_pct": 79.0,
+       "better_pct": 76.0
+      },
+      "routed_reasoning_efforts": []
+     },
+     {
+      "name": "claude-haiku-5.5",
+      "provider": "vertex",
+      "baseline": false,
+      "in_mix": false,
+      "predicted_share": null,
+      "cost_per_run": 0.013613467350355986,
+      "quality": {
+       "same_pct": 3.0,
+       "worse_pct": 25.0,
+       "same_or_better_pct": 75.0,
+       "better_pct": 72.0
+      },
+      "routed_reasoning_efforts": []
+     },
+     {
+      "name": "gpt-6-luna",
+      "provider": "azure",
+      "baseline": false,
+      "in_mix": false,
+      "predicted_share": null,
+      "cost_per_run": 0.003195439452064721,
+      "quality": {
+       "same_pct": 10.0,
+       "worse_pct": 35.0,
+       "same_or_better_pct": 65.0,
+       "better_pct": 55.0
+      },
+      "routed_reasoning_efforts": []
+     },
+     {
+      "name": "inkling-2-small",
+      "provider": "together",
+      "baseline": false,
+      "in_mix": false,
+      "predicted_share": null,
+      "cost_per_run": 0.016748055043813263,
+      "quality": {
+       "same_pct": 2.0,
+       "worse_pct": 58.0,
+       "same_or_better_pct": 42.0,
+       "better_pct": 40.0
+      },
+      "routed_reasoning_efforts": []
+     },
+     {
+      "name": "qwen3.8-flash",
+      "provider": "alibaba",
+      "baseline": false,
+      "in_mix": false,
+      "predicted_share": null,
+      "cost_per_run": 0.003028144994219449,
+      "quality": {
+       "same_pct": 3.3,
+       "worse_pct": 86.7,
+       "same_or_better_pct": 13.3,
+       "better_pct": 10.0
+      },
+      "routed_reasoning_efforts": []
+     },
+     {
+      "name": "mistral-medium-3.5",
+      "provider": "mistral",
+      "baseline": false,
+      "in_mix": false,
+      "predicted_share": null,
+      "cost_per_run": 0.023495598077867698,
+      "quality": {
+       "same_pct": 0.0,
+       "worse_pct": 93.3,
+       "same_or_better_pct": 6.7,
+       "better_pct": 6.7
+      },
+      "routed_reasoning_efforts": []
+     },
+     {
+      "name": "qwen3.7-flash",
+      "provider": "alibaba",
+      "baseline": false,
+      "in_mix": false,
+      "predicted_share": null,
+      "cost_per_run": 0.0009505673740298447,
+      "quality": {
+       "same_pct": 0.0,
+       "worse_pct": 96.7,
+       "same_or_better_pct": 3.3,
+       "better_pct": 3.3
+      },
+      "routed_reasoning_efforts": []
+     },
+     {
+      "name": "minimax-m3.1-flash",
+      "provider": "together",
+      "baseline": false,
+      "in_mix": false,
+      "predicted_share": null,
+      "cost_per_run": 0.002373922395521409,
+      "quality": {
+       "same_pct": 0.0,
+       "worse_pct": 100.0,
+       "same_or_better_pct": 0.0,
+       "better_pct": 0.0
+      },
+      "routed_reasoning_efforts": []
+     }
+    ],
+    "default_model_order": [
+     "muse-ember",
+     "gpt-5.1",
+     "deepseek-v4.1-flash-1017",
+     "glm-5.3-flashx",
+     "glm-5.3-flash",
+     "claude-haiku-5.5",
+     "gpt-6-luna",
+     "inkling-2-small"
+    ],
+    "monthly_cost": {
+     "baseline": 39.580968750000004,
+     "strategy": 2.500406042327183
+    },
+    "not_selectable": [
+     {
+      "deployments": [
+       {
+        "model": "claude-fable-5",
+        "provider": "bedrock",
+        "region": "US"
+       },
+       {
+        "model": "claude-fable-5",
+        "provider": "bedrock",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "claude-fable-5.1",
+        "provider": "bedrock",
+        "region": "US"
+       },
+       {
+        "model": "claude-fable-5.1",
+        "provider": "bedrock",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "claude-haiku-4.5",
+        "provider": "bedrock",
+        "region": "US"
+       },
+       {
+        "model": "claude-haiku-4.5",
+        "provider": "bedrock",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "claude-haiku-4.5",
+        "provider": "bedrock",
+        "region": "EU"
+       },
+       {
+        "model": "claude-opus-4.5",
+        "provider": "bedrock",
+        "region": "US"
+       },
+       {
+        "model": "claude-opus-4.5",
+        "provider": "bedrock",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "claude-opus-4.5",
+        "provider": "bedrock",
+        "region": "EU"
+       },
+       {
+        "model": "claude-opus-4.7",
+        "provider": "bedrock",
+        "region": "US"
+       },
+       {
+        "model": "claude-opus-4.7",
+        "provider": "bedrock",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "claude-opus-4.7",
+        "provider": "bedrock",
+        "region": "EU"
+       },
+       {
+        "model": "claude-opus-4.8",
+        "provider": "bedrock",
+        "region": "EU"
+       },
+       {
+        "model": "claude-opus-5",
+        "provider": "bedrock",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "claude-opus-5",
+        "provider": "bedrock",
+        "region": "US"
+       },
+       {
+        "model": "claude-opus-5",
+        "provider": "bedrock",
+        "region": "EU"
+       },
+       {
+        "model": "claude-opus-5.5",
+        "provider": "bedrock",
+        "region": "US"
+       },
+       {
+        "model": "claude-opus-5.5",
+        "provider": "bedrock",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "claude-opus-5.5",
+        "provider": "bedrock",
+        "region": "EU"
+       },
+       {
+        "model": "claude-sonnet-4.6",
+        "provider": "bedrock",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "claude-sonnet-4.6",
+        "provider": "bedrock",
+        "region": "US"
+       },
+       {
+        "model": "claude-sonnet-4.6",
+        "provider": "bedrock",
+        "region": "EU"
+       },
+       {
+        "model": "claude-sonnet-5",
+        "provider": "bedrock",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "claude-sonnet-5",
+        "provider": "bedrock",
+        "region": "US"
+       },
+       {
+        "model": "claude-sonnet-5",
+        "provider": "bedrock",
+        "region": "EU"
+       },
+       {
+        "model": "claude-sonnet-5.5",
+        "provider": "bedrock",
+        "region": "US"
+       },
+       {
+        "model": "claude-sonnet-5.5",
+        "provider": "bedrock",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "claude-sonnet-5.5",
+        "provider": "bedrock",
+        "region": "EU"
+       },
+       {
+        "model": "minimax-m2.1",
+        "provider": "bedrock",
+        "region": "eu-west-1"
+       },
+       {
+        "model": "minimax-m2.1",
+        "provider": "bedrock",
+        "region": "us-east-2"
+       },
+       {
+        "model": "minimax-m2.1",
+        "provider": "bedrock",
+        "region": "eu-central-1"
+       },
+       {
+        "model": "minimax-m2.1",
+        "provider": "bedrock",
+        "region": "us-west-2"
+       },
+       {
+        "model": "minimax-m2.1",
+        "provider": "bedrock",
+        "region": "us-east-1"
+       },
+       {
+        "model": "minimax-m2.1",
+        "provider": "bedrock",
+        "region": "eu-west-2"
+       },
+       {
+        "model": "minimax-m2.5",
+        "provider": "bedrock",
+        "region": "eu-west-1"
+       },
+       {
+        "model": "minimax-m2.5",
+        "provider": "bedrock",
+        "region": "us-east-2"
+       },
+       {
+        "model": "minimax-m2.5",
+        "provider": "bedrock",
+        "region": "eu-central-1"
+       },
+       {
+        "model": "minimax-m2.5",
+        "provider": "bedrock",
+        "region": "us-west-2"
+       },
+       {
+        "model": "minimax-m2.5",
+        "provider": "bedrock",
+        "region": "us-east-1"
+       },
+       {
+        "model": "minimax-m2.5",
+        "provider": "bedrock",
+        "region": "eu-west-2"
+       },
+       {
+        "model": "kimi-k2.5",
+        "provider": "bedrock",
+        "region": "eu-north-1"
+       },
+       {
+        "model": "kimi-k2.5",
+        "provider": "bedrock",
+        "region": "us-east-2"
+       },
+       {
+        "model": "kimi-k2.5",
+        "provider": "bedrock",
+        "region": "us-west-2"
+       },
+       {
+        "model": "kimi-k2.5",
+        "provider": "bedrock",
+        "region": "us-east-1"
+       },
+       {
+        "model": "kimi-k2.5",
+        "provider": "bedrock",
+        "region": "eu-west-2"
+       },
+       {
+        "model": "kimi-k3",
+        "provider": "bedrock",
+        "region": "US"
+       },
+       {
+        "model": "kimi-k3",
+        "provider": "bedrock",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-5.4",
+        "provider": "bedrock",
+        "region": "US"
+       },
+       {
+        "model": "gpt-5.5",
+        "provider": "bedrock",
+        "region": "US"
+       },
+       {
+        "model": "gpt-5.6-sol",
+        "provider": "bedrock",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-5.6-sol",
+        "provider": "bedrock",
+        "region": "US"
+       },
+       {
+        "model": "gpt-5.6-terra",
+        "provider": "bedrock",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-5.6-terra",
+        "provider": "bedrock",
+        "region": "US"
+       },
+       {
+        "model": "gpt-6-astra",
+        "provider": "bedrock",
+        "region": "US"
+       },
+       {
+        "model": "gpt-6-astra",
+        "provider": "bedrock",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-6-sol",
+        "provider": "bedrock",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-6-sol",
+        "provider": "bedrock",
+        "region": "US"
+       },
+       {
+        "model": "gpt-6.1-sol",
+        "provider": "bedrock",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-6.1-sol",
+        "provider": "bedrock",
+        "region": "US"
+       },
+       {
+        "model": "grok-4.6",
+        "provider": "bedrock",
+        "region": "US"
+       },
+       {
+        "model": "grok-4.6",
+        "provider": "bedrock",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "grok-4.7",
+        "provider": "bedrock",
+        "region": "US"
+       },
+       {
+        "model": "grok-4.7",
+        "provider": "bedrock",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "glm-4.7",
+        "provider": "bedrock",
+        "region": "eu-north-1"
+       },
+       {
+        "model": "glm-4.7",
+        "provider": "bedrock",
+        "region": "us-east-2"
+       },
+       {
+        "model": "glm-4.7",
+        "provider": "bedrock",
+        "region": "us-west-2"
+       },
+       {
+        "model": "glm-4.7",
+        "provider": "bedrock",
+        "region": "us-east-1"
+       },
+       {
+        "model": "glm-4.7",
+        "provider": "bedrock",
+        "region": "eu-west-2"
+       },
+       {
+        "model": "glm-5",
+        "provider": "bedrock",
+        "region": "eu-north-1"
+       },
+       {
+        "model": "glm-5",
+        "provider": "bedrock",
+        "region": "us-east-2"
+       },
+       {
+        "model": "glm-5",
+        "provider": "bedrock",
+        "region": "us-west-2"
+       },
+       {
+        "model": "glm-5",
+        "provider": "bedrock",
+        "region": "us-east-1"
+       },
+       {
+        "model": "glm-5",
+        "provider": "bedrock",
+        "region": "eu-west-2"
+       },
+       {
+        "model": "gemini-3-flash-preview",
+        "provider": "vertex",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gemini-3.1-flash-lite",
+        "provider": "vertex",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gemini-3.1-flash-lite",
+        "provider": "vertex",
+        "region": "EU"
+       },
+       {
+        "model": "gemini-3.1-flash-lite",
+        "provider": "vertex",
+        "region": "US"
+       },
+       {
+        "model": "gemini-3.5-flash",
+        "provider": "vertex",
+        "region": "EU"
+       },
+       {
+        "model": "gemini-3.5-flash",
+        "provider": "vertex",
+        "region": "US"
+       },
+       {
+        "model": "gemini-3.5-flash",
+        "provider": "vertex",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gemini-3.5-flash-lite",
+        "provider": "vertex",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gemini-3.5-flash-lite",
+        "provider": "vertex",
+        "region": "EU"
+       },
+       {
+        "model": "gemini-3.5-flash-lite",
+        "provider": "vertex",
+        "region": "US"
+       },
+       {
+        "model": "gemini-3.6-flash",
+        "provider": "vertex",
+        "region": "EU"
+       },
+       {
+        "model": "gemini-3.6-flash",
+        "provider": "vertex",
+        "region": "US"
+       },
+       {
+        "model": "gemini-3.6-flash",
+        "provider": "vertex",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gemini-3.7-flash",
+        "provider": "vertex",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gemini-3.7-flash",
+        "provider": "vertex",
+        "region": "EU"
+       },
+       {
+        "model": "gemini-3.7-flash",
+        "provider": "vertex",
+        "region": "US"
+       },
+       {
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "region": "EU"
+       },
+       {
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "region": "US"
+       },
+       {
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "claude-fable-5",
+        "provider": "vertex",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "claude-fable-5.1",
+        "provider": "vertex",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "claude-haiku-4.5",
+        "provider": "vertex",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "claude-opus-4.6",
+        "provider": "vertex",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "claude-opus-4.7",
+        "provider": "vertex",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "claude-opus-4.8",
+        "provider": "vertex",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "claude-opus-5",
+        "provider": "vertex",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "claude-opus-5.5",
+        "provider": "vertex",
+        "region": "EU"
+       },
+       {
+        "model": "claude-opus-5.5",
+        "provider": "vertex",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "claude-opus-5.5",
+        "provider": "vertex",
+        "region": "US"
+       },
+       {
+        "model": "claude-sonnet-4.6",
+        "provider": "vertex",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "claude-sonnet-5",
+        "provider": "vertex",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "claude-sonnet-5.5",
+        "provider": "vertex",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "claude-sonnet-5.5",
+        "provider": "vertex",
+        "region": "US"
+       },
+       {
+        "model": "claude-sonnet-5.5",
+        "provider": "vertex",
+        "region": "EU"
+       },
+       {
+        "model": "grok-4.20-reasoning",
+        "provider": "vertex",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "grok-4.6",
+        "provider": "vertex",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "grok-4.7",
+        "provider": "vertex",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "glm-5.2",
+        "provider": "vertex",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-6.1-sol",
+        "provider": "azure",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-6.1-sol",
+        "provider": "azure",
+        "region": "EU"
+       },
+       {
+        "model": "gpt-6.1-sol",
+        "provider": "azure",
+        "region": "US"
+       },
+       {
+        "model": "gpt-6-astra",
+        "provider": "azure",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-6-astra",
+        "provider": "azure",
+        "region": "EU"
+       },
+       {
+        "model": "gpt-6-astra",
+        "provider": "azure",
+        "region": "US"
+       },
+       {
+        "model": "gpt-6-sol",
+        "provider": "azure",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-6-sol",
+        "provider": "azure",
+        "region": "EU"
+       },
+       {
+        "model": "gpt-6-sol",
+        "provider": "azure",
+        "region": "US"
+       },
+       {
+        "model": "gpt-5.6-sol",
+        "provider": "azure",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-5.6-sol",
+        "provider": "azure",
+        "region": "EU"
+       },
+       {
+        "model": "gpt-5.6-sol",
+        "provider": "azure",
+        "region": "US"
+       },
+       {
+        "model": "gpt-5.6-terra",
+        "provider": "azure",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-5.6-terra",
+        "provider": "azure",
+        "region": "EU"
+       },
+       {
+        "model": "gpt-5.6-terra",
+        "provider": "azure",
+        "region": "US"
+       },
+       {
+        "model": "gpt-5.5",
+        "provider": "azure",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-5.5",
+        "provider": "azure",
+        "region": "EU"
+       },
+       {
+        "model": "gpt-5.5",
+        "provider": "azure",
+        "region": "US"
+       },
+       {
+        "model": "gpt-5.4",
+        "provider": "azure",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-5.4",
+        "provider": "azure",
+        "region": "EU"
+       },
+       {
+        "model": "gpt-5.4",
+        "provider": "azure",
+        "region": "US"
+       },
+       {
+        "model": "gpt-5.4-pro",
+        "provider": "azure",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-5.4-mini",
+        "provider": "azure",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-5.4-mini",
+        "provider": "azure",
+        "region": "EU"
+       },
+       {
+        "model": "gpt-5.4-mini",
+        "provider": "azure",
+        "region": "US"
+       },
+       {
+        "model": "gpt-5.4-nano",
+        "provider": "azure",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-5.3-codex",
+        "provider": "azure",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-5.2-codex",
+        "provider": "azure",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-5.2",
+        "provider": "azure",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-5.2",
+        "provider": "azure",
+        "region": "US"
+       },
+       {
+        "model": "gpt-5.1",
+        "provider": "azure",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-5.1",
+        "provider": "azure",
+        "region": "EU"
+       },
+       {
+        "model": "gpt-5.1",
+        "provider": "azure",
+        "region": "US"
+       },
+       {
+        "model": "gpt-5.1-codex",
+        "provider": "azure",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-5.1-codex-max",
+        "provider": "azure",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-5.1-codex-mini",
+        "provider": "azure",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-5",
+        "provider": "azure",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-5",
+        "provider": "azure",
+        "region": "EU"
+       },
+       {
+        "model": "gpt-5",
+        "provider": "azure",
+        "region": "US"
+       },
+       {
+        "model": "gpt-5-pro",
+        "provider": "azure",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-5-codex",
+        "provider": "azure",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-5-mini",
+        "provider": "azure",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-5-mini",
+        "provider": "azure",
+        "region": "EU"
+       },
+       {
+        "model": "gpt-5-mini",
+        "provider": "azure",
+        "region": "US"
+       },
+       {
+        "model": "gpt-4.1",
+        "provider": "azure",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-4.1",
+        "provider": "azure",
+        "region": "EU"
+       },
+       {
+        "model": "gpt-4.1",
+        "provider": "azure",
+        "region": "US"
+       },
+       {
+        "model": "gpt-4o",
+        "provider": "openai",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-5",
+        "provider": "openai",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-5.1",
+        "provider": "openai",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-5.2",
+        "provider": "openai",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-5.2-pro",
+        "provider": "openai",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-6-astra",
+        "provider": "openai",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-6-sol",
+        "provider": "openai",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-5.6-sol",
+        "provider": "openai",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-5.6-terra",
+        "provider": "openai",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-5.5",
+        "provider": "openai",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-5.5-pro",
+        "provider": "openai",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-5.4",
+        "provider": "openai",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-5.4-pro",
+        "provider": "openai",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-5.4-mini",
+        "provider": "openai",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-5.4-nano",
+        "provider": "openai",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-5-pro",
+        "provider": "openai",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-5.3-codex",
+        "provider": "openai",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-5-mini",
+        "provider": "openai",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "o3",
+        "provider": "openai",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-6.1-sol",
+        "provider": "openai",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "claude-haiku-4.5",
+        "provider": "anthropic",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "region": "US"
+       },
+       {
+        "model": "claude-sonnet-5.5",
+        "provider": "anthropic",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "claude-sonnet-5.5",
+        "provider": "anthropic",
+        "region": "US"
+       },
+       {
+        "model": "claude-sonnet-4.6",
+        "provider": "anthropic",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "claude-sonnet-4.6",
+        "provider": "anthropic",
+        "region": "US"
+       },
+       {
+        "model": "claude-opus-4.5",
+        "provider": "anthropic",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "claude-opus-4.6",
+        "provider": "anthropic",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "claude-opus-4.6",
+        "provider": "anthropic",
+        "region": "US"
+       },
+       {
+        "model": "claude-opus-4.7",
+        "provider": "anthropic",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "claude-opus-4.7",
+        "provider": "anthropic",
+        "region": "US"
+       },
+       {
+        "model": "claude-fable-5",
+        "provider": "anthropic",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "claude-fable-5",
+        "provider": "anthropic",
+        "region": "US"
+       },
+       {
+        "model": "claude-fable-5.1",
+        "provider": "anthropic",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "claude-fable-5.1",
+        "provider": "anthropic",
+        "region": "US"
+       },
+       {
+        "model": "claude-opus-5.5",
+        "provider": "anthropic",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "claude-opus-5.5",
+        "provider": "anthropic",
+        "region": "US"
+       },
+       {
+        "model": "claude-opus-5",
+        "provider": "anthropic",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "claude-opus-5",
+        "provider": "anthropic",
+        "region": "US"
+       },
+       {
+        "model": "claude-opus-4.8",
+        "provider": "anthropic",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "claude-opus-4.8",
+        "provider": "anthropic",
+        "region": "US"
+       },
+       {
+        "model": "gemini-3.1-flash-lite",
+        "provider": "google",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gemini-3.5-flash-lite",
+        "provider": "google",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gemini-3-flash-preview",
+        "provider": "google",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gemini-3.5-flash",
+        "provider": "google",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gemini-3.6-flash",
+        "provider": "google",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gemini-3.8-flash",
+        "provider": "google",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gemini-3.1-pro-preview",
+        "provider": "google",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "glm-5.3",
+        "provider": "mistral",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "glm-5.3",
+        "provider": "mistral",
+        "region": "EU"
+       },
+       {
+        "model": "mistral-large-4",
+        "provider": "mistral",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "mistral-large-4",
+        "provider": "mistral",
+        "region": "EU"
+       },
+       {
+        "model": "qwen3.8-max",
+        "provider": "alibaba",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "qwen3.8-max",
+        "provider": "alibaba",
+        "region": "US"
+       },
+       {
+        "model": "qwen3.8-max-0902",
+        "provider": "alibaba",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "qwen3.7-max",
+        "provider": "alibaba",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "qwen3.7-max-2026-06-08",
+        "provider": "alibaba",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "qwen3.7-max-preview",
+        "provider": "alibaba",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "qwen3.7-plus",
+        "provider": "alibaba",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "qwen3.7-plus",
+        "provider": "alibaba",
+        "region": "US"
+       },
+       {
+        "model": "qwen3.6-plus",
+        "provider": "alibaba",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "qwen3.5-plus",
+        "provider": "alibaba",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "qwen3.5-plus-2026-04-20",
+        "provider": "alibaba",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "qwen-plus",
+        "provider": "alibaba",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "qwen-plus",
+        "provider": "alibaba",
+        "region": "EU"
+       },
+       {
+        "model": "qwen3.6-flash",
+        "provider": "alibaba",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "qwen3.6-flash",
+        "provider": "alibaba",
+        "region": "US"
+       },
+       {
+        "model": "qwen3.8-2.4t-a95b",
+        "provider": "alibaba",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "qwen3.8-27b",
+        "provider": "alibaba",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "qwen3.6-35b-a3b",
+        "provider": "alibaba",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "qwen3.6-27b",
+        "provider": "alibaba",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "qwen3.5-397b-a17b",
+        "provider": "alibaba",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "qwen3.5-122b-a10b",
+        "provider": "alibaba",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "qwen3.5-35b-a3b",
+        "provider": "alibaba",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "deepseek-v4-pro-0813",
+        "provider": "alibaba",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "kimi-k3",
+        "provider": "alibaba",
+        "region": "US"
+       },
+       {
+        "model": "kimi-k3",
+        "provider": "alibaba",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "kimi-k2.7-code",
+        "provider": "alibaba",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "glm-5.3",
+        "provider": "alibaba",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "glm-5.3",
+        "provider": "alibaba",
+        "region": "US"
+       },
+       {
+        "model": "glm-5.2",
+        "provider": "alibaba",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "glm-5.2",
+        "provider": "alibaba",
+        "region": "US"
+       },
+       {
+        "model": "glm-5.1",
+        "provider": "alibaba",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "glm-5.3-prime",
+        "provider": "alibaba",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "grok-4.3",
+        "provider": "spacexai",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "grok-4.5",
+        "provider": "spacexai",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "grok-4.6",
+        "provider": "spacexai",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "grok-4.6",
+        "provider": "spacexai",
+        "region": "US"
+       },
+       {
+        "model": "grok-4.7",
+        "provider": "spacexai",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "grok-4.7",
+        "provider": "spacexai",
+        "region": "US"
+       },
+       {
+        "model": "grok-4.20-reasoning",
+        "provider": "spacexai",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gemini-4-argon",
+        "provider": "google",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gemini-4-argon",
+        "provider": "vertex",
+        "region": "EU"
+       },
+       {
+        "model": "gemini-4-argon",
+        "provider": "vertex",
+        "region": "US"
+       },
+       {
+        "model": "gemini-4-argon",
+        "provider": "vertex",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-6.1-terra",
+        "provider": "bedrock",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-6.1-terra",
+        "provider": "bedrock",
+        "region": "US"
+       },
+       {
+        "model": "gpt-6.1-terra",
+        "provider": "openai",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-6.1-terra",
+        "provider": "azure",
+        "region": "EU"
+       },
+       {
+        "model": "kimi-k3.1-pro-highspeed",
+        "provider": "bedrock",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "kimi-k3.1-pro-highspeed",
+        "provider": "bedrock",
+        "region": "US"
+       },
+       {
+        "model": "kimi-k3.1-pro",
+        "provider": "alibaba",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "claude-fable-5.2",
+        "provider": "anthropic",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "claude-fable-5.2",
+        "provider": "anthropic",
+        "region": "US"
+       },
+       {
+        "model": "claude-fable-5.2",
+        "provider": "bedrock",
+        "region": "US"
+       },
+       {
+        "model": "claude-fable-5.2",
+        "provider": "bedrock",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "claude-fable-5.2",
+        "provider": "vertex",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gemini-4-carbon",
+        "provider": "vertex",
+        "region": "EU"
+       },
+       {
+        "model": "gemini-4-carbon",
+        "provider": "vertex",
+        "region": "US"
+       },
+       {
+        "model": "gemini-4-carbon",
+        "provider": "vertex",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gemini-4-carbon",
+        "provider": "google",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gemini-4-hydrogen",
+        "provider": "vertex",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gemini-4-hydrogen",
+        "provider": "vertex",
+        "region": "EU"
+       },
+       {
+        "model": "gemini-4-hydrogen",
+        "provider": "vertex",
+        "region": "US"
+       },
+       {
+        "model": "gemini-4-hydrogen",
+        "provider": "google",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-6.2-astra",
+        "provider": "bedrock",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-6.2-astra",
+        "provider": "bedrock",
+        "region": "US"
+       },
+       {
+        "model": "gpt-6.2-sol",
+        "provider": "bedrock",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-6.2-sol",
+        "provider": "bedrock",
+        "region": "US"
+       },
+       {
+        "model": "gpt-6.2-astra",
+        "provider": "openai",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-6.2-sol",
+        "provider": "openai",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gemini-4-neon",
+        "provider": "vertex",
+        "region": "EU"
+       },
+       {
+        "model": "gemini-4-neon",
+        "provider": "vertex",
+        "region": "US"
+       },
+       {
+        "model": "gemini-4-neon",
+        "provider": "vertex",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gemini-4-neon",
+        "provider": "google",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-6.2-astra",
+        "provider": "azure",
+        "region": "EU"
+       },
+       {
+        "model": "gpt-6.2-sol",
+        "provider": "azure",
+        "region": "EU"
+       },
+       {
+        "model": "qwen4-max",
+        "provider": "alibaba",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "qwen4-max",
+        "provider": "alibaba",
+        "region": "US"
+       },
+       {
+        "model": "muse-spark-1.1",
+        "provider": "meta",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "muse-spark-1.2",
+        "provider": "meta",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "muse-spark-1.3",
+        "provider": "meta",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "muse-wonder-1.0",
+        "provider": "meta",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "kimi-k3.1-pro",
+        "provider": "together",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "muse-spark-open",
+        "provider": "together",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "glm-5.3",
+        "provider": "together",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "kimi-k3",
+        "provider": "together",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "beam",
+        "provider": "together",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "glm-5.2",
+        "provider": "together",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "deepseek-v4-pro-0813",
+        "provider": "together",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "muse-glimmer-30b",
+        "provider": "together",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "inkling",
+        "provider": "together",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "glimpse",
+        "provider": "together",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "hy4",
+        "provider": "together",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "qwen3.8-27b",
+        "provider": "tensorx",
+        "region": "EU"
+       },
+       {
+        "model": "glm-5.3",
+        "provider": "tensorx",
+        "region": "EU"
+       },
+       {
+        "model": "qwen3.8-2.4t-a95b",
+        "provider": "tensorx",
+        "region": "EU"
+       },
+       {
+        "model": "kimi-k3.1-pro",
+        "provider": "tensorx",
+        "region": "EU"
+       },
+       {
+        "model": "deepseek-v4-pro-0813",
+        "provider": "tensorx",
+        "region": "EU"
+       },
+       {
+        "model": "deepseek-v4.1-flash-1017-fast",
+        "provider": "together",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "glm-5",
+        "provider": "zai",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "glm-5.3",
+        "provider": "zai",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "glm-5.1",
+        "provider": "zai",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "glm-4.7",
+        "provider": "zai",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "glm-4.6",
+        "provider": "zai",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "glm-4.5",
+        "provider": "zai",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "glm-5.2",
+        "provider": "zai",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "glm-5.3-flashx",
+        "provider": "zai",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "glm-5.3-flashx-legal",
+        "provider": "zai",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "ergo-1.0",
+        "provider": "bedrock",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "ergo-1.0",
+        "provider": "bedrock",
+        "region": "US"
+       },
+       {
+        "model": "glm-5.4",
+        "provider": "mistral",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "glm-5.4",
+        "provider": "mistral",
+        "region": "EU"
+       }
+      ],
+      "reason": "Costs more than the baseline, so Same quality, lowest cost cannot route to it. Pick another optimization objective, or Fixed order."
+     }
+    ],
+    "document": {
+     "name": "karpathy-dataset",
+     "allowed_deployments": [
+      {
+       "model": "muse-ember",
+       "provider": "meta",
+       "region": "GLOBAL",
+       "reasoning_effort": null,
+       "is_byok": false
+      }
+     ],
+     "global_rule": "same_quality_lowest_cost",
+     "self_heal": true,
+     "slug": "",
+     "model_deployment_priority": [
+      "byok",
+      "cheapest",
+      "fastest"
+     ],
+     "switch_from_cached_model_or_cheaper_better_model_condition": "same_or_better_quality_is_unlikely",
+     "fallback": {
+      "retry_attempts": 0,
+      "strategy": "default"
+     },
+     "override_rules": [],
+     "apply_auto_caching_from_benchmark": true,
+     "benchmark_source": {
+      "benchmark_uuid": "29b8d714-2bdc-4f2b-8e61-7d629be80c11"
+     }
+    }
+   },
+   {
+    "objective": "same_cost_best_quality",
+    "ran": true,
+    "offered_objective": "same_cost_best_quality",
+    "models": [
+     {
+      "name": "deepseek-v4.1-flash-1017",
+      "provider": "alibaba",
+      "baseline": false,
+      "in_mix": true,
+      "predicted_share": 75.0,
+      "cost_per_run": 0.02171339272160704,
+      "quality": {
+       "same_pct": 8.0,
+       "worse_pct": 11.0,
+       "same_or_better_pct": 89.0,
+       "better_pct": 81.0
+      },
+      "routed_reasoning_efforts": [
+       "max"
+      ]
+     },
+     {
+      "name": "glm-5.3-flash",
+      "provider": "together",
+      "baseline": false,
+      "in_mix": true,
+      "predicted_share": 25.0,
+      "cost_per_run": 0.009124429887640102,
+      "quality": {
+       "same_pct": 3.0,
+       "worse_pct": 21.0,
+       "same_or_better_pct": 79.0,
+       "better_pct": 76.0
+      },
+      "routed_reasoning_efforts": [
+       "max"
+      ]
+     },
+     {
+      "name": "gpt-5.1",
+      "provider": "openai",
+      "baseline": true,
+      "in_mix": false,
+      "predicted_share": null,
+      "cost_per_run": 0.04260599434876211,
+      "quality": null,
+      "routed_reasoning_efforts": []
+     },
+     {
+      "name": "glm-5.3-flashx",
+      "provider": "zai",
+      "baseline": false,
+      "in_mix": false,
+      "predicted_share": null,
+      "cost_per_run": 0.01847543748437384,
+      "quality": {
+       "same_pct": 1.0,
+       "worse_pct": 19.0,
+       "same_or_better_pct": 81.0,
+       "better_pct": 80.0
+      },
+      "routed_reasoning_efforts": []
+     },
+     {
+      "name": "claude-haiku-5.5",
+      "provider": "vertex",
+      "baseline": false,
+      "in_mix": false,
+      "predicted_share": null,
+      "cost_per_run": 0.013613467350355986,
+      "quality": {
+       "same_pct": 3.0,
+       "worse_pct": 25.0,
+       "same_or_better_pct": 75.0,
+       "better_pct": 72.0
+      },
+      "routed_reasoning_efforts": []
+     },
+     {
+      "name": "gpt-6-luna",
+      "provider": "azure",
+      "baseline": false,
+      "in_mix": false,
+      "predicted_share": null,
+      "cost_per_run": 0.003195439452064721,
+      "quality": {
+       "same_pct": 10.0,
+       "worse_pct": 35.0,
+       "same_or_better_pct": 65.0,
+       "better_pct": 55.0
+      },
+      "routed_reasoning_efforts": []
+     },
+     {
+      "name": "muse-ember",
+      "provider": "meta",
+      "baseline": false,
+      "in_mix": false,
+      "predicted_share": null,
+      "cost_per_run": 0.0026915027366277533,
+      "quality": {
+       "same_pct": 4.0,
+       "worse_pct": 48.0,
+       "same_or_better_pct": 52.0,
+       "better_pct": 48.0
+      },
+      "routed_reasoning_efforts": []
+     },
+     {
+      "name": "inkling-2-small",
+      "provider": "together",
+      "baseline": false,
+      "in_mix": false,
+      "predicted_share": null,
+      "cost_per_run": 0.016748055043813263,
+      "quality": {
+       "same_pct": 2.0,
+       "worse_pct": 58.0,
+       "same_or_better_pct": 42.0,
+       "better_pct": 40.0
+      },
+      "routed_reasoning_efforts": []
+     },
+     {
+      "name": "qwen3.8-flash",
+      "provider": "alibaba",
+      "baseline": false,
+      "in_mix": false,
+      "predicted_share": null,
+      "cost_per_run": 0.003028144994219449,
+      "quality": {
+       "same_pct": 3.3,
+       "worse_pct": 86.7,
+       "same_or_better_pct": 13.3,
+       "better_pct": 10.0
+      },
+      "routed_reasoning_efforts": []
+     },
+     {
+      "name": "mistral-medium-3.5",
+      "provider": "mistral",
+      "baseline": false,
+      "in_mix": false,
+      "predicted_share": null,
+      "cost_per_run": 0.023495598077867698,
+      "quality": {
+       "same_pct": 0.0,
+       "worse_pct": 93.3,
+       "same_or_better_pct": 6.7,
+       "better_pct": 6.7
+      },
+      "routed_reasoning_efforts": []
+     },
+     {
+      "name": "qwen3.7-flash",
+      "provider": "alibaba",
+      "baseline": false,
+      "in_mix": false,
+      "predicted_share": null,
+      "cost_per_run": 0.0009505673740298447,
+      "quality": {
+       "same_pct": 0.0,
+       "worse_pct": 96.7,
+       "same_or_better_pct": 3.3,
+       "better_pct": 3.3
+      },
+      "routed_reasoning_efforts": []
+     },
+     {
+      "name": "minimax-m3.1-flash",
+      "provider": "together",
+      "baseline": false,
+      "in_mix": false,
+      "predicted_share": null,
+      "cost_per_run": 0.002373922395521409,
+      "quality": {
+       "same_pct": 0.0,
+       "worse_pct": 100.0,
+       "same_or_better_pct": 0.0,
+       "better_pct": 0.0
+      },
+      "routed_reasoning_efforts": []
+     }
+    ],
+    "default_model_order": [
+     "deepseek-v4.1-flash-1017",
+     "glm-5.3-flash",
+     "gpt-5.1",
+     "glm-5.3-flashx",
+     "claude-haiku-5.5",
+     "gpt-6-luna",
+     "muse-ember",
+     "inkling-2-small"
+    ],
+    "monthly_cost": {
+     "baseline": 39.580968750000004,
+     "strategy": 17.24795522018412
+    },
+    "not_selectable": [
+     {
+      "deployments": [
+       {
+        "model": "claude-fable-5",
+        "provider": "bedrock",
+        "region": "US"
+       },
+       {
+        "model": "claude-fable-5",
+        "provider": "bedrock",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "claude-fable-5.1",
+        "provider": "bedrock",
+        "region": "US"
+       },
+       {
+        "model": "claude-fable-5.1",
+        "provider": "bedrock",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "claude-haiku-4.5",
+        "provider": "bedrock",
+        "region": "US"
+       },
+       {
+        "model": "claude-haiku-4.5",
+        "provider": "bedrock",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "claude-haiku-4.5",
+        "provider": "bedrock",
+        "region": "EU"
+       },
+       {
+        "model": "claude-opus-4.5",
+        "provider": "bedrock",
+        "region": "US"
+       },
+       {
+        "model": "claude-opus-4.5",
+        "provider": "bedrock",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "claude-opus-4.5",
+        "provider": "bedrock",
+        "region": "EU"
+       },
+       {
+        "model": "claude-opus-4.7",
+        "provider": "bedrock",
+        "region": "US"
+       },
+       {
+        "model": "claude-opus-4.7",
+        "provider": "bedrock",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "claude-opus-4.7",
+        "provider": "bedrock",
+        "region": "EU"
+       },
+       {
+        "model": "claude-opus-4.8",
+        "provider": "bedrock",
+        "region": "EU"
+       },
+       {
+        "model": "claude-opus-5",
+        "provider": "bedrock",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "claude-opus-5",
+        "provider": "bedrock",
+        "region": "US"
+       },
+       {
+        "model": "claude-opus-5",
+        "provider": "bedrock",
+        "region": "EU"
+       },
+       {
+        "model": "claude-opus-5.5",
+        "provider": "bedrock",
+        "region": "US"
+       },
+       {
+        "model": "claude-opus-5.5",
+        "provider": "bedrock",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "claude-opus-5.5",
+        "provider": "bedrock",
+        "region": "EU"
+       },
+       {
+        "model": "claude-sonnet-4.6",
+        "provider": "bedrock",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "claude-sonnet-4.6",
+        "provider": "bedrock",
+        "region": "US"
+       },
+       {
+        "model": "claude-sonnet-4.6",
+        "provider": "bedrock",
+        "region": "EU"
+       },
+       {
+        "model": "claude-sonnet-5",
+        "provider": "bedrock",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "claude-sonnet-5",
+        "provider": "bedrock",
+        "region": "US"
+       },
+       {
+        "model": "claude-sonnet-5",
+        "provider": "bedrock",
+        "region": "EU"
+       },
+       {
+        "model": "claude-sonnet-5.5",
+        "provider": "bedrock",
+        "region": "US"
+       },
+       {
+        "model": "claude-sonnet-5.5",
+        "provider": "bedrock",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "claude-sonnet-5.5",
+        "provider": "bedrock",
+        "region": "EU"
+       },
+       {
+        "model": "kimi-k2.5",
+        "provider": "bedrock",
+        "region": "eu-north-1"
+       },
+       {
+        "model": "kimi-k2.5",
+        "provider": "bedrock",
+        "region": "us-east-2"
+       },
+       {
+        "model": "kimi-k2.5",
+        "provider": "bedrock",
+        "region": "us-west-2"
+       },
+       {
+        "model": "kimi-k2.5",
+        "provider": "bedrock",
+        "region": "us-east-1"
+       },
+       {
+        "model": "kimi-k2.5",
+        "provider": "bedrock",
+        "region": "eu-west-2"
+       },
+       {
+        "model": "kimi-k3",
+        "provider": "bedrock",
+        "region": "US"
+       },
+       {
+        "model": "kimi-k3",
+        "provider": "bedrock",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-5.4",
+        "provider": "bedrock",
+        "region": "US"
+       },
+       {
+        "model": "gpt-5.5",
+        "provider": "bedrock",
+        "region": "US"
+       },
+       {
+        "model": "gpt-5.6-sol",
+        "provider": "bedrock",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-5.6-sol",
+        "provider": "bedrock",
+        "region": "US"
+       },
+       {
+        "model": "gpt-5.6-terra",
+        "provider": "bedrock",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-5.6-terra",
+        "provider": "bedrock",
+        "region": "US"
+       },
+       {
+        "model": "gpt-6-astra",
+        "provider": "bedrock",
+        "region": "US"
+       },
+       {
+        "model": "gpt-6-astra",
+        "provider": "bedrock",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-6-sol",
+        "provider": "bedrock",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-6-sol",
+        "provider": "bedrock",
+        "region": "US"
+       },
+       {
+        "model": "gpt-6.1-sol",
+        "provider": "bedrock",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-6.1-sol",
+        "provider": "bedrock",
+        "region": "US"
+       },
+       {
+        "model": "grok-4.6",
+        "provider": "bedrock",
+        "region": "US"
+       },
+       {
+        "model": "grok-4.6",
+        "provider": "bedrock",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "grok-4.7",
+        "provider": "bedrock",
+        "region": "US"
+       },
+       {
+        "model": "grok-4.7",
+        "provider": "bedrock",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "glm-4.7",
+        "provider": "bedrock",
+        "region": "eu-north-1"
+       },
+       {
+        "model": "glm-4.7",
+        "provider": "bedrock",
+        "region": "us-east-2"
+       },
+       {
+        "model": "glm-4.7",
+        "provider": "bedrock",
+        "region": "us-west-2"
+       },
+       {
+        "model": "glm-4.7",
+        "provider": "bedrock",
+        "region": "us-east-1"
+       },
+       {
+        "model": "glm-4.7",
+        "provider": "bedrock",
+        "region": "eu-west-2"
+       },
+       {
+        "model": "glm-5",
+        "provider": "bedrock",
+        "region": "eu-north-1"
+       },
+       {
+        "model": "glm-5",
+        "provider": "bedrock",
+        "region": "us-east-2"
+       },
+       {
+        "model": "glm-5",
+        "provider": "bedrock",
+        "region": "us-west-2"
+       },
+       {
+        "model": "glm-5",
+        "provider": "bedrock",
+        "region": "us-east-1"
+       },
+       {
+        "model": "glm-5",
+        "provider": "bedrock",
+        "region": "eu-west-2"
+       },
+       {
+        "model": "gemini-3-flash-preview",
+        "provider": "vertex",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gemini-3.1-flash-lite",
+        "provider": "vertex",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gemini-3.1-flash-lite",
+        "provider": "vertex",
+        "region": "EU"
+       },
+       {
+        "model": "gemini-3.1-flash-lite",
+        "provider": "vertex",
+        "region": "US"
+       },
+       {
+        "model": "gemini-3.5-flash",
+        "provider": "vertex",
+        "region": "EU"
+       },
+       {
+        "model": "gemini-3.5-flash",
+        "provider": "vertex",
+        "region": "US"
+       },
+       {
+        "model": "gemini-3.5-flash",
+        "provider": "vertex",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gemini-3.5-flash-lite",
+        "provider": "vertex",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gemini-3.5-flash-lite",
+        "provider": "vertex",
+        "region": "EU"
+       },
+       {
+        "model": "gemini-3.5-flash-lite",
+        "provider": "vertex",
+        "region": "US"
+       },
+       {
+        "model": "gemini-3.6-flash",
+        "provider": "vertex",
+        "region": "EU"
+       },
+       {
+        "model": "gemini-3.6-flash",
+        "provider": "vertex",
+        "region": "US"
+       },
+       {
+        "model": "gemini-3.6-flash",
+        "provider": "vertex",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gemini-3.7-flash",
+        "provider": "vertex",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gemini-3.7-flash",
+        "provider": "vertex",
+        "region": "EU"
+       },
+       {
+        "model": "gemini-3.7-flash",
+        "provider": "vertex",
+        "region": "US"
+       },
+       {
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "region": "EU"
+       },
+       {
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "region": "US"
+       },
+       {
+        "model": "gemini-3.8-flash",
+        "provider": "vertex",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "claude-fable-5",
+        "provider": "vertex",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "claude-fable-5.1",
+        "provider": "vertex",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "claude-haiku-4.5",
+        "provider": "vertex",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "claude-opus-4.6",
+        "provider": "vertex",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "claude-opus-4.7",
+        "provider": "vertex",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "claude-opus-4.8",
+        "provider": "vertex",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "claude-opus-5",
+        "provider": "vertex",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "claude-opus-5.5",
+        "provider": "vertex",
+        "region": "EU"
+       },
+       {
+        "model": "claude-opus-5.5",
+        "provider": "vertex",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "claude-opus-5.5",
+        "provider": "vertex",
+        "region": "US"
+       },
+       {
+        "model": "claude-sonnet-4.6",
+        "provider": "vertex",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "claude-sonnet-5",
+        "provider": "vertex",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "claude-sonnet-5.5",
+        "provider": "vertex",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "claude-sonnet-5.5",
+        "provider": "vertex",
+        "region": "US"
+       },
+       {
+        "model": "claude-sonnet-5.5",
+        "provider": "vertex",
+        "region": "EU"
+       },
+       {
+        "model": "grok-4.20-reasoning",
+        "provider": "vertex",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "grok-4.6",
+        "provider": "vertex",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "grok-4.7",
+        "provider": "vertex",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "glm-5.2",
+        "provider": "vertex",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-6.1-sol",
+        "provider": "azure",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-6.1-sol",
+        "provider": "azure",
+        "region": "EU"
+       },
+       {
+        "model": "gpt-6.1-sol",
+        "provider": "azure",
+        "region": "US"
+       },
+       {
+        "model": "gpt-6-astra",
+        "provider": "azure",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-6-astra",
+        "provider": "azure",
+        "region": "EU"
+       },
+       {
+        "model": "gpt-6-astra",
+        "provider": "azure",
+        "region": "US"
+       },
+       {
+        "model": "gpt-6-sol",
+        "provider": "azure",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-6-sol",
+        "provider": "azure",
+        "region": "EU"
+       },
+       {
+        "model": "gpt-6-sol",
+        "provider": "azure",
+        "region": "US"
+       },
+       {
+        "model": "gpt-5.6-sol",
+        "provider": "azure",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-5.6-sol",
+        "provider": "azure",
+        "region": "EU"
+       },
+       {
+        "model": "gpt-5.6-sol",
+        "provider": "azure",
+        "region": "US"
+       },
+       {
+        "model": "gpt-5.6-terra",
+        "provider": "azure",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-5.6-terra",
+        "provider": "azure",
+        "region": "EU"
+       },
+       {
+        "model": "gpt-5.6-terra",
+        "provider": "azure",
+        "region": "US"
+       },
+       {
+        "model": "gpt-5.5",
+        "provider": "azure",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-5.5",
+        "provider": "azure",
+        "region": "EU"
+       },
+       {
+        "model": "gpt-5.5",
+        "provider": "azure",
+        "region": "US"
+       },
+       {
+        "model": "gpt-5.4",
+        "provider": "azure",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-5.4",
+        "provider": "azure",
+        "region": "EU"
+       },
+       {
+        "model": "gpt-5.4",
+        "provider": "azure",
+        "region": "US"
+       },
+       {
+        "model": "gpt-5.4-pro",
+        "provider": "azure",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-5.4-mini",
+        "provider": "azure",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-5.4-mini",
+        "provider": "azure",
+        "region": "EU"
+       },
+       {
+        "model": "gpt-5.4-mini",
+        "provider": "azure",
+        "region": "US"
+       },
+       {
+        "model": "gpt-5.3-codex",
+        "provider": "azure",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-5.2-codex",
+        "provider": "azure",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-5.2",
+        "provider": "azure",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-5.2",
+        "provider": "azure",
+        "region": "US"
+       },
+       {
+        "model": "gpt-5.1",
+        "provider": "azure",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-5.1",
+        "provider": "azure",
+        "region": "EU"
+       },
+       {
+        "model": "gpt-5.1",
+        "provider": "azure",
+        "region": "US"
+       },
+       {
+        "model": "gpt-5.1-codex",
+        "provider": "azure",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-5.1-codex-max",
+        "provider": "azure",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-5.1-codex-mini",
+        "provider": "azure",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-5",
+        "provider": "azure",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-5",
+        "provider": "azure",
+        "region": "EU"
+       },
+       {
+        "model": "gpt-5",
+        "provider": "azure",
+        "region": "US"
+       },
+       {
+        "model": "gpt-5-pro",
+        "provider": "azure",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-5-codex",
+        "provider": "azure",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-5-mini",
+        "provider": "azure",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-5-mini",
+        "provider": "azure",
+        "region": "EU"
+       },
+       {
+        "model": "gpt-5-mini",
+        "provider": "azure",
+        "region": "US"
+       },
+       {
+        "model": "gpt-4o",
+        "provider": "openai",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-5",
+        "provider": "openai",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-5.1",
+        "provider": "openai",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-5.2",
+        "provider": "openai",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-5.2-pro",
+        "provider": "openai",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-6-astra",
+        "provider": "openai",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-6-sol",
+        "provider": "openai",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-5.6-sol",
+        "provider": "openai",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-5.6-terra",
+        "provider": "openai",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-5.5",
+        "provider": "openai",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-5.5-pro",
+        "provider": "openai",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-5.4",
+        "provider": "openai",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-5.4-pro",
+        "provider": "openai",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-5.4-mini",
+        "provider": "openai",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-5-pro",
+        "provider": "openai",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-5.3-codex",
+        "provider": "openai",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-5-mini",
+        "provider": "openai",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "o3",
+        "provider": "openai",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-6.1-sol",
+        "provider": "openai",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "claude-haiku-4.5",
+        "provider": "anthropic",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "claude-sonnet-5",
+        "provider": "anthropic",
+        "region": "US"
+       },
+       {
+        "model": "claude-sonnet-5.5",
+        "provider": "anthropic",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "claude-sonnet-5.5",
+        "provider": "anthropic",
+        "region": "US"
+       },
+       {
+        "model": "claude-sonnet-4.6",
+        "provider": "anthropic",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "claude-sonnet-4.6",
+        "provider": "anthropic",
+        "region": "US"
+       },
+       {
+        "model": "claude-opus-4.5",
+        "provider": "anthropic",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "claude-opus-4.6",
+        "provider": "anthropic",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "claude-opus-4.6",
+        "provider": "anthropic",
+        "region": "US"
+       },
+       {
+        "model": "claude-opus-4.7",
+        "provider": "anthropic",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "claude-opus-4.7",
+        "provider": "anthropic",
+        "region": "US"
+       },
+       {
+        "model": "claude-fable-5",
+        "provider": "anthropic",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "claude-fable-5",
+        "provider": "anthropic",
+        "region": "US"
+       },
+       {
+        "model": "claude-fable-5.1",
+        "provider": "anthropic",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "claude-fable-5.1",
+        "provider": "anthropic",
+        "region": "US"
+       },
+       {
+        "model": "claude-opus-5.5",
+        "provider": "anthropic",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "claude-opus-5.5",
+        "provider": "anthropic",
+        "region": "US"
+       },
+       {
+        "model": "claude-opus-5",
+        "provider": "anthropic",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "claude-opus-5",
+        "provider": "anthropic",
+        "region": "US"
+       },
+       {
+        "model": "claude-opus-4.8",
+        "provider": "anthropic",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "claude-opus-4.8",
+        "provider": "anthropic",
+        "region": "US"
+       },
+       {
+        "model": "gemini-3.1-flash-lite",
+        "provider": "google",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gemini-3.5-flash-lite",
+        "provider": "google",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gemini-3-flash-preview",
+        "provider": "google",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gemini-3.5-flash",
+        "provider": "google",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gemini-3.6-flash",
+        "provider": "google",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gemini-3.8-flash",
+        "provider": "google",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gemini-3.1-pro-preview",
+        "provider": "google",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "glm-5.3",
+        "provider": "mistral",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "glm-5.3",
+        "provider": "mistral",
+        "region": "EU"
+       },
+       {
+        "model": "mistral-large-4",
+        "provider": "mistral",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "mistral-large-4",
+        "provider": "mistral",
+        "region": "EU"
+       },
+       {
+        "model": "qwen3.8-max",
+        "provider": "alibaba",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "qwen3.8-max",
+        "provider": "alibaba",
+        "region": "US"
+       },
+       {
+        "model": "qwen3.8-max-0902",
+        "provider": "alibaba",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "qwen3.7-max",
+        "provider": "alibaba",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "qwen3.7-max-2026-06-08",
+        "provider": "alibaba",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "qwen3.7-max-preview",
+        "provider": "alibaba",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "qwen3.7-plus",
+        "provider": "alibaba",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "qwen3.7-plus",
+        "provider": "alibaba",
+        "region": "US"
+       },
+       {
+        "model": "qwen3.6-plus",
+        "provider": "alibaba",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "qwen3.5-plus",
+        "provider": "alibaba",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "qwen3.5-plus-2026-04-20",
+        "provider": "alibaba",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "qwen3.6-flash",
+        "provider": "alibaba",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "qwen3.6-flash",
+        "provider": "alibaba",
+        "region": "US"
+       },
+       {
+        "model": "qwen3.8-2.4t-a95b",
+        "provider": "alibaba",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "qwen3.8-27b",
+        "provider": "alibaba",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "qwen3.6-35b-a3b",
+        "provider": "alibaba",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "qwen3.6-27b",
+        "provider": "alibaba",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "qwen3.5-397b-a17b",
+        "provider": "alibaba",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "qwen3.5-122b-a10b",
+        "provider": "alibaba",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "qwen3.5-35b-a3b",
+        "provider": "alibaba",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "deepseek-v4-pro-0813",
+        "provider": "alibaba",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "kimi-k3",
+        "provider": "alibaba",
+        "region": "US"
+       },
+       {
+        "model": "kimi-k3",
+        "provider": "alibaba",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "kimi-k2.7-code",
+        "provider": "alibaba",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "glm-5.3",
+        "provider": "alibaba",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "glm-5.3",
+        "provider": "alibaba",
+        "region": "US"
+       },
+       {
+        "model": "glm-5.2",
+        "provider": "alibaba",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "glm-5.2",
+        "provider": "alibaba",
+        "region": "US"
+       },
+       {
+        "model": "glm-5.1",
+        "provider": "alibaba",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "glm-5.3-prime",
+        "provider": "alibaba",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "grok-4.3",
+        "provider": "spacexai",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "grok-4.5",
+        "provider": "spacexai",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "grok-4.6",
+        "provider": "spacexai",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "grok-4.6",
+        "provider": "spacexai",
+        "region": "US"
+       },
+       {
+        "model": "grok-4.7",
+        "provider": "spacexai",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "grok-4.7",
+        "provider": "spacexai",
+        "region": "US"
+       },
+       {
+        "model": "grok-4.20-reasoning",
+        "provider": "spacexai",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gemini-4-argon",
+        "provider": "google",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gemini-4-argon",
+        "provider": "vertex",
+        "region": "EU"
+       },
+       {
+        "model": "gemini-4-argon",
+        "provider": "vertex",
+        "region": "US"
+       },
+       {
+        "model": "gemini-4-argon",
+        "provider": "vertex",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-6.1-terra",
+        "provider": "bedrock",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-6.1-terra",
+        "provider": "bedrock",
+        "region": "US"
+       },
+       {
+        "model": "gpt-6.1-terra",
+        "provider": "openai",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-6.1-terra",
+        "provider": "azure",
+        "region": "EU"
+       },
+       {
+        "model": "kimi-k3.1-pro-highspeed",
+        "provider": "bedrock",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "kimi-k3.1-pro-highspeed",
+        "provider": "bedrock",
+        "region": "US"
+       },
+       {
+        "model": "kimi-k3.1-pro",
+        "provider": "alibaba",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "claude-fable-5.2",
+        "provider": "anthropic",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "claude-fable-5.2",
+        "provider": "anthropic",
+        "region": "US"
+       },
+       {
+        "model": "claude-fable-5.2",
+        "provider": "bedrock",
+        "region": "US"
+       },
+       {
+        "model": "claude-fable-5.2",
+        "provider": "bedrock",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "claude-fable-5.2",
+        "provider": "vertex",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gemini-4-carbon",
+        "provider": "vertex",
+        "region": "EU"
+       },
+       {
+        "model": "gemini-4-carbon",
+        "provider": "vertex",
+        "region": "US"
+       },
+       {
+        "model": "gemini-4-carbon",
+        "provider": "vertex",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gemini-4-carbon",
+        "provider": "google",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gemini-4-hydrogen",
+        "provider": "vertex",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gemini-4-hydrogen",
+        "provider": "vertex",
+        "region": "EU"
+       },
+       {
+        "model": "gemini-4-hydrogen",
+        "provider": "vertex",
+        "region": "US"
+       },
+       {
+        "model": "gemini-4-hydrogen",
+        "provider": "google",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-6.2-astra",
+        "provider": "bedrock",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-6.2-astra",
+        "provider": "bedrock",
+        "region": "US"
+       },
+       {
+        "model": "gpt-6.2-sol",
+        "provider": "bedrock",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-6.2-sol",
+        "provider": "bedrock",
+        "region": "US"
+       },
+       {
+        "model": "gpt-6.2-astra",
+        "provider": "openai",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-6.2-sol",
+        "provider": "openai",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gemini-4-neon",
+        "provider": "vertex",
+        "region": "EU"
+       },
+       {
+        "model": "gemini-4-neon",
+        "provider": "vertex",
+        "region": "US"
+       },
+       {
+        "model": "gemini-4-neon",
+        "provider": "vertex",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gemini-4-neon",
+        "provider": "google",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "gpt-6.2-astra",
+        "provider": "azure",
+        "region": "EU"
+       },
+       {
+        "model": "gpt-6.2-sol",
+        "provider": "azure",
+        "region": "EU"
+       },
+       {
+        "model": "qwen4-max",
+        "provider": "alibaba",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "qwen4-max",
+        "provider": "alibaba",
+        "region": "US"
+       },
+       {
+        "model": "muse-spark-1.1",
+        "provider": "meta",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "muse-spark-1.2",
+        "provider": "meta",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "muse-spark-1.3",
+        "provider": "meta",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "muse-wonder-1.0",
+        "provider": "meta",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "kimi-k3.1-pro",
+        "provider": "together",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "muse-spark-open",
+        "provider": "together",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "glm-5.3",
+        "provider": "together",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "kimi-k3",
+        "provider": "together",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "glm-5.2",
+        "provider": "together",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "deepseek-v4-pro-0813",
+        "provider": "together",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "muse-glimmer-30b",
+        "provider": "together",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "inkling",
+        "provider": "together",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "glimpse",
+        "provider": "together",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "hy4",
+        "provider": "together",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "qwen3.8-27b",
+        "provider": "tensorx",
+        "region": "EU"
+       },
+       {
+        "model": "glm-5.3",
+        "provider": "tensorx",
+        "region": "EU"
+       },
+       {
+        "model": "qwen3.8-2.4t-a95b",
+        "provider": "tensorx",
+        "region": "EU"
+       },
+       {
+        "model": "kimi-k3.1-pro",
+        "provider": "tensorx",
+        "region": "EU"
+       },
+       {
+        "model": "deepseek-v4-pro-0813",
+        "provider": "tensorx",
+        "region": "EU"
+       },
+       {
+        "model": "deepseek-v4.1-flash-1017-fast",
+        "provider": "together",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "glm-5",
+        "provider": "zai",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "glm-5.3",
+        "provider": "zai",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "glm-5.1",
+        "provider": "zai",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "glm-4.7",
+        "provider": "zai",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "glm-4.6",
+        "provider": "zai",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "glm-4.5",
+        "provider": "zai",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "glm-5.2",
+        "provider": "zai",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "ergo-1.0",
+        "provider": "bedrock",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "ergo-1.0",
+        "provider": "bedrock",
+        "region": "US"
+       },
+       {
+        "model": "glm-5.4",
+        "provider": "mistral",
+        "region": "GLOBAL"
+       },
+       {
+        "model": "glm-5.4",
+        "provider": "mistral",
+        "region": "EU"
+       }
+      ],
+      "reason": "Costs over 20% more than the baseline, so Same cost, best quality cannot route to it. Pick Best quality, or Fixed order."
+     }
+    ],
+    "document": {
+     "name": "karpathy-dataset",
+     "allowed_deployments": [
+      {
+       "model": "glm-5.3-flash",
+       "provider": "mistral",
+       "region": "EU",
+       "reasoning_effort": null,
+       "is_byok": false
+      },
+      {
+       "model": "glm-5.3-flash",
+       "provider": "mistral",
+       "region": "GLOBAL",
+       "reasoning_effort": null,
+       "is_byok": false
+      },
+      {
+       "model": "glm-5.3-flash",
+       "provider": "mistral",
+       "region": "US",
+       "reasoning_effort": null,
+       "is_byok": false
+      },
+      {
+       "model": "glm-5.3-flash",
+       "provider": "tensorx",
+       "region": "EU",
+       "reasoning_effort": null,
+       "is_byok": false
+      },
+      {
+       "model": "glm-5.3-flash",
+       "provider": "together",
+       "region": "GLOBAL",
+       "reasoning_effort": null,
+       "is_byok": false
+      },
+      {
+       "model": "glm-5.3-flash",
+       "provider": "zai",
+       "region": "GLOBAL",
+       "reasoning_effort": null,
+       "is_byok": false
+      },
+      {
+       "model": "deepseek-v4.1-flash-1017",
+       "provider": "alibaba",
+       "region": "GLOBAL",
+       "reasoning_effort": null,
+       "is_byok": false
+      },
+      {
+       "model": "deepseek-v4.1-flash-1017",
+       "provider": "vertex",
+       "region": "GLOBAL",
+       "reasoning_effort": null,
+       "is_byok": false
+      },
+      {
+       "model": "deepseek-v4.1-flash-1017",
+       "provider": "mistral",
+       "region": "EU",
+       "reasoning_effort": null,
+       "is_byok": false
+      },
+      {
+       "model": "deepseek-v4.1-flash-1017",
+       "provider": "mistral",
+       "region": "GLOBAL",
+       "reasoning_effort": null,
+       "is_byok": false
+      },
+      {
+       "model": "deepseek-v4.1-flash-1017",
+       "provider": "tensorx",
+       "region": "EU",
+       "reasoning_effort": null,
+       "is_byok": false
+      },
+      {
+       "model": "deepseek-v4.1-flash-1017",
+       "provider": "together",
+       "region": "GLOBAL",
+       "reasoning_effort": null,
+       "is_byok": false
+      }
+     ],
+     "global_rule": "same_cost_best_quality",
+     "self_heal": true,
+     "slug": "",
+     "model_deployment_priority": [
+      "byok",
+      "cheapest",
+      "fastest"
+     ],
+     "switch_from_cached_model_or_cheaper_better_model_condition": "same_or_better_quality_is_unlikely",
+     "fallback": {
+      "retry_attempts": 0,
+      "strategy": "default"
+     },
+     "override_rules": [],
+     "apply_auto_caching_from_benchmark": true,
+     "benchmark_source": {
+      "benchmark_uuid": "29b8d714-2bdc-4f2b-8e61-7d629be80c11"
+     }
+    }
+   },
+   {
+    "objective": "best_quality",
+    "ran": false,
+    "offered_objective": "best_quality",
+    "models": [
+     {
+      "name": "gpt-5.1",
+      "provider": "openai",
+      "baseline": true,
+      "in_mix": false,
+      "predicted_share": null,
+      "cost_per_run": 0.04260599434876211,
+      "quality": null,
+      "routed_reasoning_efforts": []
+     },
+     {
+      "name": "deepseek-v4.1-flash-1017",
+      "provider": "alibaba",
+      "baseline": false,
+      "in_mix": false,
+      "predicted_share": null,
+      "cost_per_run": 0.02171339272160704,
+      "quality": {
+       "same_pct": 8.0,
+       "worse_pct": 11.0,
+       "same_or_better_pct": 89.0,
+       "better_pct": 81.0
+      },
+      "routed_reasoning_efforts": []
+     },
+     {
+      "name": "glm-5.3-flashx",
+      "provider": "zai",
+      "baseline": false,
+      "in_mix": false,
+      "predicted_share": null,
+      "cost_per_run": 0.01847543748437384,
+      "quality": {
+       "same_pct": 1.0,
+       "worse_pct": 19.0,
+       "same_or_better_pct": 81.0,
+       "better_pct": 80.0
+      },
+      "routed_reasoning_efforts": []
+     },
+     {
+      "name": "glm-5.3-flash",
+      "provider": "together",
+      "baseline": false,
+      "in_mix": false,
+      "predicted_share": null,
+      "cost_per_run": 0.009124429887640102,
+      "quality": {
+       "same_pct": 3.0,
+       "worse_pct": 21.0,
+       "same_or_better_pct": 79.0,
+       "better_pct": 76.0
+      },
+      "routed_reasoning_efforts": []
+     },
+     {
+      "name": "claude-haiku-5.5",
+      "provider": "vertex",
+      "baseline": false,
+      "in_mix": false,
+      "predicted_share": null,
+      "cost_per_run": 0.013613467350355986,
+      "quality": {
+       "same_pct": 3.0,
+       "worse_pct": 25.0,
+       "same_or_better_pct": 75.0,
+       "better_pct": 72.0
+      },
+      "routed_reasoning_efforts": []
+     },
+     {
+      "name": "gpt-6-luna",
+      "provider": "azure",
+      "baseline": false,
+      "in_mix": false,
+      "predicted_share": null,
+      "cost_per_run": 0.003195439452064721,
+      "quality": {
+       "same_pct": 10.0,
+       "worse_pct": 35.0,
+       "same_or_better_pct": 65.0,
+       "better_pct": 55.0
+      },
+      "routed_reasoning_efforts": []
+     },
+     {
+      "name": "muse-ember",
+      "provider": "meta",
+      "baseline": false,
+      "in_mix": false,
+      "predicted_share": null,
+      "cost_per_run": 0.0026915027366277533,
+      "quality": {
+       "same_pct": 4.0,
+       "worse_pct": 48.0,
+       "same_or_better_pct": 52.0,
+       "better_pct": 48.0
+      },
+      "routed_reasoning_efforts": []
+     },
+     {
+      "name": "inkling-2-small",
+      "provider": "together",
+      "baseline": false,
+      "in_mix": false,
+      "predicted_share": null,
+      "cost_per_run": 0.016748055043813263,
+      "quality": {
+       "same_pct": 2.0,
+       "worse_pct": 58.0,
+       "same_or_better_pct": 42.0,
+       "better_pct": 40.0
+      },
+      "routed_reasoning_efforts": []
+     },
+     {
+      "name": "qwen3.8-flash",
+      "provider": "alibaba",
+      "baseline": false,
+      "in_mix": false,
+      "predicted_share": null,
+      "cost_per_run": 0.003028144994219449,
+      "quality": {
+       "same_pct": 3.3,
+       "worse_pct": 86.7,
+       "same_or_better_pct": 13.3,
+       "better_pct": 10.0
+      },
+      "routed_reasoning_efforts": []
+     },
+     {
+      "name": "mistral-medium-3.5",
+      "provider": "mistral",
+      "baseline": false,
+      "in_mix": false,
+      "predicted_share": null,
+      "cost_per_run": 0.023495598077867698,
+      "quality": {
+       "same_pct": 0.0,
+       "worse_pct": 93.3,
+       "same_or_better_pct": 6.7,
+       "better_pct": 6.7
+      },
+      "routed_reasoning_efforts": []
+     },
+     {
+      "name": "qwen3.7-flash",
+      "provider": "alibaba",
+      "baseline": false,
+      "in_mix": false,
+      "predicted_share": null,
+      "cost_per_run": 0.0009505673740298447,
+      "quality": {
+       "same_pct": 0.0,
+       "worse_pct": 96.7,
+       "same_or_better_pct": 3.3,
+       "better_pct": 3.3
+      },
+      "routed_reasoning_efforts": []
+     },
+     {
+      "name": "minimax-m3.1-flash",
+      "provider": "together",
+      "baseline": false,
+      "in_mix": false,
+      "predicted_share": null,
+      "cost_per_run": 0.002373922395521409,
+      "quality": {
+       "same_pct": 0.0,
+       "worse_pct": 100.0,
+       "same_or_better_pct": 0.0,
+       "better_pct": 0.0
+      },
+      "routed_reasoning_efforts": []
+     }
+    ],
+    "default_model_order": [
+     "gpt-5.1",
+     "deepseek-v4.1-flash-1017",
+     "glm-5.3-flashx",
+     "glm-5.3-flash",
+     "claude-haiku-5.5",
+     "gpt-6-luna",
+     "muse-ember",
+     "inkling-2-small"
+    ],
+    "monthly_cost": null,
+    "not_selectable": [],
+    "document": {
+     "name": "karpathy-dataset",
+     "allowed_deployments": [
+      {
+       "model": "gpt-5.1",
+       "provider": "azure",
+       "region": "EU",
+       "reasoning_effort": null,
+       "is_byok": false
+      },
+      {
+       "model": "gpt-5.1",
+       "provider": "azure",
+       "region": "GLOBAL",
+       "reasoning_effort": null,
+       "is_byok": false
+      },
+      {
+       "model": "gpt-5.1",
+       "provider": "azure",
+       "region": "US",
+       "reasoning_effort": null,
+       "is_byok": false
+      },
+      {
+       "model": "gpt-5.1",
+       "provider": "openai",
+       "region": "GLOBAL",
+       "reasoning_effort": null,
+       "is_byok": false
+      },
+      {
+       "model": "muse-ember",
+       "provider": "meta",
+       "region": "GLOBAL",
+       "reasoning_effort": null,
+       "is_byok": false
+      },
+      {
+       "model": "glm-5.3-flash",
+       "provider": "mistral",
+       "region": "EU",
+       "reasoning_effort": null,
+       "is_byok": false
+      },
+      {
+       "model": "glm-5.3-flash",
+       "provider": "mistral",
+       "region": "GLOBAL",
+       "reasoning_effort": null,
+       "is_byok": false
+      },
+      {
+       "model": "glm-5.3-flash",
+       "provider": "mistral",
+       "region": "US",
+       "reasoning_effort": null,
+       "is_byok": false
+      },
+      {
+       "model": "glm-5.3-flash",
+       "provider": "tensorx",
+       "region": "EU",
+       "reasoning_effort": null,
+       "is_byok": false
+      },
+      {
+       "model": "glm-5.3-flash",
+       "provider": "together",
+       "region": "GLOBAL",
+       "reasoning_effort": null,
+       "is_byok": false
+      },
+      {
+       "model": "glm-5.3-flash",
+       "provider": "zai",
+       "region": "GLOBAL",
+       "reasoning_effort": null,
+       "is_byok": false
+      },
+      {
+       "model": "deepseek-v4.1-flash-1017",
+       "provider": "alibaba",
+       "region": "GLOBAL",
+       "reasoning_effort": null,
+       "is_byok": false
+      },
+      {
+       "model": "deepseek-v4.1-flash-1017",
+       "provider": "vertex",
+       "region": "GLOBAL",
+       "reasoning_effort": null,
+       "is_byok": false
+      },
+      {
+       "model": "deepseek-v4.1-flash-1017",
+       "provider": "mistral",
+       "region": "EU",
+       "reasoning_effort": null,
+       "is_byok": false
+      },
+      {
+       "model": "deepseek-v4.1-flash-1017",
+       "provider": "mistral",
+       "region": "GLOBAL",
+       "reasoning_effort": null,
+       "is_byok": false
+      },
+      {
+       "model": "deepseek-v4.1-flash-1017",
+       "provider": "tensorx",
+       "region": "EU",
+       "reasoning_effort": null,
+       "is_byok": false
+      },
+      {
+       "model": "deepseek-v4.1-flash-1017",
+       "provider": "together",
+       "region": "GLOBAL",
+       "reasoning_effort": null,
+       "is_byok": false
+      }
+     ],
+     "global_rule": "best_quality",
+     "self_heal": true,
+     "slug": "",
+     "model_deployment_priority": [
+      "byok",
+      "cheapest",
+      "fastest"
+     ],
+     "switch_from_cached_model_or_cheaper_better_model_condition": "same_or_better_quality_is_unlikely",
+     "fallback": {
+      "retry_attempts": 0,
+      "strategy": "default"
+     },
+     "override_rules": [],
+     "apply_auto_caching_from_benchmark": true,
+     "benchmark_source": {
+      "benchmark_uuid": "29b8d714-2bdc-4f2b-8e61-7d629be80c11"
+     }
+    }
+   }
+  ]
+ },
+ "blockers": []
+}

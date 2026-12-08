@@ -1,0 +1,149 @@
+{
+ "same_quality_lowest_cost": {
+  "slug": "hn-capsule-sq",
+  "version": 1,
+  "model": "strategy/hn-capsule-sq:1",
+  "document": {
+   "name": "HN capsule: same quality, lowest cost",
+   "allowed_deployments": [
+    {
+     "model": "muse-ember",
+     "provider": "meta",
+     "region": "GLOBAL",
+     "reasoning_effort": null,
+     "is_byok": false
+    }
+   ],
+   "global_rule": "same_quality_lowest_cost",
+   "self_heal": true,
+   "slug": "hn-capsule-sq",
+   "model_deployment_priority": [
+    "byok",
+    "cheapest",
+    "fastest"
+   ],
+   "switch_from_cached_model_or_cheaper_better_model_condition": "same_or_better_quality_is_unlikely",
+   "fallback": {
+    "retry_attempts": 0,
+    "strategy": "default"
+   },
+   "override_rules": [],
+   "apply_auto_caching_from_benchmark": true,
+   "benchmark_source": {
+    "benchmark_uuid": "29b8d714-2bdc-4f2b-8e61-7d629be80c11"
+   }
+  }
+ },
+ "same_cost_best_quality": {
+  "slug": "hn-capsule-sc",
+  "version": 1,
+  "model": "strategy/hn-capsule-sc:1",
+  "document": {
+   "name": "HN capsule: same cost, best quality",
+   "allowed_deployments": [
+    {
+     "model": "glm-5.3-flash",
+     "provider": "mistral",
+     "region": "EU",
+     "reasoning_effort": null,
+     "is_byok": false
+    },
+    {
+     "model": "glm-5.3-flash",
+     "provider": "mistral",
+     "region": "GLOBAL",
+     "reasoning_effort": null,
+     "is_byok": false
+    },
+    {
+     "model": "glm-5.3-flash",
+     "provider": "mistral",
+     "region": "US",
+     "reasoning_effort": null,
+     "is_byok": false
+    },
+    {
+     "model": "glm-5.3-flash",
+     "provider": "tensorx",
+     "region": "EU",
+     "reasoning_effort": null,
+     "is_byok": false
+    },
+    {
+     "model": "glm-5.3-flash",
+     "provider": "together",
+     "region": "GLOBAL",
+     "reasoning_effort": null,
+     "is_byok": false
+    },
+    {
+     "model": "glm-5.3-flash",
+     "provider": "zai",
+     "region": "GLOBAL",
+     "reasoning_effort": null,
+     "is_byok": false
+    },
+    {
+     "model": "deepseek-v4.1-flash-1017",
+     "provider": "alibaba",
+     "region": "GLOBAL",
+     "reasoning_effort": null,
+     "is_byok": false
+    },
+    {
+     "model": "deepseek-v4.1-flash-1017",
+     "provider": "vertex",
+     "region": "GLOBAL",
+     "reasoning_effort": null,
+     "is_byok": false
+    },
+    {
+     "model": "deepseek-v4.1-flash-1017",
+     "provider": "mistral",
+     "region": "EU",
+     "reasoning_effort": null,
+     "is_byok": false
+    },
+    {
+     "model": "deepseek-v4.1-flash-1017",
+     "provider": "mistral",
+     "region": "GLOBAL",
+     "reasoning_effort": null,
+     "is_byok": false
+    },
+    {
+     "model": "deepseek-v4.1-flash-1017",
+     "provider": "tensorx",
+     "region": "EU",
+     "reasoning_effort": null,
+     "is_byok": false
+    },
+    {
+     "model": "deepseek-v4.1-flash-1017",
+     "provider": "together",
+     "region": "GLOBAL",
+     "reasoning_effort": null,
+     "is_byok": false
+    }
+   ],
+   "global_rule": "same_cost_best_quality",
+   "self_heal": true,
+   "slug": "hn-capsule-sc",
+   "model_deployment_priority": [
+    "byok",
+    "cheapest",
+    "fastest"
+   ],
+   "switch_from_cached_model_or_cheaper_better_model_condition": "same_or_better_quality_is_unlikely",
+   "fallback": {
+    "retry_attempts": 0,
+    "strategy": "default"
+   },
+   "override_rules": [],
+   "apply_auto_caching_from_benchmark": true,
+   "benchmark_source": {
+    "benchmark_uuid": "29b8d714-2bdc-4f2b-8e61-7d629be80c11"
+   }
+  }
+ }
+}

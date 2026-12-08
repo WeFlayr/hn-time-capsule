@@ -18,3 +18,11 @@ wheels/
 # Data
 data/
 output/
+
+# Experiment arms
+runs/
+
+# Experiment logs and private notes
+runs-*.log
+docs/sources/
+docs/weflayr-experiment-plan.md

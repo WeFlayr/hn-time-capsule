@@ -1,0 +1,30 @@
+{
+ "hn-capsule-deepseek-v4.1-flash-1017": {
+  "calls": 833,
+  "billed": 10.676940552000001
+ },
+ "hn-capsule-glm-5.3-flash": {
+  "calls": 829,
+  "billed": 2.15672229
+ },
+ "hn-capsule-gpt-5.1": {
+  "calls": 830,
+  "billed": 48.905583750000005
+ },
+ "hn-capsule-muse-ember": {
+  "calls": 830,
+  "billed": 1.868003036
+ },
+ "hn-capsule-routed-sc": {
+  "calls": 1209,
+  "billed": 12.923963205999998
+ },
+ "hn-capsule-routed-sq": {
+  "calls": 830,
+  "billed": 1.638905436
+ },
+ "hn-capsule-smoke": {
+  "calls": 32,
+  "billed": 0.0609933
+ }
+}

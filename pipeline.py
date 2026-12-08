@@ -468,14 +468,22 @@ def parse_interestingness_score(text: str) -> int | None:
 # Pipeline stages
 # -----------------------------------------------------------------------------
 
+# Roots of the data and output trees. Each experiment arm uses its own (see --data-root / --output-root).
+DATA_ROOT = "data"
+OUTPUT_ROOT = "output"
+
+WEFLAYR_GATEWAY_URL = "https://gateway.weflayr.com/v1"
+WEFLAYR_FEATURE_NAME = "hn-time-capsule"
+
+
 def get_data_dir(target_date: str) -> Path:
     """Get the data directory for a given date."""
-    return Path("data") / target_date
+    return Path(DATA_ROOT) / target_date
 
 
 def get_output_dir(target_date: str | None = None) -> Path:
     """Get the output directory, optionally for a specific date."""
-    base = Path("output")
+    base = Path(OUTPUT_ROOT)
     if target_date:
         return base / target_date
     return base
@@ -588,14 +596,26 @@ def stage_prompt(target_date: str):
     print(f"\nPrompts generated in {data_dir}")
 
 
-def stage_analyze(target_date: str, model: str = "gpt-5.1", max_workers: int = 5):
-    """Stage 3: Run LLM analysis on all prompts."""
+def stage_analyze(target_date: str, model: str = "gpt-5.1", max_workers: int = 5,
+                  backend: str = "openai", reasoning_effort: str = "medium",
+                  call_name: str | None = None, only_ids: set[str] | None = None):
+    """Stage 3: Run LLM analysis on all prompts.
+
+    backend="openai" is the original call. backend="weflayr" sends the same call through
+    the Weflayr gateway, where `model` is a model id or a routing strategy ("strategy/<slug>:<version>").
+    reasoning_effort="router" sends no effort, so a routing strategy picks one per call.
+    """
     from concurrent.futures import ThreadPoolExecutor, as_completed
     from dotenv import load_dotenv
     from openai import OpenAI
 
     load_dotenv()
-    client = OpenAI()
+    if backend == "weflayr":
+        import weflayr
+        weflayr.enable_propagate_metadata_to_gateway()
+        client = OpenAI(base_url=WEFLAYR_GATEWAY_URL, api_key=os.environ["WEFLAYR_API_KEY"])
+    else:
+        client = OpenAI()
     data_dir = get_data_dir(target_date)
 
     # Collect articles to analyze
@@ -608,6 +628,8 @@ def stage_analyze(target_date: str, model: str = "gpt-5.1", max_workers: int = 5
         response_file = article_dir / "response.md"
 
         if not prompt_file.exists() or response_file.exists():
+            continue
+        if only_ids is not None and article_dir.name not in only_ids:
             continue
 
         meta_file = article_dir / "meta.json"
@@ -626,15 +648,37 @@ def stage_analyze(target_date: str, model: str = "gpt-5.1", max_workers: int = 5
         article_dir, article, prompt = item
         response_file = article_dir / "response.md"
         try:
-            response = client.responses.create(
-                model=model,
-                input=prompt,
-                reasoning={"effort": "medium"},
-                text={"verbosity": "medium"},
-            )
+            kwargs = dict(model=model, input=prompt)
+            # text.verbosity is an OpenAI parameter: the gateway refuses it for other providers (400).
+            # "medium" is the OpenAI default, so leaving it out elsewhere asks for the same thing.
+            if backend == "openai" or model.startswith("gpt-"):
+                kwargs["text"] = {"verbosity": "medium"}
+            if reasoning_effort != "router":
+                kwargs["reasoning"] = {"effort": reasoning_effort}
+            started = time.time()
+            if backend == "weflayr":
+                kwargs["extra_body"] = {"weflayr": {
+                    "call_name": call_name or "hn-capsule",
+                    "tags": {"item_id": article.item_id, "hn_date": target_date},
+                }}
+                # One feature run per article. Opened here because threads do not inherit the scope.
+                with weflayr.propagate_metadata(feature_name=WEFLAYR_FEATURE_NAME):
+                    response = client.responses.create(**kwargs)
+            else:
+                response = client.responses.create(**kwargs)
             result = response.output_text
+            if not result.strip():
+                raise RuntimeError(f"empty answer (status={getattr(response, 'status', None)})")
             with open(response_file, 'w') as f:
                 f.write(result)
+            dump = response.model_dump()
+            usage = {k: dump.get(k) for k in ("id", "model", "status", "usage", "reasoning",
+                                              "weflayr_deployment", "weflayr_warnings")}
+            usage["requested_model"] = model
+            usage["requested_reasoning_effort"] = reasoning_effort
+            usage["latency_s"] = round(time.time() - started, 2)
+            with open(article_dir / "usage.json", 'w') as f:
+                json.dump(usage, f, indent=2)
             return (article.item_id, article.title[:50], len(result), None)
         except Exception as e:
             return (article.item_id, article.title[:50], 0, str(e))
@@ -723,7 +767,7 @@ def stage_clean(target_date: str, stage: str | None = None, article_id: str | No
     stage_files = {
         "fetch": ["meta.json", "article.txt", "article_error.txt", "comments.json"],
         "prompt": ["prompt.md"],
-        "analyze": ["response.md"],
+        "analyze": ["response.md", "usage.json"],
         "parse": ["grades.json", "score.json"],
     }
 
@@ -1137,7 +1181,7 @@ def stage_render_index():
     output_base.mkdir(parents=True, exist_ok=True)
 
     # Find all dates that have data (not just output)
-    data_base = Path("data")
+    data_base = Path(DATA_ROOT)
     all_dates = []
     if data_base.exists():
         for d in data_base.iterdir():
@@ -1219,7 +1263,7 @@ def stage_render_index():
 def stage_render_hall_of_fame():
     """Render the Hall of Fame page aggregating all user grades across all dates."""
     output_base = get_output_dir()
-    data_base = Path("data")
+    data_base = Path(DATA_ROOT)
 
     # Collect all grades from all dates
     all_user_grades = {}  # username -> list of {grade, rationale, article, date, article_title, hn_url}
@@ -1451,11 +1495,23 @@ def main():
     parser.add_argument("--limit", type=int, default=None, help="Limit number of articles (for testing)")
     parser.add_argument("--model", default="gpt-5.1", help="OpenAI model for analysis")
     parser.add_argument("--workers", type=int, default=15, help="Number of parallel workers for analysis")
+    parser.add_argument("--backend", choices=["openai", "weflayr"], default="openai",
+                        help="openai: the original call. weflayr: the same call through the Weflayr gateway")
+    parser.add_argument("--reasoning-effort", default="medium",
+                        help="Reasoning effort sent with each call, or 'router' to let a routing strategy pick it")
+    parser.add_argument("--call-name", default=None, help="Weflayr call name for the analysis calls")
+    parser.add_argument("--only-ids", default=None, help="File with one item_id per line: analyze only these articles")
+    parser.add_argument("--data-root", default="data", help="Root of the data tree")
+    parser.add_argument("--output-root", default="output", help="Root of the rendered output")
     parser.add_argument("--clean-stage", choices=["fetch", "prompt", "analyze", "parse"],
                         help="For clean: only clean this stage and downstream (default: all)")
     parser.add_argument("--article", help="For clean: only clean specific article by item_id")
 
     args = parser.parse_args()
+
+    global DATA_ROOT, OUTPUT_ROOT
+    DATA_ROOT, OUTPUT_ROOT = args.data_root, args.output_root
+    only_ids = set(Path(args.only_ids).read_text().split()) if args.only_ids else None
 
     if args.date:
         target_date = args.date
@@ -1475,7 +1531,8 @@ def main():
         if args.stage == "prompt" or args.stage == "all":
             stage_prompt(target_date)
         if args.stage == "analyze" or args.stage == "all":
-            stage_analyze(target_date, args.model, args.workers)
+            stage_analyze(target_date, args.model, args.workers, args.backend,
+                          args.reasoning_effort, args.call_name, only_ids)
         if args.stage == "parse" or args.stage == "all":
             stage_parse(target_date)
         if args.stage == "render" or args.stage == "all":

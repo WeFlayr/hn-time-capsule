@@ -1,0 +1,4759 @@
+{
+ "benchmark_uuid": "29b8d714-2bdc-4f2b-8e61-7d629be80c11",
+ "source": "https://karpathy.ai/hncapsule/data.zip",
+ "rule": "train = the 100 calls the Weflayr benchmark replayed; test = the other articles with an original response; judge_sample = first 10 test articles of each day by sha256(item_id)",
+ "counts": {
+  "test": 829,
+  "train": 100
+ },
+ "judge_sample_count": 310,
+ "train_example_ids": {
+  "10819731": "17b6383c98bc4187c6ddeddf030531a2",
+  "10819355": "097daf12909d271ded03e239eeb11a06",
+  "10816171": "07e44b666616c3cdf7475e02935ba8af",
+  "10812214": "0d135dfed8daa35413003a7ef60f3313",
+  "10811822": "0308c7b1e685510afd7317864885ce36",
+  "10814225": "03a61d72a1e65bcbe5133564c94a4eff",
+  "10809360": "19bf2fbcdce43fd00fede67a40f2610a",
+  "10808821": "0919bf5a5e823d380ab9d25c4b3ab9fc",
+  "10809486": "15d7dfec088486ff8a193b9725ab300c",
+  "10803259": "109a652fd64f1673cd5bdd477245770b",
+  "10803439": "109e40ed4e5cedef898d3538da417832",
+  "10801368": "11a7def7fd56bc9ac6f54de3198a1000",
+  "10799431": "17a04d9ad8b4c125e028a8f0de4ad78f",
+  "10798586": "0592732c862d1d8b697029011750bd22",
+  "10799328": "15183529618ce0d4dbcd86f87cee32b9",
+  "10798864": "176ab3532c5a254032f2766f6b57ff99",
+  "10794502": "0f06426824fa3390716fb0b04e3f2c6a",
+  "10793659": "098b0d35cc2704bf067d54ef34ea92f3",
+  "10792182": "07e76694e7e16dc9ebe45f372d8a2b44",
+  "10793459": "159ffedbeb518d2a140ef425a2347eab",
+  "10792291": "0d56488f5dcbda51b43294ea2e85edfa",
+  "10788827": "0592fb7258d76986ebc136e4e4a0592d",
+  "10789170": "1025aaf98f8688782a37c33bdf33647c",
+  "10781894": "076f976309692b2e7391bd0c8ce7db3d",
+  "10786481": "129ca9da140113290dc0121e2b5e4f34",
+  "10786117": "1abf988836ef53f70a2cbd37d2abb66b",
+  "10782890": "00bad862971138bebd6553b0f2b52a4d",
+  "10782811": "07a9a75459bfb4898cbb311b9b1c0f47",
+  "10780939": "025cafbca1578132bdacae74a14df32c",
+  "10779197": "1a3cf32e91591de4532014fd12ee1e20",
+  "10771169": "041f95ec113b527654fa9c2690b6db53",
+  "10771031": "12e2e32f59d9e289838b37eaef3b8621",
+  "10767889": "0aa036097c0c1b687a2af906a9c59dc4",
+  "10768076": "076d53eaf0c827e1b9d55db53be5b948",
+  "10768199": "055687aad87d0761419a38c0bb058d3d",
+  "10763436": "095c10862c96931547684b2fd3505d98",
+  "10760665": "07e2915f1767f93eb310cd2a35c573e3",
+  "10758171": "0fa52dfd0c8131cbb28b74c4c252e767",
+  "10758169": "18bfcb43a4e0de7833f0cbbf58392a92",
+  "10757764": "1a706dd4eb8674561f1a0817eda56507",
+  "10758290": "105e23f2a1dc48cf11729ceac8194421",
+  "10757949": "0269a3ceaf9136f1a251d0a1200a9eec",
+  "10749769": "0bfeea7e0fc323627c27eeb84dd1af38",
+  "10750158": "1027c309949735e782ae0ddafe0b540a",
+  "10749129": "13d35face97d4befbfd43b5f7dab846d",
+  "10745372": "13d69a2a7c6874001f4177858cc345f8",
+  "10742814": "1293adc9f04259777401eed9e8e562b3",
+  "10738635": "18f2fd47a2d72f7732376239305c2f08",
+  "10742085": "014cab8e4ada8095c2b2687812d2d5f3",
+  "10742553": "125fd33eb4abce085063f65e7a5f09a5",
+  "10740305": "19a5f88f7f8860e44f273ce22b3ee32e",
+  "10739875": "0348a51a0cee155be07dc32067384350",
+  "10737711": "12802418121cc1379e873e221520440c",
+  "10733164": "0ea6786d4aa351141b94af165955b36d",
+  "10731231": "072fa627d7d1416be9a7c73151e3b809",
+  "10729141": "13acdedfffb0f297f03f502499495b4e",
+  "10725859": "079d5d225f861d7cccd8442b27d00d81",
+  "10724735": "04f523aac73d6401d96365e341894895",
+  "10724983": "1b52aec6fedbb3c8f36e5522d35761df",
+  "10723349": "119390dc075c181e3c3eb7292e04bdd9",
+  "10723727": "11740fd17eaa03821176ae24d0b204a1",
+  "10724639": "0b040c138e4d97bb5ca26193a50a8643",
+  "10718201": "09ce0288e674f6b031ea21ad5b360147",
+  "10723640": "05feb80ebfcbd3e300870006e1e8681b",
+  "10723027": "03f173c38a5c35850fbb1346acdbdd58",
+  "10721738": "19282ac3e174296a1bd0c6ae7d5d6552",
+  "10709730": "0e97ae8ce2289f7cd60004b9391d4e09",
+  "10718517": "0329e92f5a576c637f20d1e047c15b64",
+  "10718366": "1992615165a1dd7350776b7185bacc8f",
+  "10716533": "19bd475ca7cb8b1067c2130396738189",
+  "10712406": "1872b395b5e7cfec8579a6ca33fb2cd7",
+  "10710354": "1a16494189ac3a7a0bef4d722a5af08c",
+  "10713290": "19fcd0b7b9ea3c9893922e6276bad316",
+  "10712511": "150dcea76296f3a91a1990d49cb1ee07",
+  "10710670": "124320578e4c953dd168bdc1bd19e7b8",
+  "10711633": "04662db2415dab0469643926544a63e3",
+  "10653179": "18c6f3e9bf7607e849b194b4b096ca3d",
+  "10650891": "0440f0db54076c475785c97bf40955a4",
+  "10659979": "19525e2bf441cea9ae44f34f9dc661dc",
+  "10659904": "064aca4c85aa089807e8fbb690d4fad9",
+  "10661730": "15b3c6f29935b31f6956bb8606fd22eb",
+  "10659123": "0e61255a992eb8134af18c7fc9bff8a5",
+  "10658280": "1851e04ac36bb991baa6fb2c0a7fa0f1",
+  "10651857": "0f28025e09b1e2ccdc6d132994fe8b76",
+  "10649917": "031ab4c31a39df67bb0329fd00b5d806",
+  "10671839": "17f9472997a13c4b6d48befed5564f92",
+  "10676655": "00be79a5707aea4bddae01fc574c14e2",
+  "10673615": "003e1c4e4d195a2a15d54740602bbd66",
+  "10674526": "0d95c9ad4466a28be2c919552ab61b4b",
+  "10663365": "01d14982e2b5b05f44c5bffaba093c80",
+  "10680861": "09bdf426fb2b2884cd0422b664802d27",
+  "10691102": "0cef203147b9bdb3cf4acbfe0c1f90d2",
+  "10687840": "01cfc94ccfe87efb82046ee17c04caf6",
+  "10687288": "0324a5ba6c5733986c3f187808c1bb70",
+  "10685960": "173ad9f8ceec811dc3891d77fb50efa5",
+  "10704572": "11c3dadc698b24268294530bb3c017da",
+  "10706044": "11320fab9f330fa2c55d23a7ca2a695d",
+  "10702829": "06e7a1fbbd1557b4ea0c12132479f81e",
+  "10700766": "1b34ee79500f43aa1fb44ac9f12e3dad",
+  "10699846": "067d6dca34ee8d5920535c50378f9fc9"
+ },
+ "articles": {
+  "10645667": {
+   "date": "2015-12-01",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10647463": {
+   "date": "2015-12-01",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10649691": {
+   "date": "2015-12-01",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10649917": {
+   "date": "2015-12-02",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10650020": {
+   "date": "2015-12-02",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10650056": {
+   "date": "2015-12-01",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10650347": {
+   "date": "2015-12-02",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10650588": {
+   "date": "2015-12-01",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10650891": {
+   "date": "2015-12-01",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10651007": {
+   "date": "2015-12-01",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10651857": {
+   "date": "2015-12-02",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10652076": {
+   "date": "2015-12-02",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10652318": {
+   "date": "2015-12-01",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10652340": {
+   "date": "2015-12-01",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10652395": {
+   "date": "2015-12-02",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10652443": {
+   "date": "2015-12-01",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10652491": {
+   "date": "2015-12-01",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10652574": {
+   "date": "2015-12-01",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10652721": {
+   "date": "2015-12-02",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10652733": {
+   "date": "2015-12-02",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10652853": {
+   "date": "2015-12-01",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10652909": {
+   "date": "2015-12-01",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10653179": {
+   "date": "2015-12-01",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10653258": {
+   "date": "2015-12-01",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10653735": {
+   "date": "2015-12-01",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10653770": {
+   "date": "2015-12-03",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10653910": {
+   "date": "2015-12-02",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10653918": {
+   "date": "2015-12-02",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10654216": {
+   "date": "2015-12-02",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10654285": {
+   "date": "2015-12-02",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10654681": {
+   "date": "2015-12-01",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10654831": {
+   "date": "2015-12-01",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10654861": {
+   "date": "2015-12-01",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10655017": {
+   "date": "2015-12-01",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10655098": {
+   "date": "2015-12-03",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10655318": {
+   "date": "2015-12-01",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10655740": {
+   "date": "2015-12-01",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10655853": {
+   "date": "2015-12-01",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10657366": {
+   "date": "2015-12-02",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10657892": {
+   "date": "2015-12-01",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10658010": {
+   "date": "2015-12-01",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10658036": {
+   "date": "2015-12-01",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10658187": {
+   "date": "2015-12-01",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10658280": {
+   "date": "2015-12-02",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10658412": {
+   "date": "2015-12-03",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10658455": {
+   "date": "2015-12-02",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10658611": {
+   "date": "2015-12-01",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10658770": {
+   "date": "2015-12-03",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10658787": {
+   "date": "2015-12-01",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10659123": {
+   "date": "2015-12-02",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10659729": {
+   "date": "2015-12-03",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10659904": {
+   "date": "2015-12-02",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10659979": {
+   "date": "2015-12-02",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10660021": {
+   "date": "2015-12-02",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10660327": {
+   "date": "2015-12-03",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10661005": {
+   "date": "2015-12-03",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10661192": {
+   "date": "2015-12-03",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10661730": {
+   "date": "2015-12-02",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10661746": {
+   "date": "2015-12-02",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10661951": {
+   "date": "2015-12-02",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10661997": {
+   "date": "2015-12-02",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10662002": {
+   "date": "2015-12-03",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10662384": {
+   "date": "2015-12-03",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10662461": {
+   "date": "2015-12-03",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10662666": {
+   "date": "2015-12-03",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10662810": {
+   "date": "2015-12-03",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10663050": {
+   "date": "2015-12-02",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10663298": {
+   "date": "2015-12-02",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10663365": {
+   "date": "2015-12-04",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10663843": {
+   "date": "2015-12-02",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10664272": {
+   "date": "2015-12-03",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10664554": {
+   "date": "2015-12-02",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10664734": {
+   "date": "2015-12-04",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10664834": {
+   "date": "2015-12-02",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10665160": {
+   "date": "2015-12-04",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10665409": {
+   "date": "2015-12-04",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10665466": {
+   "date": "2015-12-02",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10666662": {
+   "date": "2015-12-02",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10667041": {
+   "date": "2015-12-03",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10667180": {
+   "date": "2015-12-04",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10668149": {
+   "date": "2015-12-04",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10668172": {
+   "date": "2015-12-04",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10668494": {
+   "date": "2015-12-03",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10668546": {
+   "date": "2015-12-03",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10668687": {
+   "date": "2015-12-04",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10668809": {
+   "date": "2015-12-03",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10668882": {
+   "date": "2015-12-03",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10669365": {
+   "date": "2015-12-05",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10669560": {
+   "date": "2015-12-03",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10669642": {
+   "date": "2015-12-04",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10669713": {
+   "date": "2015-12-03",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10669891": {
+   "date": "2015-12-03",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10669996": {
+   "date": "2015-12-03",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10670138": {
+   "date": "2015-12-03",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10670573": {
+   "date": "2015-12-04",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10671356": {
+   "date": "2015-12-03",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10671637": {
+   "date": "2015-12-04",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10671671": {
+   "date": "2015-12-04",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10671789": {
+   "date": "2015-12-03",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10671831": {
+   "date": "2015-12-03",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10671839": {
+   "date": "2015-12-03",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10672276": {
+   "date": "2015-12-04",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10672414": {
+   "date": "2015-12-03",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10672439": {
+   "date": "2015-12-04",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10672868": {
+   "date": "2015-12-04",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10673055": {
+   "date": "2015-12-03",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10673127": {
+   "date": "2015-12-04",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10673615": {
+   "date": "2015-12-04",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10674526": {
+   "date": "2015-12-04",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10675091": {
+   "date": "2015-12-04",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10675189": {
+   "date": "2015-12-04",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10675271": {
+   "date": "2015-12-04",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10675275": {
+   "date": "2015-12-04",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10675394": {
+   "date": "2015-12-05",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10675423": {
+   "date": "2015-12-04",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10675653": {
+   "date": "2015-12-05",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10676058": {
+   "date": "2015-12-05",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10676514": {
+   "date": "2015-12-04",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10676655": {
+   "date": "2015-12-04",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10676685": {
+   "date": "2015-12-04",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10676771": {
+   "date": "2015-12-05",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10677207": {
+   "date": "2015-12-05",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10677465": {
+   "date": "2015-12-05",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10677576": {
+   "date": "2015-12-04",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10677693": {
+   "date": "2015-12-05",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10678377": {
+   "date": "2015-12-08",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10678396": {
+   "date": "2015-12-05",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10678471": {
+   "date": "2015-12-05",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10678571": {
+   "date": "2015-12-05",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10678652": {
+   "date": "2015-12-04",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10678886": {
+   "date": "2015-12-05",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10678893": {
+   "date": "2015-12-04",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10679002": {
+   "date": "2015-12-05",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10679519": {
+   "date": "2015-12-04",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10680459": {
+   "date": "2015-12-05",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10680579": {
+   "date": "2015-12-05",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10680861": {
+   "date": "2015-12-05",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10680962": {
+   "date": "2015-12-05",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10681047": {
+   "date": "2015-12-05",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10681056": {
+   "date": "2015-12-05",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10681313": {
+   "date": "2015-12-05",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10681392": {
+   "date": "2015-12-05",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10681411": {
+   "date": "2015-12-05",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10681555": {
+   "date": "2015-12-06",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10681569": {
+   "date": "2015-12-06",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10681727": {
+   "date": "2015-12-05",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10681890": {
+   "date": "2015-12-06",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10682003": {
+   "date": "2015-12-05",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10682491": {
+   "date": "2015-12-05",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10682579": {
+   "date": "2015-12-05",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10682707": {
+   "date": "2015-12-05",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10682861": {
+   "date": "2015-12-05",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10682871": {
+   "date": "2015-12-06",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10682971": {
+   "date": "2015-12-05",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10683059": {
+   "date": "2015-12-05",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10683217": {
+   "date": "2015-12-06",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10683282": {
+   "date": "2015-12-06",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10683509": {
+   "date": "2015-12-06",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10683627": {
+   "date": "2015-12-06",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10683778": {
+   "date": "2015-12-06",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10683791": {
+   "date": "2015-12-06",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10684114": {
+   "date": "2015-12-06",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10684129": {
+   "date": "2015-12-06",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10684343": {
+   "date": "2015-12-06",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10684460": {
+   "date": "2015-12-06",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10684463": {
+   "date": "2015-12-06",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10684482": {
+   "date": "2015-12-06",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10684532": {
+   "date": "2015-12-06",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10684777": {
+   "date": "2015-12-06",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10684980": {
+   "date": "2015-12-06",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10685177": {
+   "date": "2015-12-07",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10685241": {
+   "date": "2015-12-07",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10685373": {
+   "date": "2015-12-06",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10685388": {
+   "date": "2015-12-06",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10685407": {
+   "date": "2015-12-06",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10685645": {
+   "date": "2015-12-06",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10685855": {
+   "date": "2015-12-07",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10685946": {
+   "date": "2015-12-06",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10685960": {
+   "date": "2015-12-07",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10686057": {
+   "date": "2015-12-06",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10686217": {
+   "date": "2015-12-07",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10686336": {
+   "date": "2015-12-06",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10686572": {
+   "date": "2015-12-06",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10686600": {
+   "date": "2015-12-06",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10686610": {
+   "date": "2015-12-06",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10686676": {
+   "date": "2015-12-06",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10686836": {
+   "date": "2015-12-07",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10687134": {
+   "date": "2015-12-07",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10687288": {
+   "date": "2015-12-07",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10687375": {
+   "date": "2015-12-07",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10687556": {
+   "date": "2015-12-07",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10687787": {
+   "date": "2015-12-07",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10687840": {
+   "date": "2015-12-07",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10687864": {
+   "date": "2015-12-07",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10687887": {
+   "date": "2015-12-07",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10688201": {
+   "date": "2015-12-07",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10688340": {
+   "date": "2015-12-08",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10688491": {
+   "date": "2015-12-07",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10688556": {
+   "date": "2015-12-07",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10688606": {
+   "date": "2015-12-08",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10688639": {
+   "date": "2015-12-07",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10688693": {
+   "date": "2015-12-08",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10688797": {
+   "date": "2015-12-08",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10688898": {
+   "date": "2015-12-07",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10689126": {
+   "date": "2015-12-07",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10689434": {
+   "date": "2015-12-08",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10689697": {
+   "date": "2015-12-07",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10690209": {
+   "date": "2015-12-08",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10690499": {
+   "date": "2015-12-07",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10690614": {
+   "date": "2015-12-07",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10690754": {
+   "date": "2015-12-07",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10690834": {
+   "date": "2015-12-07",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10690956": {
+   "date": "2015-12-07",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10691102": {
+   "date": "2015-12-07",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10691294": {
+   "date": "2015-12-07",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10691528": {
+   "date": "2015-12-08",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10691641": {
+   "date": "2015-12-08",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10691804": {
+   "date": "2015-12-07",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10691849": {
+   "date": "2015-12-07",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10693664": {
+   "date": "2015-12-08",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10693734": {
+   "date": "2015-12-08",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10693764": {
+   "date": "2015-12-08",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10693936": {
+   "date": "2015-12-08",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10694050": {
+   "date": "2015-12-08",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10694306": {
+   "date": "2015-12-08",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10694394": {
+   "date": "2015-12-08",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10694538": {
+   "date": "2015-12-08",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10694545": {
+   "date": "2015-12-08",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10694676": {
+   "date": "2015-12-08",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10694850": {
+   "date": "2015-12-08",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10695340": {
+   "date": "2015-12-09",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10695343": {
+   "date": "2015-12-09",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10695611": {
+   "date": "2015-12-08",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10695748": {
+   "date": "2015-12-09",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10695790": {
+   "date": "2015-12-09",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10695871": {
+   "date": "2015-12-09",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10695927": {
+   "date": "2015-12-09",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10696378": {
+   "date": "2015-12-08",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10696873": {
+   "date": "2015-12-08",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10697381": {
+   "date": "2015-12-08",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10697689": {
+   "date": "2015-12-09",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10697780": {
+   "date": "2015-12-09",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10697939": {
+   "date": "2015-12-08",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10698009": {
+   "date": "2015-12-08",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10698596": {
+   "date": "2015-12-08",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10699281": {
+   "date": "2015-12-08",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10699515": {
+   "date": "2015-12-08",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10699795": {
+   "date": "2015-12-08",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10699846": {
+   "date": "2015-12-09",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10700457": {
+   "date": "2015-12-10",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10700766": {
+   "date": "2015-12-09",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10701387": {
+   "date": "2015-12-09",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10701428": {
+   "date": "2015-12-09",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10701633": {
+   "date": "2015-12-09",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10701723": {
+   "date": "2015-12-09",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10701785": {
+   "date": "2015-12-09",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10702401": {
+   "date": "2015-12-10",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10702829": {
+   "date": "2015-12-09",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10703194": {
+   "date": "2015-12-09",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10703238": {
+   "date": "2015-12-09",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10703475": {
+   "date": "2015-12-09",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10703512": {
+   "date": "2015-12-09",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10704115": {
+   "date": "2015-12-09",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10704572": {
+   "date": "2015-12-09",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10705400": {
+   "date": "2015-12-09",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10705673": {
+   "date": "2015-12-10",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10705746": {
+   "date": "2015-12-09",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10706044": {
+   "date": "2015-12-09",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10706203": {
+   "date": "2015-12-09",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10706228": {
+   "date": "2015-12-09",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10706695": {
+   "date": "2015-12-09",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10706999": {
+   "date": "2015-12-09",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10707327": {
+   "date": "2015-12-09",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10707442": {
+   "date": "2015-12-10",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10707538": {
+   "date": "2015-12-10",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10708209": {
+   "date": "2015-12-10",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10708690": {
+   "date": "2015-12-10",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10708898": {
+   "date": "2015-12-10",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10708937": {
+   "date": "2015-12-10",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10709703": {
+   "date": "2015-12-10",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10709712": {
+   "date": "2015-12-10",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10709730": {
+   "date": "2015-12-12",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10710354": {
+   "date": "2015-12-11",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10710594": {
+   "date": "2015-12-10",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10710670": {
+   "date": "2015-12-10",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10710980": {
+   "date": "2015-12-10",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10711633": {
+   "date": "2015-12-10",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10711700": {
+   "date": "2015-12-10",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10711737": {
+   "date": "2015-12-10",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10711774": {
+   "date": "2015-12-10",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10711951": {
+   "date": "2015-12-10",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10712029": {
+   "date": "2015-12-11",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10712038": {
+   "date": "2015-12-10",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10712045": {
+   "date": "2015-12-10",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10712047": {
+   "date": "2015-12-10",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10712256": {
+   "date": "2015-12-10",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10712406": {
+   "date": "2015-12-11",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10712511": {
+   "date": "2015-12-10",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10712566": {
+   "date": "2015-12-11",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10712642": {
+   "date": "2015-12-10",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10712739": {
+   "date": "2015-12-10",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10712783": {
+   "date": "2015-12-10",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10713259": {
+   "date": "2015-12-10",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10713290": {
+   "date": "2015-12-10",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10713384": {
+   "date": "2015-12-11",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10713632": {
+   "date": "2015-12-10",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10714048": {
+   "date": "2015-12-11",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10714301": {
+   "date": "2015-12-11",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10714517": {
+   "date": "2015-12-14",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10714990": {
+   "date": "2015-12-11",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10715149": {
+   "date": "2015-12-11",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10715154": {
+   "date": "2015-12-11",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10715161": {
+   "date": "2015-12-11",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10715226": {
+   "date": "2015-12-11",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10715680": {
+   "date": "2015-12-11",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10715776": {
+   "date": "2015-12-11",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10716533": {
+   "date": "2015-12-11",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10716539": {
+   "date": "2015-12-13",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10716798": {
+   "date": "2015-12-11",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10717037": {
+   "date": "2015-12-12",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10717091": {
+   "date": "2015-12-11",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10717110": {
+   "date": "2015-12-12",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10717171": {
+   "date": "2015-12-12",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10717434": {
+   "date": "2015-12-12",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10717616": {
+   "date": "2015-12-12",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10717703": {
+   "date": "2015-12-12",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10717866": {
+   "date": "2015-12-12",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10718201": {
+   "date": "2015-12-13",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10718216": {
+   "date": "2015-12-12",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10718366": {
+   "date": "2015-12-11",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10718442": {
+   "date": "2015-12-11",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10718517": {
+   "date": "2015-12-11",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10718556": {
+   "date": "2015-12-11",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10718559": {
+   "date": "2015-12-11",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10718742": {
+   "date": "2015-12-11",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10718835": {
+   "date": "2015-12-13",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10718952": {
+   "date": "2015-12-13",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10719052": {
+   "date": "2015-12-11",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10719080": {
+   "date": "2015-12-11",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10719118": {
+   "date": "2015-12-11",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10719921": {
+   "date": "2015-12-12",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10720074": {
+   "date": "2015-12-12",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10720176": {
+   "date": "2015-12-11",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10720218": {
+   "date": "2015-12-11",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10720244": {
+   "date": "2015-12-12",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10720349": {
+   "date": "2015-12-11",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10720398": {
+   "date": "2015-12-12",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10720408": {
+   "date": "2015-12-11",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10720485": {
+   "date": "2015-12-12",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10720809": {
+   "date": "2015-12-12",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10720912": {
+   "date": "2015-12-12",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10721104": {
+   "date": "2015-12-12",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10721244": {
+   "date": "2015-12-12",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10721320": {
+   "date": "2015-12-12",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10721371": {
+   "date": "2015-12-12",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10721462": {
+   "date": "2015-12-12",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10721738": {
+   "date": "2015-12-12",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10721751": {
+   "date": "2015-12-12",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10721876": {
+   "date": "2015-12-12",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10722216": {
+   "date": "2015-12-12",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10722308": {
+   "date": "2015-12-13",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10722350": {
+   "date": "2015-12-14",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10722448": {
+   "date": "2015-12-13",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10722452": {
+   "date": "2015-12-13",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10722674": {
+   "date": "2015-12-14",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10722942": {
+   "date": "2015-12-12",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10723027": {
+   "date": "2015-12-12",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10723148": {
+   "date": "2015-12-13",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10723349": {
+   "date": "2015-12-13",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10723429": {
+   "date": "2015-12-14",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10723640": {
+   "date": "2015-12-12",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10723727": {
+   "date": "2015-12-13",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10723911": {
+   "date": "2015-12-13",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10724341": {
+   "date": "2015-12-13",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10724396": {
+   "date": "2015-12-12",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10724460": {
+   "date": "2015-12-13",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10724592": {
+   "date": "2015-12-12",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10724639": {
+   "date": "2015-12-13",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10724735": {
+   "date": "2015-12-13",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10724844": {
+   "date": "2015-12-13",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10724951": {
+   "date": "2015-12-13",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10724964": {
+   "date": "2015-12-13",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10724983": {
+   "date": "2015-12-13",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10725184": {
+   "date": "2015-12-14",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10725190": {
+   "date": "2015-12-13",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10725284": {
+   "date": "2015-12-13",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10725707": {
+   "date": "2015-12-13",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10725859": {
+   "date": "2015-12-13",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10725983": {
+   "date": "2015-12-13",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10726158": {
+   "date": "2015-12-13",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10726187": {
+   "date": "2015-12-13",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10726488": {
+   "date": "2015-12-13",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10726497": {
+   "date": "2015-12-13",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10726536": {
+   "date": "2015-12-13",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10727313": {
+   "date": "2015-12-14",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10727431": {
+   "date": "2015-12-13",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10727725": {
+   "date": "2015-12-14",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10727744": {
+   "date": "2015-12-15",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10728053": {
+   "date": "2015-12-14",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10728057": {
+   "date": "2015-12-15",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10728058": {
+   "date": "2015-12-14",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10728153": {
+   "date": "2015-12-15",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10728208": {
+   "date": "2015-12-14",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10728212": {
+   "date": "2015-12-14",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10728503": {
+   "date": "2015-12-14",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10729068": {
+   "date": "2015-12-14",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10729141": {
+   "date": "2015-12-14",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10729266": {
+   "date": "2015-12-14",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10729419": {
+   "date": "2015-12-14",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10729501": {
+   "date": "2015-12-14",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10729814": {
+   "date": "2015-12-14",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10729864": {
+   "date": "2015-12-14",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10730020": {
+   "date": "2015-12-14",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10730031": {
+   "date": "2015-12-15",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10730377": {
+   "date": "2015-12-15",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10730420": {
+   "date": "2015-12-15",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10730498": {
+   "date": "2015-12-14",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10730806": {
+   "date": "2015-12-15",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10731002": {
+   "date": "2015-12-14",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10731022": {
+   "date": "2015-12-15",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10731023": {
+   "date": "2015-12-15",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10731231": {
+   "date": "2015-12-14",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10731415": {
+   "date": "2015-12-14",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10731847": {
+   "date": "2015-12-14",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10732423": {
+   "date": "2015-12-14",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10732523": {
+   "date": "2015-12-15",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10732609": {
+   "date": "2015-12-14",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10732667": {
+   "date": "2015-12-15",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10732861": {
+   "date": "2015-12-15",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10732970": {
+   "date": "2015-12-14",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10733164": {
+   "date": "2015-12-14",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10733302": {
+   "date": "2015-12-14",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10733409": {
+   "date": "2015-12-15",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10733851": {
+   "date": "2015-12-15",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10733965": {
+   "date": "2015-12-15",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10734155": {
+   "date": "2015-12-15",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10734724": {
+   "date": "2015-12-15",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10734815": {
+   "date": "2015-12-15",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10735334": {
+   "date": "2015-12-15",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10735720": {
+   "date": "2015-12-15",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10735840": {
+   "date": "2015-12-16",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10736004": {
+   "date": "2015-12-16",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10736081": {
+   "date": "2015-12-16",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10736516": {
+   "date": "2015-12-15",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10736600": {
+   "date": "2015-12-16",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10736714": {
+   "date": "2015-12-15",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10736999": {
+   "date": "2015-12-15",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10737312": {
+   "date": "2015-12-16",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10737639": {
+   "date": "2015-12-15",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10737711": {
+   "date": "2015-12-15",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10737915": {
+   "date": "2015-12-15",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10737929": {
+   "date": "2015-12-17",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10738254": {
+   "date": "2015-12-16",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10738261": {
+   "date": "2015-12-15",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10738554": {
+   "date": "2015-12-16",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10738635": {
+   "date": "2015-12-17",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10739117": {
+   "date": "2015-12-16",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10739129": {
+   "date": "2015-12-15",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10739730": {
+   "date": "2015-12-15",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10739798": {
+   "date": "2015-12-16",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10739875": {
+   "date": "2015-12-15",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10739934": {
+   "date": "2015-12-16",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10740305": {
+   "date": "2015-12-16",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10740748": {
+   "date": "2015-12-16",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10741350": {
+   "date": "2015-12-16",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10741513": {
+   "date": "2015-12-16",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10741560": {
+   "date": "2015-12-16",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10741575": {
+   "date": "2015-12-16",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10741827": {
+   "date": "2015-12-16",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10741954": {
+   "date": "2015-12-16",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10742085": {
+   "date": "2015-12-16",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10742092": {
+   "date": "2015-12-16",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10742351": {
+   "date": "2015-12-16",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10742365": {
+   "date": "2015-12-17",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10742553": {
+   "date": "2015-12-16",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10742752": {
+   "date": "2015-12-16",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10742786": {
+   "date": "2015-12-17",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10742814": {
+   "date": "2015-12-17",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10742884": {
+   "date": "2015-12-16",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10743264": {
+   "date": "2015-12-16",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10743432": {
+   "date": "2015-12-16",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10743714": {
+   "date": "2015-12-16",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10744206": {
+   "date": "2015-12-16",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10744484": {
+   "date": "2015-12-17",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10745372": {
+   "date": "2015-12-17",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10745483": {
+   "date": "2015-12-17",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10746036": {
+   "date": "2015-12-16",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10746396": {
+   "date": "2015-12-16",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10746547": {
+   "date": "2015-12-17",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10746799": {
+   "date": "2015-12-17",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10748021": {
+   "date": "2015-12-17",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10749129": {
+   "date": "2015-12-17",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10749189": {
+   "date": "2015-12-17",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10749206": {
+   "date": "2015-12-17",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10749323": {
+   "date": "2015-12-17",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10749765": {
+   "date": "2015-12-17",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10749769": {
+   "date": "2015-12-18",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10749809": {
+   "date": "2015-12-18",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10750024": {
+   "date": "2015-12-18",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10750125": {
+   "date": "2015-12-18",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10750158": {
+   "date": "2015-12-17",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10750293": {
+   "date": "2015-12-17",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10750564": {
+   "date": "2015-12-17",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10750900": {
+   "date": "2015-12-18",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10750928": {
+   "date": "2015-12-17",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10750930": {
+   "date": "2015-12-18",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10750980": {
+   "date": "2015-12-18",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10751234": {
+   "date": "2015-12-17",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10751396": {
+   "date": "2015-12-17",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10751827": {
+   "date": "2015-12-18",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10752028": {
+   "date": "2015-12-17",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10752510": {
+   "date": "2015-12-17",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10752564": {
+   "date": "2015-12-17",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10752570": {
+   "date": "2015-12-17",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10752822": {
+   "date": "2015-12-18",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10752893": {
+   "date": "2015-12-18",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10753405": {
+   "date": "2015-12-18",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10753574": {
+   "date": "2015-12-17",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10753840": {
+   "date": "2015-12-18",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10754194": {
+   "date": "2015-12-17",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10754351": {
+   "date": "2015-12-19",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10754398": {
+   "date": "2015-12-18",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10754487": {
+   "date": "2015-12-17",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10754553": {
+   "date": "2015-12-17",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10754917": {
+   "date": "2015-12-18",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10755073": {
+   "date": "2015-12-19",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10755521": {
+   "date": "2015-12-18",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10756051": {
+   "date": "2015-12-18",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10757570": {
+   "date": "2015-12-18",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10757764": {
+   "date": "2015-12-18",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10757842": {
+   "date": "2015-12-19",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10757949": {
+   "date": "2015-12-18",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10757953": {
+   "date": "2015-12-18",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10757985": {
+   "date": "2015-12-18",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10758169": {
+   "date": "2015-12-18",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10758171": {
+   "date": "2015-12-19",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10758177": {
+   "date": "2015-12-18",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10758191": {
+   "date": "2015-12-19",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10758257": {
+   "date": "2015-12-19",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10758278": {
+   "date": "2015-12-18",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10758290": {
+   "date": "2015-12-18",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10758296": {
+   "date": "2015-12-18",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10758860": {
+   "date": "2015-12-18",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10758888": {
+   "date": "2015-12-19",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10759164": {
+   "date": "2015-12-18",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10759322": {
+   "date": "2015-12-19",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10759879": {
+   "date": "2015-12-18",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10760107": {
+   "date": "2015-12-19",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10760595": {
+   "date": "2015-12-19",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10760599": {
+   "date": "2015-12-18",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10760665": {
+   "date": "2015-12-19",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10760721": {
+   "date": "2015-12-19",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10761955": {
+   "date": "2015-12-19",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10762409": {
+   "date": "2015-12-19",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10762435": {
+   "date": "2015-12-19",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10762751": {
+   "date": "2015-12-19",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10762913": {
+   "date": "2015-12-20",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10762929": {
+   "date": "2015-12-19",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10763151": {
+   "date": "2015-12-19",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10763165": {
+   "date": "2015-12-19",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10763436": {
+   "date": "2015-12-19",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10763442": {
+   "date": "2015-12-19",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10763566": {
+   "date": "2015-12-19",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10763732": {
+   "date": "2015-12-19",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10763874": {
+   "date": "2015-12-19",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10763969": {
+   "date": "2015-12-19",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10764200": {
+   "date": "2015-12-20",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10764268": {
+   "date": "2015-12-19",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10764274": {
+   "date": "2015-12-19",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10764556": {
+   "date": "2015-12-20",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10764605": {
+   "date": "2015-12-19",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10764672": {
+   "date": "2015-12-19",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10764693": {
+   "date": "2015-12-20",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10764696": {
+   "date": "2015-12-19",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10765031": {
+   "date": "2015-12-20",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10765076": {
+   "date": "2015-12-20",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10765144": {
+   "date": "2015-12-20",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10765148": {
+   "date": "2015-12-20",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10765167": {
+   "date": "2015-12-20",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10765513": {
+   "date": "2015-12-20",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10765634": {
+   "date": "2015-12-20",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10765640": {
+   "date": "2015-12-20",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10765654": {
+   "date": "2015-12-20",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10765906": {
+   "date": "2015-12-20",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10766022": {
+   "date": "2015-12-20",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10766171": {
+   "date": "2015-12-20",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10766402": {
+   "date": "2015-12-20",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10766432": {
+   "date": "2015-12-20",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10766436": {
+   "date": "2015-12-20",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10766462": {
+   "date": "2015-12-21",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10766672": {
+   "date": "2015-12-20",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10766675": {
+   "date": "2015-12-21",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10766731": {
+   "date": "2015-12-20",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10767039": {
+   "date": "2015-12-20",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10767201": {
+   "date": "2015-12-21",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10767341": {
+   "date": "2015-12-21",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10767517": {
+   "date": "2015-12-21",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10767522": {
+   "date": "2015-12-21",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10767747": {
+   "date": "2015-12-20",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10767810": {
+   "date": "2015-12-20",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10767889": {
+   "date": "2015-12-21",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10767973": {
+   "date": "2015-12-20",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10768076": {
+   "date": "2015-12-20",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10768118": {
+   "date": "2015-12-21",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10768140": {
+   "date": "2015-12-20",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10768199": {
+   "date": "2015-12-20",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10768205": {
+   "date": "2015-12-20",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10768239": {
+   "date": "2015-12-21",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10768289": {
+   "date": "2015-12-21",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10768390": {
+   "date": "2015-12-21",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10768391": {
+   "date": "2015-12-20",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10768440": {
+   "date": "2015-12-21",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10768720": {
+   "date": "2015-12-21",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10768960": {
+   "date": "2015-12-21",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10769243": {
+   "date": "2015-12-21",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10769333": {
+   "date": "2015-12-21",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10769525": {
+   "date": "2015-12-21",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10770332": {
+   "date": "2015-12-21",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10770664": {
+   "date": "2015-12-22",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10770670": {
+   "date": "2015-12-22",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10770685": {
+   "date": "2015-12-22",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10770781": {
+   "date": "2015-12-21",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10770909": {
+   "date": "2015-12-21",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10771031": {
+   "date": "2015-12-21",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10771054": {
+   "date": "2015-12-22",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10771060": {
+   "date": "2015-12-22",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10771093": {
+   "date": "2015-12-21",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10771169": {
+   "date": "2015-12-22",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10771186": {
+   "date": "2015-12-22",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10771539": {
+   "date": "2015-12-21",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10771567": {
+   "date": "2015-12-22",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10771627": {
+   "date": "2015-12-21",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10771665": {
+   "date": "2015-12-21",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10772141": {
+   "date": "2015-12-22",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10772299": {
+   "date": "2015-12-21",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10772328": {
+   "date": "2015-12-21",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10772568": {
+   "date": "2015-12-24",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10772826": {
+   "date": "2015-12-21",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10772841": {
+   "date": "2015-12-21",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10773183": {
+   "date": "2015-12-22",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10773214": {
+   "date": "2015-12-22",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10773646": {
+   "date": "2015-12-22",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10773849": {
+   "date": "2015-12-22",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10773865": {
+   "date": "2015-12-21",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10774204": {
+   "date": "2015-12-22",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10774643": {
+   "date": "2015-12-22",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10774752": {
+   "date": "2015-12-22",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10774865": {
+   "date": "2015-12-22",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10775773": {
+   "date": "2015-12-22",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10775969": {
+   "date": "2015-12-22",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10776006": {
+   "date": "2015-12-22",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10776019": {
+   "date": "2015-12-22",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10776587": {
+   "date": "2015-12-22",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10777638": {
+   "date": "2015-12-22",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10778499": {
+   "date": "2015-12-22",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10778628": {
+   "date": "2015-12-22",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10778773": {
+   "date": "2015-12-22",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10778812": {
+   "date": "2015-12-22",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10778946": {
+   "date": "2015-12-23",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10779197": {
+   "date": "2015-12-23",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10779592": {
+   "date": "2015-12-22",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10780150": {
+   "date": "2015-12-23",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10780579": {
+   "date": "2015-12-22",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10780666": {
+   "date": "2015-12-22",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10780730": {
+   "date": "2015-12-24",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10780939": {
+   "date": "2015-12-23",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10781091": {
+   "date": "2015-12-23",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10781561": {
+   "date": "2015-12-23",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10781610": {
+   "date": "2015-12-23",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10781830": {
+   "date": "2015-12-23",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10781894": {
+   "date": "2015-12-24",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10782263": {
+   "date": "2015-12-23",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10782289": {
+   "date": "2015-12-23",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10782414": {
+   "date": "2015-12-23",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10782443": {
+   "date": "2015-12-23",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10782748": {
+   "date": "2015-12-23",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10782762": {
+   "date": "2015-12-23",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10782811": {
+   "date": "2015-12-23",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10782855": {
+   "date": "2015-12-23",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10782856": {
+   "date": "2015-12-23",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10782890": {
+   "date": "2015-12-23",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10782897": {
+   "date": "2015-12-23",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10782909": {
+   "date": "2015-12-24",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10782920": {
+   "date": "2015-12-23",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10782969": {
+   "date": "2015-12-23",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10782995": {
+   "date": "2015-12-24",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10783071": {
+   "date": "2015-12-23",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10783149": {
+   "date": "2015-12-23",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10783199": {
+   "date": "2015-12-23",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10783249": {
+   "date": "2015-12-24",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10783305": {
+   "date": "2015-12-23",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10783434": {
+   "date": "2015-12-23",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10783532": {
+   "date": "2015-12-25",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10785164": {
+   "date": "2015-12-23",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10785324": {
+   "date": "2015-12-25",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10785505": {
+   "date": "2015-12-23",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10785591": {
+   "date": "2015-12-24",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10785716": {
+   "date": "2015-12-23",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10785994": {
+   "date": "2015-12-25",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10786117": {
+   "date": "2015-12-23",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10786134": {
+   "date": "2015-12-24",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10786300": {
+   "date": "2015-12-24",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10786400": {
+   "date": "2015-12-25",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10786411": {
+   "date": "2015-12-24",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10786481": {
+   "date": "2015-12-24",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10786512": {
+   "date": "2015-12-24",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10786570": {
+   "date": "2015-12-24",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10786842": {
+   "date": "2015-12-24",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10787226": {
+   "date": "2015-12-25",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10787283": {
+   "date": "2015-12-24",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10787509": {
+   "date": "2015-12-24",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10787515": {
+   "date": "2015-12-25",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10787608": {
+   "date": "2015-12-24",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10787614": {
+   "date": "2015-12-24",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10787650": {
+   "date": "2015-12-25",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10787747": {
+   "date": "2015-12-25",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10787812": {
+   "date": "2015-12-25",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10787972": {
+   "date": "2015-12-24",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10788038": {
+   "date": "2015-12-25",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10788198": {
+   "date": "2015-12-24",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10788496": {
+   "date": "2015-12-25",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10788503": {
+   "date": "2015-12-24",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10788814": {
+   "date": "2015-12-24",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10788827": {
+   "date": "2015-12-24",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10789006": {
+   "date": "2015-12-24",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10789170": {
+   "date": "2015-12-24",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10789270": {
+   "date": "2015-12-25",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10789390": {
+   "date": "2015-12-24",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10789498": {
+   "date": "2015-12-26",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10789511": {
+   "date": "2015-12-24",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10789560": {
+   "date": "2015-12-25",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10789596": {
+   "date": "2015-12-24",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10789703": {
+   "date": "2015-12-25",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10789750": {
+   "date": "2015-12-24",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10789972": {
+   "date": "2015-12-26",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10790047": {
+   "date": "2015-12-25",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10790058": {
+   "date": "2015-12-25",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10790397": {
+   "date": "2015-12-25",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10790654": {
+   "date": "2015-12-25",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10791066": {
+   "date": "2015-12-25",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10791113": {
+   "date": "2015-12-25",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10791191": {
+   "date": "2015-12-26",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10791192": {
+   "date": "2015-12-26",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10791198": {
+   "date": "2015-12-25",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10791428": {
+   "date": "2015-12-25",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10791475": {
+   "date": "2015-12-25",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10791712": {
+   "date": "2015-12-25",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10791763": {
+   "date": "2015-12-26",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10791781": {
+   "date": "2015-12-26",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10791786": {
+   "date": "2015-12-26",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10791822": {
+   "date": "2015-12-25",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10791969": {
+   "date": "2015-12-26",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10792046": {
+   "date": "2015-12-25",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10792182": {
+   "date": "2015-12-26",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10792187": {
+   "date": "2015-12-25",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10792291": {
+   "date": "2015-12-25",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10792315": {
+   "date": "2015-12-25",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10792368": {
+   "date": "2015-12-26",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10792529": {
+   "date": "2015-12-25",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10792748": {
+   "date": "2015-12-26",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10792870": {
+   "date": "2015-12-26",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10793413": {
+   "date": "2015-12-26",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10793459": {
+   "date": "2015-12-26",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10793621": {
+   "date": "2015-12-26",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10793659": {
+   "date": "2015-12-26",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10793716": {
+   "date": "2015-12-26",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10793827": {
+   "date": "2015-12-26",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10793831": {
+   "date": "2015-12-27",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10793832": {
+   "date": "2015-12-26",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10793999": {
+   "date": "2015-12-27",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10794189": {
+   "date": "2015-12-27",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10794273": {
+   "date": "2015-12-26",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10794276": {
+   "date": "2015-12-27",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10794502": {
+   "date": "2015-12-26",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10794587": {
+   "date": "2015-12-26",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10794621": {
+   "date": "2015-12-26",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10794699": {
+   "date": "2015-12-27",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10794709": {
+   "date": "2015-12-26",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10794759": {
+   "date": "2015-12-26",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10794821": {
+   "date": "2015-12-27",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10794875": {
+   "date": "2015-12-27",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10794944": {
+   "date": "2015-12-26",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10794951": {
+   "date": "2015-12-26",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10795056": {
+   "date": "2015-12-26",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10795087": {
+   "date": "2015-12-27",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10795299": {
+   "date": "2015-12-27",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10795302": {
+   "date": "2015-12-26",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10795324": {
+   "date": "2015-12-27",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10795344": {
+   "date": "2015-12-26",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10795379": {
+   "date": "2015-12-27",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10795396": {
+   "date": "2015-12-27",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10795399": {
+   "date": "2015-12-27",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10795404": {
+   "date": "2015-12-27",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10795759": {
+   "date": "2015-12-27",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10795952": {
+   "date": "2015-12-27",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10796123": {
+   "date": "2015-12-27",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10796398": {
+   "date": "2015-12-27",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10796542": {
+   "date": "2015-12-27",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10796605": {
+   "date": "2015-12-27",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10796689": {
+   "date": "2015-12-27",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10796948": {
+   "date": "2015-12-28",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10797043": {
+   "date": "2015-12-27",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10797303": {
+   "date": "2015-12-28",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10797418": {
+   "date": "2015-12-28",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10797424": {
+   "date": "2015-12-27",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10797507": {
+   "date": "2015-12-27",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10797603": {
+   "date": "2015-12-27",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10797793": {
+   "date": "2015-12-27",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10798250": {
+   "date": "2015-12-27",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10798265": {
+   "date": "2015-12-28",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10798446": {
+   "date": "2015-12-27",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10798576": {
+   "date": "2015-12-27",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10798586": {
+   "date": "2015-12-28",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10798864": {
+   "date": "2015-12-27",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10798916": {
+   "date": "2015-12-28",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10798985": {
+   "date": "2015-12-28",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10799064": {
+   "date": "2015-12-28",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10799124": {
+   "date": "2015-12-28",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10799208": {
+   "date": "2015-12-29",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10799261": {
+   "date": "2015-12-28",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10799328": {
+   "date": "2015-12-28",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10799431": {
+   "date": "2015-12-28",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10799455": {
+   "date": "2015-12-28",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10799477": {
+   "date": "2015-12-28",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10799717": {
+   "date": "2015-12-28",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10800084": {
+   "date": "2015-12-28",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10800603": {
+   "date": "2015-12-28",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10800881": {
+   "date": "2015-12-28",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10800900": {
+   "date": "2015-12-29",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10801340": {
+   "date": "2015-12-29",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10801367": {
+   "date": "2015-12-28",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10801368": {
+   "date": "2015-12-28",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10801430": {
+   "date": "2015-12-28",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10801712": {
+   "date": "2015-12-28",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10801757": {
+   "date": "2015-12-28",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10802088": {
+   "date": "2015-12-28",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10802192": {
+   "date": "2015-12-28",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10802194": {
+   "date": "2015-12-28",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10802351": {
+   "date": "2015-12-28",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10802413": {
+   "date": "2015-12-29",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10802610": {
+   "date": "2015-12-28",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10802631": {
+   "date": "2015-12-29",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10802804": {
+   "date": "2015-12-29",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10802816": {
+   "date": "2015-12-28",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10802954": {
+   "date": "2015-12-29",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10803140": {
+   "date": "2015-12-30",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10803259": {
+   "date": "2015-12-29",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10803439": {
+   "date": "2015-12-29",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10803467": {
+   "date": "2015-12-28",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10803497": {
+   "date": "2015-12-29",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10803698": {
+   "date": "2015-12-29",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10803775": {
+   "date": "2015-12-29",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10803933": {
+   "date": "2015-12-29",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10804283": {
+   "date": "2015-12-29",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10804344": {
+   "date": "2015-12-29",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10804395": {
+   "date": "2015-12-29",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10804419": {
+   "date": "2015-12-29",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10804514": {
+   "date": "2015-12-29",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10804605": {
+   "date": "2015-12-29",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10804753": {
+   "date": "2015-12-29",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10804873": {
+   "date": "2015-12-29",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10806277": {
+   "date": "2015-12-29",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10806475": {
+   "date": "2015-12-29",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10806615": {
+   "date": "2015-12-30",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10806658": {
+   "date": "2015-12-30",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10806933": {
+   "date": "2015-12-30",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10806939": {
+   "date": "2015-12-30",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10806956": {
+   "date": "2015-12-29",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10807081": {
+   "date": "2015-12-29",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10807501": {
+   "date": "2015-12-29",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10807760": {
+   "date": "2015-12-29",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10808359": {
+   "date": "2015-12-29",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10808444": {
+   "date": "2015-12-30",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10808804": {
+   "date": "2015-12-30",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10808821": {
+   "date": "2015-12-29",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10809216": {
+   "date": "2015-12-30",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10809360": {
+   "date": "2015-12-30",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10809486": {
+   "date": "2015-12-29",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10810055": {
+   "date": "2015-12-30",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10810178": {
+   "date": "2015-12-30",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10810224": {
+   "date": "2015-12-30",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10810271": {
+   "date": "2015-12-30",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10810454": {
+   "date": "2015-12-30",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10811373": {
+   "date": "2015-12-30",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10811570": {
+   "date": "2015-12-31",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10811822": {
+   "date": "2015-12-30",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10811838": {
+   "date": "2015-12-31",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10812055": {
+   "date": "2015-12-31",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10812096": {
+   "date": "2015-12-30",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10812214": {
+   "date": "2015-12-30",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10812319": {
+   "date": "2015-12-30",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10812785": {
+   "date": "2015-12-31",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10812888": {
+   "date": "2015-12-30",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10812999": {
+   "date": "2015-12-30",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10813173": {
+   "date": "2015-12-30",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10813254": {
+   "date": "2015-12-30",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10813314": {
+   "date": "2015-12-30",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10813343": {
+   "date": "2015-12-30",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10813380": {
+   "date": "2015-12-30",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10813455": {
+   "date": "2015-12-30",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10813524": {
+   "date": "2015-12-30",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10813543": {
+   "date": "2015-12-30",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10814088": {
+   "date": "2015-12-31",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10814091": {
+   "date": "2015-12-31",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10814101": {
+   "date": "2015-12-31",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10814164": {
+   "date": "2015-12-31",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10814225": {
+   "date": "2015-12-30",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10814920": {
+   "date": "2015-12-31",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10814996": {
+   "date": "2015-12-31",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10815186": {
+   "date": "2015-12-31",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10815821": {
+   "date": "2015-12-31",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10816143": {
+   "date": "2015-12-31",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10816171": {
+   "date": "2015-12-31",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10816322": {
+   "date": "2015-12-31",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10816508": {
+   "date": "2015-12-31",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10816563": {
+   "date": "2015-12-31",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10816752": {
+   "date": "2015-12-31",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10816807": {
+   "date": "2015-12-31",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10816960": {
+   "date": "2015-12-31",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10817463": {
+   "date": "2015-12-31",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10817539": {
+   "date": "2015-12-31",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10817640": {
+   "date": "2015-12-31",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10817978": {
+   "date": "2015-12-31",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10819025": {
+   "date": "2015-12-31",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10819104": {
+   "date": "2015-12-31",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10819355": {
+   "date": "2015-12-31",
+   "set": "train",
+   "judge_sample": false
+  },
+  "10819670": {
+   "date": "2015-12-31",
+   "set": "test",
+   "judge_sample": true
+  },
+  "10819702": {
+   "date": "2015-12-31",
+   "set": "test",
+   "judge_sample": false
+  },
+  "10819731": {
+   "date": "2015-12-31",
+   "set": "train",
+   "judge_sample": false
+  }
+ }
+}

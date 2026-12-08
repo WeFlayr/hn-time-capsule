@@ -1,90 +1,104 @@
-# HN Time Capsule
+# HN Time Capsule, rerun with Weflayr adaptive routing
 
-![hero](hnhero.png)
+This is a fork of Andrej Karpathy's [hn-time-capsule](https://github.com/karpathy/hn-time-capsule).
 
-A Hacker News time capsule project that pulls the HN frontpage from exactly 10 years ago, analyzes articles and discussions using an LLM to evaluate prescience with the benefit of hindsight, and generates an HTML report. Also see [my short blog post about this repo](https://karpathy.bearblog.dev/auto-grade-hn/) for more context.
+In December 2025, Karpathy asked GPT-5.1 to grade the Hacker News comments of December 2015 with ten years of hindsight ([his blog post](https://karpathy.bearblog.dev/auto-grade-hn/), [his results](https://karpathy.ai/hncapsule/)). He reports 930 calls for about $58.
 
-## What it does
+This fork reruns his exact prompts through the [Weflayr](https://weflayr.com) gateway. Weflayr benchmarked 11 models on 100 of his articles, then routed the other 829 articles between two cheaper models. The result is about $14.50 instead of $58 for the full experiment, for answers that two judge models prefer to his in 77% of duels.
 
-1. Fetches the HN frontpage from 10 years ago (e.g., `https://news.ycombinator.com/front?day=2015-12-09`)
-2. For each article, fetches the original article content and all HN comments
-3. Generates prompts asking an LLM to analyze what happened with hindsight
-4. Parses LLM responses to extract grades for each commenter
-5. Renders an HTML summary with all analyses and grades
+![Cost of Karpathy's full experiment (930 calls): $58 with GPT-5.1, $14.50 with Weflayr adaptive routing](docs/assets/cost.png)
 
-The goal is to find which HN commenters were most prescient or most wrong over time, and surface interesting predictions from a decade ago. The more general and interesting idea is that of LLMs automatically scouring human artifacts from the past and synthesizing them into knowledge and insights.
+The full story is in the blog post: [Karpathy spent $58 on GPT-5.1 to grade Hacker News. I got better results for $14.50.](https://weflayr.com/blog/karpathy-hn-time-capsule/)
 
-## Vibe code alert
+## What stays the same
 
-99% of this repo was vibe coded in a few hours with Opus 4.5. Code is provided as is and I don't intend to support it.
+Only the model changes. Karpathy's prompts, his answer parser and his Hall of Fame formula are untouched. His inputs come from his own archive ([data.zip](https://karpathy.ai/hncapsule/data.zip)): the same 929 articles, the same article text and the same comment threads. As in his code, the calls send no tools, so no model can search the web.
 
-## Setup
+`pipeline.py` gets four additions:
+
+- `--backend weflayr` sends the same `responses.create` call through the Weflayr gateway instead of OpenAI.
+- `--model` accepts a Weflayr routing strategy (`strategy/<slug>:<version>`), and `--reasoning-effort router` lets the strategy pick the effort per call.
+- `--data-root` and `--output-root` give each run its own data and output trees.
+- Each answer is saved with a `usage.json` holding the served model, the provider, the tokens, the cost and the latency.
+
+Karpathy's original README is in [KARPATHY_README.md](KARPATHY_README.md).
+
+## How the experiment ran
+
+![The experiment: 100 of Karpathy's 929 calls go to a Weflayr benchmark on 11 models, which builds the routing strategy for the other 829 articles](docs/assets/experiment.png)
+
+1. **Split.** The 100 articles that the Weflayr benchmark replayed form the benchmark set. The other 829 articles are the test set. Every number below comes from the test set only ([experiment/splits.json](experiment/splits.json)).
+2. **Benchmark.** Weflayr replayed the 100 benchmark calls on 11 models at several reasoning levels. A judge compared each answer with Karpathy's GPT-5.1 answer: better, equivalent or worse ([experiment/benchmark_report.json](experiment/benchmark_report.json)).
+3. **Strategies.** From the benchmark, Weflayr built two routing strategies ([experiment/strategies.json](experiment/strategies.json)). The best-quality strategy (`hn-capsule-sc`) looks for the best answers without exceeding GPT-5.1's price. The lowest-cost strategy (`hn-capsule-sq`) looks for the cheapest model that keeps GPT-5.1's quality.
+4. **Runs.** Six runs answered the 829 test articles: the two strategies, three single models and a GPT-5.1 rerun for an up-to-date price ([experiment/run_arm.sh](experiment/run_arm.sh)).
+5. **Judges.** On 310 test articles, ten per day, two judge models (`claude-sonnet-5.5` and `gemini-4-hydrogen`) compared four of the runs with Karpathy's original answers. Each judge read the task and both answers in a random order, without knowing which system wrote which ([experiment/judge.py](experiment/judge.py)).
+
+![Weflayr benchmark on 100 of Karpathy's calls: each model and reasoning level by cost against GPT-5.1 and ratio of better to worse answers](docs/assets/benchmark.png)
+
+For each new article, the best-quality strategy finds the most similar benchmark calls and sends the article to the model that most often beat GPT-5.1 on them. It sent 427 articles to `glm-5.3-flash` and 402 to `deepseek-v4.1-flash-1017`.
+
+## Results
+
+All figures are on the 829 test articles. Costs are Weflayr's billed totals, failed and timed-out calls included.
+
+| Run | Cost | Win score against Karpathy (95% interval) | Both judges say better | Both judges say worse |
+| - | - | - | - | - |
+| Karpathy's original, GPT-5.1 (2025) | about $51.76 ($58 scaled to 829 articles) | 50% by definition | | |
+| GPT-5.1 rerun (2026) | $48.91 | 40.9% ± 3.7 | 30 | 88 |
+| **Best quality strategy (`hn-capsule-sc`)** | **$12.92** | **77.3% ± 3.3** | **164** | **19** |
+| Lowest cost strategy (`hn-capsule-sq`) | $1.64 | 35.3% ± 3.9 | 36 | 127 |
+| `deepseek-v4.1-flash-1017` alone | $10.68 | 53.7% ± 3.7 | 66 | 53 |
+| `glm-5.3-flash` alone | $2.16 | not judged | | |
+| `muse-ember` alone | $1.87 | not judged | | |
+
+The win score counts a win as 1 and a tie as 0.5, averaged over both judges. 50% means equal to Karpathy.
+
+![Share of duels won against Karpathy's answer: Weflayr adaptive routing 77%, deepseek-v4.1-flash-1017 alone 54%, GPT-5.1 rerun 41%](docs/assets/quality.png)
+
+Scaled to Karpathy's 930 calls, the best-quality strategy costs about $14.50. The Weflayr benchmark cost $47.15, once. The full results, with format checks, grade agreement and Hall of Fame overlap, are in [docs/results.md](docs/results.md).
+
+## Limits
+
+- The judges are models. They agree on the overall verdict for 39% to 60% of articles.
+- The judges and the 2026 models know events after GPT-5.1's training cutoff, which favors the newer models on historical accuracy.
+- The best-quality strategy was slow: about seven hours for the 829 articles, against 79 minutes for GPT-5.1.
+- The Hall of Fame is unstable: a plain GPT-5.1 rerun shares only 3 of Karpathy's top 10 commenters.
+- Rankings cover the 829 test articles, not all 929.
+
+## Reproduce
 
 ```bash
-# Install dependencies
 uv sync
+curl -LO https://karpathy.ai/hncapsule/data.zip && unzip data.zip   # Karpathy's inputs and answers, in data/
+echo "WEFLAYR_API_KEY=your-key" > .env
 
-# Set up OpenAI API key into a .env file
-echo "OPENAI_API_KEY=your-key-here" > .env
+# Answer the test articles with one model or one strategy, through the Weflayr gateway
+experiment/run_arm.sh routed-sc strategy/hn-capsule-sc:1 router
+experiment/run_arm.sh gpt-5.1 gpt-5.1 medium
+
+# Parse the grades, compare with Karpathy's answers and judge
+uv run python experiment/compare.py --lenient
+uv run python experiment/judge.py --arms routed-sc,gpt-5.1
 ```
 
-## Usage
-
-The main entry point is `pipeline.py` with 5 stages that can be run individually or all at once:
-
-```bash
-# Run all stages for today minus 10 years
-uv run python pipeline.py all
-
-# Run with a limit (for testing)
-uv run python pipeline.py all --limit 5
-
-# Run for a specific date
-uv run python pipeline.py all --date 2015-06-15
-
-# Run individual stages
-uv run python pipeline.py fetch              # fetch frontpage + articles + comments
-uv run python pipeline.py prompt             # generate LLM prompts
-uv run python pipeline.py analyze            # run LLM analysis (costs money!)
-uv run python pipeline.py parse              # extract grades from responses
-uv run python pipeline.py render             # generate HTML summary
-
-# Use a cheaper model for testing
-uv run python pipeline.py analyze --model gpt-5-mini
-```
-
-## Data Directory Structure
-
-```
-data/
-  2015-12-09/
-    frontpage.json              # list of all articles from that day
-    all_grades.json             # aggregated grades across all articles
-    summary.html                # rendered HTML report
-    10699846/                   # directory per article (by item_id)
-      meta.json                 # article metadata
-      article.txt               # fetched article content
-      article_error.txt         # or error if fetch failed
-      comments.json             # HN comment tree
-      prompt.md                 # full LLM prompt
-      response.md               # LLM analysis output
-      grades.json               # parsed grades from response
-```
+A routing strategy belongs to the Weflayr workspace that built it. To route with your own strategy, import the calls into Weflayr, run a benchmark and create a strategy from it. The [Weflayr docs](https://docs.weflayr.com/concepts/benchmarking) explain each step.
 
 ## Files
 
-- `pipeline.py` - Main pipeline with all stages (clean, fetch, prompt, analyze, parse, render)
+| Path | Content |
+| - | - |
+| `pipeline.py` | Karpathy's pipeline, with the Weflayr backend added |
+| `experiment/prepare_run.py` | Copies Karpathy's inputs, without his answers, into `runs/<run>/data` |
+| `experiment/run_arm.sh` | Answers the test articles with one model or strategy |
+| `experiment/compare.py` | Parses every run with Karpathy's parser and compares it with his answers |
+| `experiment/judge.py` | Blind pairwise judging against Karpathy's answers |
+| `experiment/build_hf_dataset.py` | Builds the dataset of answers and judgments |
+| `experiment/splits.json` | Benchmark and test sets, and the judge sample |
+| `experiment/strategies.json` | The two routing strategies |
+| `experiment/results.json`, `results_lenient.json`, `judge_results.json` | Comparison and judging results |
+| `experiment/billed.json`, `weflayr_billing_2026-12-08.json` | Billed cost per run |
+| `docs/results.md` | All results, in one page |
 
-## Example Output
+## Credits
 
-The LLM analyzes each article and its discussion, then:
-1. Summarizes what actually happened to the topic over 10 years
-2. Awards "Most prescient" and "Most wrong" to commenters
-3. Notes fun/notable aspects of the discussion
-4. Grades each commenter (A+ to F) based on how their comments aged
-
-Grades are parsed and aggregated in the Hall of Fame so we can track which HN accounts have the best prediction track records over time.
-
-## License
-
-MIT
+The idea, the prompts, the pipeline and the original answers are Andrej Karpathy's. This fork only changes which models answer. The rerun was made by [Sébastien Conejo](https://github.com/SebConejo) at [Weflayr](https://weflayr.com).
