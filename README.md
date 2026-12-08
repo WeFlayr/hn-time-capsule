@@ -8,7 +8,8 @@ This fork reruns his exact prompts through the [Weflayr](https://weflayr.com) ga
 
 ![Cost of Karpathy's full experiment (930 calls): $58 with GPT-5.1, $14.50 with Weflayr adaptive routing](docs/assets/cost.png)
 
-The full story is in the blog post: [Karpathy spent $58 on GPT-5.1 to grade Hacker News. I got better results for $14.50.](https://weflayr.com/blog/karpathy-hn-time-capsule/)
+- **Blog post:** [Karpathy spent $58 on GPT-5.1 to grade Hacker News. I got better results for $14.50.](https://weflayr.com/blog/karpathy-hn-time-capsule/)
+- **Dataset:** [Weflayr/hn-time-capsule-routing](https://huggingface.co/datasets/Weflayr/hn-time-capsule-routing) on Hugging Face, with the 4,972 answers of the six runs and the 2,478 judgments, including the cost, tokens and served model of each call. Read two answers side by side and judge for yourself.
 
 ## What stays the same
 
@@ -84,6 +85,9 @@ uv run python experiment/judge.py --arms routed-sc,gpt-5.1
 A routing strategy belongs to the Weflayr workspace that built it. To route with your own strategy, import the calls into Weflayr, run a benchmark and create a strategy from it. The [Weflayr docs](https://docs.weflayr.com/concepts/benchmarking) explain each step.
 
 ## Files
+
+The answers and the judgments are not in this repository. They are in the [Hugging Face dataset](https://huggingface.co/datasets/Weflayr/hn-time-capsule-routing), joined to Karpathy's archive by `item_id`.
+
 
 | Path | Content |
 | - | - |
