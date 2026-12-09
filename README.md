@@ -4,13 +4,38 @@ This is a fork of Andrej Karpathy's [hn-time-capsule](https://github.com/karpath
 
 In December 2025, Karpathy asked GPT-5.1 to grade the Hacker News comments of December 2015 with ten years of hindsight ([his blog post](https://karpathy.bearblog.dev/auto-grade-hn/), [his results](https://karpathy.ai/hncapsule/)). He reports 930 calls for about $58.
 
-This fork reruns his exact prompts through the [Weflayr](https://weflayr.com) gateway. Weflayr benchmarked 11 models on 100 of his articles, then routed the other 829 articles between two cheaper models. The result is about $14.50 instead of $58 for the full experiment, for answers that two judge models prefer to his in 77% of duels.
+This fork reruns his exact prompts a year later through the [Weflayr](https://weflayr.com) gateway. Weflayr benchmarked 11 models on 100 of his articles, then routed the other 829 articles between two cheaper models. The result is about $14.50 instead of $58 for the full experiment, for answers that two judge models prefer to his in 77% of duels.
 
-![Cost of Karpathy's full experiment (930 calls): $58 with GPT-5.1, $14.50 with Weflayr adaptive routing](docs/assets/cost.png)
+[![Leaderboard on 829 of Karpathy's prompts: glm-5.3-flash + deepseek-v4.1-flash 77% for $12.92, deepseek-v4.1-flash alone 54% for $10.68, Karpathy's original GPT-5.1 answers 50% for $51.70, GPT-5.1 rerun 41% for $48.91, muse-ember 35% for $1.64](docs/assets/leaderboard.png)](https://weflayr.com/hncapsule/)
 
-- **Blog post:** [Karpathy spent $58 on GPT-5.1 to grade Hacker News. I got better results for $14.50.](https://weflayr.com/blog/karpathy-hn-time-capsule/)
-- **Site:** [weflayr.com/hncapsule](https://weflayr.com/hncapsule/), every article with Karpathy's answer and the Weflayr answer side by side, the judges' verdicts and both Hall of Fame rankings.
-- **Dataset:** [Weflayr/hn-time-capsule-routing](https://huggingface.co/datasets/Weflayr/hn-time-capsule-routing) on Hugging Face, with the 4,972 answers of the six runs and the 2,478 judgments, including the cost, tokens and served model of each call. Read two answers side by side and judge for yourself.
+## Explore the results
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://weflayr.com/hncapsule/"><img src="docs/assets/card-site.png" alt="An article page of the site, with Karpathy's answer and the Weflayr answer side by side"></a>
+      <br><b><a href="https://weflayr.com/hncapsule/">Both answers, side by side</a></b>
+      <br>Every article of December 2015 with Karpathy's answer, the new answer and the judges' verdicts.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://weflayr.com/hncapsule/hall-of-fame/"><img src="docs/assets/card-hall-of-fame.png" alt="The top 10 commenters from Weflayr's grades next to the top 10 from Karpathy's grades"></a>
+      <br><b><a href="https://weflayr.com/hncapsule/hall-of-fame/">The Hall of Fame</a></b>
+      <br>The most prescient commenters of December 2015, ranked from both sets of grades.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://huggingface.co/datasets/Weflayr/hn-time-capsule-routing"><img src="docs/assets/card-dataset.png" alt="The dataset page on Hugging Face"></a>
+      <br><b><a href="https://huggingface.co/datasets/Weflayr/hn-time-capsule-routing">The dataset on Hugging Face</a></b>
+      <br>The 4,972 answers of the six runs and the 2,478 judgments, with the cost, tokens and served model of each call.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://weflayr.com/blog/karpathy-hn-time-capsule/"><img src="docs/assets/card-blog.png" alt="The blog post: Karpathy spent $58 on GPT-5.1 to grade Hacker News. I got better results for $14.50."></a>
+      <br><b><a href="https://weflayr.com/blog/karpathy-hn-time-capsule/">The blog post</a></b>
+      <br>How the experiment ran and what it means if you send the same prompt thousands of times.
+    </td>
+  </tr>
+</table>
 
 ## What stays the same
 
@@ -45,7 +70,7 @@ All figures are on the 829 test articles. Costs are Weflayr's billed totals, fai
 
 | Run | Cost | Win score against Karpathy (95% interval) | Both judges say better | Both judges say worse |
 | - | - | - | - | - |
-| Karpathy's original, GPT-5.1 (2025) | about $51.76 ($58 scaled to 829 articles) | 50% by definition | | |
+| Karpathy's original, GPT-5.1 (2025) | about $51.70 ($58 for 930 calls, scaled to 829) | 50% by definition | | |
 | GPT-5.1 rerun (2026) | $48.91 | 40.9% ± 3.7 | 30 | 88 |
 | **Best quality strategy (`hn-capsule-sc`)** | **$12.92** | **77.3% ± 3.3** | **164** | **19** |
 | Lowest cost strategy (`hn-capsule-sq`) | $1.64 | 35.3% ± 3.9 | 36 | 127 |
@@ -57,7 +82,17 @@ The win score counts a win as 1 and a tie as 0.5, averaged over both judges. 50%
 
 ![Share of duels won against Karpathy's answer: Weflayr adaptive routing 77%, deepseek-v4.1-flash-1017 alone 54%, GPT-5.1 rerun 41%](docs/assets/quality.png)
 
+![Cost of Karpathy's full experiment (930 calls): $58 with GPT-5.1, $14.50 with Weflayr adaptive routing](docs/assets/cost.png)
+
 Scaled to Karpathy's 930 calls, the best-quality strategy costs about $14.50. The Weflayr benchmark cost $47.15, once. The full results, with format checks, grade agreement and Hall of Fame overlap, are in [docs/results.md](docs/results.md).
+
+## Hall of Fame
+
+Karpathy's code ranks the commenters of the month from their grades. The site applies his formula, unchanged, to both sets of answers.
+
+[![Top 10 from Weflayr's grades and top 10 from Karpathy's grades, with each commenter's rank in the other list](docs/assets/hall-of-fame.png)](https://weflayr.com/hncapsule/hall-of-fame/)
+
+The two top 10s share four names: tokenadult, hannob, tptacek and pcwalton. A plain GPT-5.1 rerun shares 3 of Karpathy's top 10.
 
 ## Limits
 
@@ -67,7 +102,9 @@ Scaled to Karpathy's 930 calls, the best-quality strategy costs about $14.50. Th
 - The Hall of Fame is unstable: a plain GPT-5.1 rerun shares only 3 of Karpathy's top 10 commenters.
 - Rankings cover the 829 test articles, not all 929.
 
-## Reproduce
+## Rerun it with another model
+
+The test set, the parser and the judging script are in this repository, so you can add a run with any model and compare it with Karpathy's answers.
 
 ```bash
 uv sync

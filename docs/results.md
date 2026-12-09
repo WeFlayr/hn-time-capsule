@@ -6,7 +6,7 @@ All figures are on the 829 test articles. The 100 articles that the Weflayr benc
 
 | Run | Billed cost | Answers | Read by his parser | Read with a tolerant heading | Real commenter names | Grades within one notch | Top 10 shared | Top 100 shared | Ranking correlation |
 | - | - | - | - | - | - | - | - | - | - |
-| Karpathy's original (GPT-5.1, 2025) | about $51.76 ($58 scaled to 829) | 829 | 816 | 827 | 98.1% | n/a | n/a | n/a | n/a |
+| Karpathy's original (GPT-5.1, 2025) | about $51.70 ($58 for 930 calls, scaled to 829) | 829 | 816 | 827 | 98.1% | n/a | n/a | n/a | n/a |
 | GPT-5.1 rerun | $48.91 | 829 | 782 | 826 | 98.0% | 67% | 3 | 43 | 0.75 |
 | Routed, lowest cost (`hn-capsule-sq`) | $1.64 | 828 | 820 | 825 | 98.6% | 51% | 3 | 32 | 0.65 |
 | Routed, best quality (`hn-capsule-sc`) | $12.92 | 829 | 690 | 827 | 99.3% | 60% | 4 | 27 | 0.66 |
